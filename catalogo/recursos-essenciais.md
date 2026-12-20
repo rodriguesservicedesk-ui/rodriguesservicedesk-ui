@@ -1,3 +1,5 @@
+![Capa temática: recursos-essenciais](../assets/recursos-essenciais.svg)
+
 # 🧭 Conhecimento essencial
 
 [← Central de conhecimento](README.md)
