@@ -1,3 +1,5 @@
+![Capa temática: repositorios](../assets/repositorios.svg)
+
 # 🧰 Ferramentas e projetos técnicos
 
 [← Central de conhecimento](README.md)
