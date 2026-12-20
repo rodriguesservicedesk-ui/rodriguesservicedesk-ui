@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/raw/refs/heads/main/assets/cyber-header.svg" alt="Felipe Rodrigues • Cyber Intelligence Hub" width="100%" /></p>
+<p align="center"><img src="https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/blob/main/assets/cyber-banner.png?raw=true" alt="Felipe Rodrigues • Cyber Intelligence Hub" width="100%" /></p>
 
 <div align="center">
 
