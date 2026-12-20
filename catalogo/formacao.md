@@ -1,3 +1,5 @@
+![Capa temática: formacao](../assets/formacao.svg)
+
 # 🎓 Academia de tecnologia e cibersegurança
 
 [← Central de conhecimento](README.md)
