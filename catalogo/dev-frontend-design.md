@@ -1,3 +1,5 @@
+![Capa temática: dev-frontend-design](../assets/dev-frontend-design.svg)
+
 # 🎨 Front-end, design e experiência digital
 
 [← Central de conhecimento](README.md)
