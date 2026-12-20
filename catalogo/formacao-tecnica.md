@@ -1,3 +1,5 @@
+![Capa temática: formacao-tecnica](../assets/formacao-tecnica.svg)
+
 # 💻 Formação técnica
 
 [← Central de conhecimento](README.md)
