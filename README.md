@@ -59,11 +59,11 @@ Os códigos serão disponibilizados quando revisados para segurança, privacidad
 
 [![Cyber Knowledge Hub](https://img.shields.io/badge/EXPLORAR-CYBER_KNOWLEDGE_HUB-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo)
 
-Uma central organizada para aprender, pesquisar e desenvolver competências em tecnologia e segurança digital — 149 repositórios, 165 links de formação e 91 referências técnicas.
+Uma central organizada para aprender, pesquisar e desenvolver competências em tecnologia e segurança digital — Catálogos de tecnologia, segurança defensiva, desenvolvimento, IA, cursos, mídias, comunidades e referências técnicas.
 
 | 📚 Biblioteca | 🧭 Trilhas | 🔗 Acesso |
 |---|---|---|
-| **405 recursos** | **3 módulos · 11 trilhas** | [Abrir catálogo completo](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo) |
+| **3.188 entradas** | **12 módulos · roadmap de certificações** | [Abrir catálogo completo](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo) · [Roadmap](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/blob/main/catalogo/roadmap-certificacoes.md) |
 
 **Explore:** Blue Team & SOC · CTI · AppSec · Cloud · Redes · Privacidade · Laboratórios · Desenvolvimento · Mobile e IoT · IA.
 
