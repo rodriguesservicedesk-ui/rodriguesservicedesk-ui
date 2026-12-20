@@ -1,3 +1,5 @@
+![Capa temática: dev-infra-devops](../assets/dev-infra-devops.svg)
+
 # ☁️ Infraestrutura, Cloud e DevOps
 
 [← Central de conhecimento](README.md)
