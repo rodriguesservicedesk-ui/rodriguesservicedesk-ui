@@ -1,0 +1,35 @@
+# 🤝 Como contribuir | Contributing
+
+Obrigado por ajudar a manter o Cyber Knowledge Hub útil, organizado e atualizado.
+
+## Critérios editoriais
+
+- Use o endereço direto e oficial do recurso, sem encurtadores ou perfis agregadores quando existir destino próprio.
+- Não copie descrições de terceiros: descreva a função com suas próprias palavras.
+- Organize pela categoria principal e em ordem alfabética por nome; nas trilhas, utilize links cruzados sem inflar contagens.
+- Indique nível como sugestão pedagógica; informe idioma, custos e licença somente se confirmados. Caso contrário, use **não confirmado**.
+- Registre a última revisão em ISO 8601 (AAAA-MM-DD).
+- Não publique material protegido, credenciais, dados pessoais, conteúdo privado ou recursos que facilitem abuso contra terceiros.
+- Prefira documentação oficial, laboratórios autorizados, materiais educacionais e uso defensivo.
+
+## Ficha de recurso
+
+| Campo | Exemplo |
+|---|---|
+| Nome | Nome oficial da ferramenta |
+| URL | Página oficial/documentação |
+| Descrição | Para que serve, em uma frase |
+| Categoria | SOC / SIEM |
+| Nível | Inicial / intermediário / avançado / não confirmado |
+| Idioma | Português / inglês / múltiplos / não confirmado |
+| Custo | Gratuito / pago / freemium / não confirmado |
+| Última revisão | AAAA-MM-DD |
+| Verificação | Localizado / inconclusivo / quebrado confirmado |
+
+## Reportar links
+
+Use uma issue descrevendo o endereço, a página, a evidência e uma alternativa oficial. Redirecionamentos legítimos, bloqueios de robô, limites de acesso e erros temporários não provam que o recurso deixou de existir.
+
+## Contribute in English
+
+Provide the resource's direct official URL, a concise original description, category, suggested learning level, confirmed language/cost, and review date. Avoid duplicates and respect privacy, licenses and authorized-use boundaries.

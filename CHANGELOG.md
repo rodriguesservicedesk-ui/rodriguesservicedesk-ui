@@ -1,0 +1,18 @@
+# 📅 Histórico de atualizações | Changelog
+
+## 2026-12-20 — Cyber Knowledge Hub v2
+
+- Perfil público reorganizado com navegação direta e portal em português e inglês.
+- Doze catálogos-base, 3.188 entradas e quatro centrais especializadas: Blue Team, AI Security, oportunidades e roadmaps por carreira.
+- Dezessete capas originais de catálogo e trilhas.
+- Critérios editoriais para classificar nível, idioma, custo, revisão e verificação.
+- Política de segurança e contribuição.
+- Rotina de revisão de links e histórico de manutenção.
+
+### Estado da auditoria-base
+
+3.206 URLs distintas consultadas, incluindo referências do roadmap de certificações: 1.802 localizadas e 1.404 inconclusivas. Uma consulta inconclusiva não é uma falha confirmada. Novas centrais são visões transversais e não acrescentam automaticamente recursos únicos à contagem-base.
+
+### Próximas revisões
+
+Atualizar destinos redirecionados e encurtados, confirmar disponibilidade de cursos e vouchers, completar fichas editoriais e verificar recursos pendentes sem remover referências apenas por falhas temporárias.
