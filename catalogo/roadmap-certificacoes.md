@@ -1,4 +1,4 @@
-<p align="center"><img src="../assets/cyber-hub-cover.png" alt="Cyber Knowledge Hub" width="100%" /></p>
+![Roadmap de certificações](../assets/roadmap-certificacoes.svg)
 
 # 🗺️ Roadmap de certificações em cibersegurança
 
