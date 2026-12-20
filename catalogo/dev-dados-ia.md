@@ -1,3 +1,5 @@
+![Capa temática: dev-dados-ia](../assets/dev-dados-ia.svg)
+
 # 🤖 Dados, bancos de dados e inteligência artificial
 
 [← Central de conhecimento](README.md)
