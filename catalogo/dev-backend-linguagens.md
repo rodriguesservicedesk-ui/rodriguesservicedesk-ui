@@ -1,3 +1,5 @@
+![Capa temática: dev-backend-linguagens](../assets/dev-backend-linguagens.svg)
+
 # ⚙️ Back-end, linguagens e frameworks
 
 [← Central de conhecimento](README.md)
