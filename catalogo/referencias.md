@@ -1,3 +1,5 @@
+![Capa temática: referencias](../assets/referencias.svg)
+
 # 📖 Biblioteca técnica e laboratórios
 
 [← Central de conhecimento](README.md)
