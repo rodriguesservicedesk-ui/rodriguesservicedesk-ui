@@ -2,7 +2,9 @@
 
 # 🗺️ Roadmap de certificações em cibersegurança
 
-[← Central de conhecimento](README.md) · [Cursos e capacitações](formacao.md) · [Formação técnica](formacao-tecnica.md)
+[← Central de conhecimento](README.md)
+
+[🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md) · [Cursos e capacitações](formacao.md) · [Formação técnica](formacao-tecnica.md)
 
 **Escolha sua trilha conforme o objetivo profissional, não pela quantidade de certificados.**
 

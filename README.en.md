@@ -6,6 +6,8 @@
 
 Cybersecurity, software development, AI and technology education. I connect ongoing study, defensive security, automation and practical learning.
 
+[🏷️ Resource index (CSV, Portuguese metadata)](catalogo/indice-recursos.csv) · [📋 Link quality notes](catalogo/qualidade-links.md)
+
 ## Explore the knowledge hub
 
 | Area | Explore |

@@ -17,7 +17,9 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 
 [![Catálogo completo](assets/cyber-hub-cover.png)](catalogo/README.md)
 
-**3.188 entradas no inventário-base · 12 módulos · 4 centrais especializadas**
+**3.151 endereços ativos distintos no índice · 12 módulos · 4 centrais especializadas**
+
+[🏷️ Índice por nível, idioma e custo](catalogo/indice-recursos.csv) · [📋 Qualidade dos links](catalogo/qualidade-links.md)
 
 ## 🎯 Áreas de atuação e estudo
 
