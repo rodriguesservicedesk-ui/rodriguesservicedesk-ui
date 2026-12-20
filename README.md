@@ -10,7 +10,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-@r0dr1gu3sprof.felipe-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/r0dr1gu3sprof.felipe/) [![YouTube](https://img.shields.io/badge/YouTube-Felipe%20Rodrigues-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@R0dr1Gu3sBeta) [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rodriguesservicedesk-ui)
 
-[Sobre](#sobre-mim) • [Especialidades](#áreas-de-interesse) • [Projetos](#projetos-em-desenvolvimento) • [Biblioteca](#biblioteca-de-conhecimento) • [Ferramentas](#arsenal-defensivo) • [Roadmap](#trilha-de-aprendizagem)
+[Sobre](#sobre-mim) • [Especialidades](#áreas-de-interesse) • [Projetos](#projetos-em-desenvolvimento) • [Biblioteca](#biblioteca-de-conhecimento) • [Roadmap](#trilha-de-aprendizagem)
 
 </div>
 
@@ -57,87 +57,15 @@ Os códigos serão disponibilizados quando revisados para segurança, privacidad
 
 ## Biblioteca de conhecimento
 
-Uma seleção de fontes externas para orientar estudos, com crédito aos autores. Os recursos abaixo são referências, não trabalhos de minha autoria. Links de terceiros podem mudar; confira a origem, licença e condições de acesso antes de usar.
+[![Cyber Knowledge Hub](https://img.shields.io/badge/EXPLORAR-CYBER_KNOWLEDGE_HUB-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo)
 
-### 🧭 Fundamentos, carreira e roadmaps
+Uma central organizada para aprender, pesquisar e desenvolver competências em tecnologia e segurança digital.
 
-| Recurso | Por que consultar |
-|---|---|
-| [Guia de Cybersecurity — ArthurSPK](https://github.com/arthurspk/guiadecybersecurity) ([README](https://github.com/arthurspk/guiadecybersecurity/blob/main/README.md)) | Visão de carreiras, trilhas, recursos e comunidades |
-| [Iniciando em Segurança da Informação — Menina de Cybersec](https://meninadecybersec.notion.site/Iniciando-em-Seguran-a-da-Informa-o-cfe02d5ac2b74576b315083387894890) | Introdução e orientação inicial |
-| [Roadmap de Segurança da Informação](https://meninadecybersec.notion.site/Roadmap-para-Seguran-a-da-Informa-o-a51f94d9801044abaf8e76d43dfeab16) | Planejamento de estudos em segurança |
-| [Bases de Tecnologia](https://meninadecybersec.notion.site/Bases-de-Tecnologia-99c0751cf5b44cb192a497f23b41b11f) | Conceitos e fundamentos técnicos |
-| [Tópicos de Segurança da Informação](https://meninadecybersec.notion.site/T-picos-de-Seguran-a-da-Informa-o-e0424d4ef60c48a79f54ca7125ab85d1) | Organização temática dos estudos |
-| [Roadmap — Guia Anônima](https://github.com/guiaanonima/roadmap/?tab=readme-ov-file#5IF) | Referência complementar de aprendizagem |
-| [Introdução à Segurança Digital — GANESH/ICMC](https://github.com/GANESH-ICMC/Introducao-a-Seguranca-Digital) | Material educacional de segurança digital |
-| [Guias de áreas — ArthurSPK](https://github.com/stars/arthurspk/lists/guias-de-%C3%A1reas) | Coleções de trilhas por área |
-| [Guias de tecnologias — ArthurSPK](https://github.com/stars/arthurspk/lists/guias-de-tecnologias) | Coleções de materiais técnicos |
-
-### 🎓 Cursos, certificações e livros
-
-| Recurso | Finalidade |
-|---|---|
-| [Treinamento e vouchers — Joerbeth CyberSecurity](https://github.com/Joerbeth-CyberSecurity/treinamento-e-vouchers) | Encontrar oportunidades de formação; verificar validade e regras de cada oferta |
-| [BibliotecaDev — KAYOKG](https://github.com/KAYOKG/BibliotecaDev) | Identificar livros e temas de desenvolvimento; obter obras por canais autorizados |
-| [Livros por tópico — Menina de Cybersec](https://meninadecybersec.notion.site/Livros-por-T-pico-9fefe6c92e774a29b1515261df7b36f2) | Referências de leitura organizadas por assunto |
-| [Microsoft Learn](https://learn.microsoft.com/training/) | Treinamentos oficiais de tecnologia e segurança |
-| [Cisco Skills for All](https://skillsforall.com/) | Fundamentos de redes e segurança |
-| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Laboratórios controlados de segurança web da PortSwigger |
-
-### 🔵 Blue Team, Threat Intelligence e OSINT
-
-| Recurso | Finalidade |
-|---|---|
-| [Awesome Cybersecurity Blue Team](https://github.com/fabacab/awesome-cybersecurity-blueteam) | Curadoria de recursos defensivos |
-| [Awesome Blue Teaming](https://github.com/cybersecurity-dev/awesome-blue-teaming) | Organização de ferramentas e conceitos por fase de defesa |
-| [CTI Fundamentals](https://github.com/curated-intel/CTI-fundamentals) | Fundamentos de inteligência de ameaças |
-| [Links Cyber Threat Intelligence — lehmariaa](https://github.com/lehmariaa/linkscyberthreatintelligence) | Referências de pesquisa em CTI |
-| [OSINT Stuff Tool Collection](https://github.com/cipher387/osint_stuff_tool_collection) | Catálogo externo de fontes abertas; utilizar apenas com finalidade legítima |
-| [MITRE ATT&CK](https://attack.mitre.org/) | Base de conhecimento de comportamento adversário |
-| [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Priorização defensiva de vulnerabilidades |
-| [CERT.br](https://www.cert.br/) | Boas práticas e informações de segurança no Brasil |
-
-### ☁️ AppSec, Cloud Security e pesquisa autorizada
-
-| Recurso | Finalidade |
-|---|---|
-| [Roadmap AppSec BR — Pedro Ketzer](https://github.com/PedroKetzer/roadmap-appsecbr) | Trilha de segurança de aplicações |
-| [OWASP](https://owasp.org/) | Projetos e referências de segurança de software |
-| [Cloud Security Attacks — JoasASantos](https://github.com/JoasASantos/Cloud-Security-Attacks) | Referência de ameaças em cloud para estudo de mitigação em ambientes autorizados |
-| [RedTeam OffensiveSecurity — bigb0sss](https://github.com/bigb0sss/RedTeam-OffensiveSecurity) | Referência externa para compreender riscos e controles, exclusivamente em laboratórios autorizados |
-| [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) | Gestão de risco e maturidade de segurança |
-| [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks) | Referências de configuração segura |
-
-### 💻 Desenvolvimento, IA e automação
-
-| Recurso | Finalidade |
-|---|---|
-| [Guia do Backend — ArthurSPK](https://github.com/arthurspk/guiadobackend) | Orientação de estudos em desenvolvimento backend |
-| [Prompts — Mário Lúcio](https://github.com/marioluciofjr/prompts) | Referência de estruturação de prompts e IA |
-| [Documentação Python](https://docs.python.org/3/) | Linguagem e bibliotecas |
-| [PowerShell Docs](https://learn.microsoft.com/powershell/) | Automação e administração |
-| [GitHub Skills](https://skills.github.com/) | Aprendizado de Git e fluxos colaborativos |
-
-### 🌎 Pessoas e comunidades
-
-- [Indicação de perfis e comunidades — Menina de Cybersec](https://meninadecybersec.notion.site/Indica-o-de-perfis-e-comunidades-1b0e84b8502d80928167cbdf5881e289)
-- [Kiver Vinicius](https://github.com/kivervinicius) — referência de portfólio e comunidade.
-- [Fernando Bolzan](https://github.com/FernandoBolzan) — referência de portfólio e comunidade.
-- [ArthurSPK](https://github.com/arthurspk) — guias de estudo e tecnologia.
-
----
-
-## Arsenal defensivo
-
-| Categoria | Ferramentas de referência | Aplicação |
+| 📚 Biblioteca | 🧭 Trilhas | 🔗 Acesso |
 |---|---|---|
-| 📊 SIEM | [Wazuh](https://wazuh.com/), [Splunk](https://www.splunk.com/), [Elastic Security](https://www.elastic.co/security), [Microsoft Sentinel](https://learn.microsoft.com/azure/sentinel/) | Centralização e análise de alertas |
-| 🖥️ Endpoint | [Sysmon](https://learn.microsoft.com/sysinternals/downloads/sysmon), [Velociraptor](https://docs.velociraptor.app/), [osquery](https://osquery.io/) | Telemetria e investigação defensiva |
-| 🌐 Rede | [Wireshark](https://www.wireshark.org/), [Zeek](https://zeek.org/), [Suricata](https://suricata.io/), [Security Onion](https://securityonionsolutions.com/) | Visibilidade e detecção de rede |
-| 🔬 Forense | [Volatility](https://volatilityfoundation.org/), [Autopsy](https://www.autopsy.com/) | Investigação de memória e discos |
-| 🧱 Hardening | [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks), [Microsoft Security Baselines](https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/windows-security-baselines) | Referências de configuração segura |
-| 🔍 Vulnerabilidades | [CVE](https://www.cve.org/), [NVD](https://nvd.nist.gov/), [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Pesquisa e priorização de correções |
-| 🧪 Laboratórios | [LetsDefend](https://letsdefend.io/), [CyberDefenders](https://cyberdefenders.org/), [TryHackMe](https://tryhackme.com/) | Prática em ambientes próprios ou autorizados |
+| **122 recursos** | **11 áreas temáticas** | [Abrir catálogo completo](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo) |
+
+**Explore:** Blue Team & SOC · CTI · AppSec · Cloud · Redes · Privacidade · Laboratórios · Desenvolvimento · Mobile e IoT · IA.
 
 ## Trilha de aprendizagem
 
