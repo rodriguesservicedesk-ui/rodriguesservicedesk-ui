@@ -1,0 +1,44 @@
+name: Audit catalog links
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '32 13 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-link-audit
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check links (report only)
+        uses: lycheeverse/lychee-action@v2
+        continue-on-error: true
+        with:
+          args: --no-progress --max-concurrency 10 --timeout 10 --max-retries 1 './README*.md' './catalogo/**/*.md' './CONTRIBUTING.md' './CHANGELOG.md' './SECURITY.md'
+          format: markdown
+          output: lychee/out.md
+          fail: true
+      - name: Save audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-link-audit
+          path: lychee/out.md
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Document interpretation
+        if: always()
+        run: |
+          echo '## Catalog link audit' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Review the report artifact. Access restrictions, rate limits, and timeouts are inconclusive; confirm before removing a URL. No catalogue file is modified automatically.' >> "$GITHUB_STEP_SUMMARY"
