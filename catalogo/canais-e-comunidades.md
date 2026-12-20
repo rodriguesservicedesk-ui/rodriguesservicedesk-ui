@@ -1,3 +1,5 @@
+![Capa temática: canais-e-comunidades](../assets/canais-e-comunidades.svg)
+
 # 🎙️ Mídias e comunidades
 
 [← Central de conhecimento](README.md)
