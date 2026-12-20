@@ -1,3 +1,5 @@
+![Capa temática: dev-carreira-ferramentas](../assets/dev-carreira-ferramentas.svg)
+
 # 🚀 Carreira, produtividade e ferramentas Dev
 
 [← Central de conhecimento](README.md)
