@@ -1,3 +1,5 @@
+![Capa temática: dev-mobile](../assets/dev-mobile.svg)
+
 # 📱 Desenvolvimento mobile
 
 [← Central de conhecimento](README.md)
