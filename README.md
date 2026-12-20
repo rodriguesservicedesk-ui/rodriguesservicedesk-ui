@@ -1,95 +1,42 @@
-<p align="center"><img src="https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/blob/main/assets/cyber-banner.png?raw=true" alt="Felipe Rodrigues • Cyber Intelligence Hub" width="100%" /></p>
+<p align="center"><img src="assets/cyber-banner.png" alt="Felipe Rodrigues — Cyber Intelligence Hub" width="100%" /></p>
 
-<div align="center">
+# Felipe Rodrigues · Cyber Intelligence Hub
 
-# 🛡️ Felipe Rodrigues · Cyber Intelligence Hub
+**Segurança da informação | Desenvolvimento | IA | Educação tecnológica**
 
-**Segurança da Informação · Desenvolvimento · Inteligência Artificial · Educação Tecnológica**
+[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · [📚 Explorar catálogo](catalogo/README.md) · [🗺️ Certificações](catalogo/roadmap-certificacoes.md)
 
-*Protegendo sistemas, automatizando soluções e transformando conhecimento em impacto.*
+Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segurança da Informação e atuação em educação tecnológica. Conecto pesquisa, automação, desenvolvimento seguro e aprendizagem aplicada a problemas reais.
 
-[![Instagram](https://img.shields.io/badge/Instagram-@r0dr1gu3sprof.felipe-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/r0dr1gu3sprof.felipe/) [![YouTube](https://img.shields.io/badge/YouTube-Felipe%20Rodrigues-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@R0dr1Gu3sBeta) [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-101827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rodriguesservicedesk-ui)
+## 🚀 Explore a central
 
-[Sobre](#sobre-mim) • [Especialidades](#áreas-de-interesse) • [Projetos](#projetos-em-desenvolvimento) • [Biblioteca](#biblioteca-de-conhecimento) • [Roadmap](#trilha-de-aprendizagem)
-
-</div>
-
----
-
-## Sobre mim
-
-🎓 Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segurança da Informação e atuação em educação tecnológica. Meu foco é conectar desenvolvimento de software, segurança defensiva, automação e inteligência artificial a problemas reais de infraestrutura, aprendizagem e proteção digital.
-
-🌎 Brasil | 📖 Aprendizado contínuo | 🤝 Colaboração e compartilhamento responsável de conhecimento
-
-> **Minha missão:** tornar a tecnologia mais segura, acessível e útil por meio de projetos, pesquisa, documentação e ensino.
-
-## Áreas de interesse
-
-| Área | Foco de estudo e atuação |
+| | |
 |---|---|
-| 🔵 Blue Team & SOC | Monitoramento, SIEM, registros, detecção e resposta |
-| 🛡️ Hardening & Infraestrutura | Configuração segura, auditoria, inventário e resiliência |
-| 🔎 CTI & OSINT | Contextualização de ameaças e fontes abertas com respeito à privacidade |
-| 🔬 DFIR | Evidências digitais, análise de eventos e resposta a incidentes |
-| ☁️ Cloud & AppSec | Proteção de aplicações, identidade e ambientes em nuvem |
-| 🟣 Purple Team | Aprender a conectar testes autorizados a melhores controles defensivos |
-| 🤖 IA e automação | Soluções assistidas por IA, scripts e revisão humana |
-| 🎓 EdTech | Educação profissional, gamificação e inclusão digital |
+| [![Blue Team](assets/blue-team.svg)](catalogo/blue-team.md) | [![AI Security](assets/ai-security.svg)](catalogo/ai-security.md) |
+| [![Oportunidades](assets/oportunidades.svg)](catalogo/oportunidades.md) | [![Roadmaps](assets/roadmaps-carreira.svg)](catalogo/roadmaps-carreira.md) |
 
-<p align="center"><img alt="Tecnologias de estudo e desenvolvimento" src="https://skillicons.dev/icons?i=python,powershell,git,github,linux,windows,vscode,mysql,docker&theme=dark" /></p>
+[![Catálogo completo](assets/cyber-hub-cover.png)](catalogo/README.md)
 
-*Tecnologias e ferramentas de interesse; a lista não representa certificações nem domínio comprovado em todas elas.*
+**3.188 entradas no inventário-base · 12 módulos · 4 centrais especializadas**
 
-## Projetos em desenvolvimento
+## 🎯 Áreas de atuação e estudo
 
-| Projeto | Objetivo | Situação |
-|---|---|---|
-| 🛡️ Windows Hardening Studio | Auditoria e configuração segura de estações Windows | Em desenvolvimento |
-| 📁 Backup Incremental | Organização de cópias e relatórios de diferenças | Em desenvolvimento |
-| ⚙️ Windows Automation | Automação de rotinas administrativas e inventário | Em desenvolvimento |
-| 🌐 Multiverso Digital | Aprendizagem tecnológica gamificada | Projeto educacional |
-| 📚 Cyber Knowledge Hub | Curadoria de recursos e trilhas de cibersegurança | Em expansão |
+| Especialidade | Foco |
+|---|---|
+| 🔵 Blue Team / SOC | Segurança defensiva, análise e resposta |
+| 🛡️ Infraestrutura | Hardening, redes, automação e auditoria |
+| 🤖 IA e dados | Desenvolvimento responsável, produtividade e análise |
+| 💻 Desenvolvimento | Software, documentação, testes e boas práticas |
+| 🎓 Educação | Ensino profissional, tecnologias e aprendizagem aplicada |
 
-Os códigos serão disponibilizados quando revisados para segurança, privacidade e autorização de publicação. Acompanhe os [repositórios públicos](https://github.com/rodriguesservicedesk-ui?tab=repositories).
+## 🛠️ Portfólio
 
----
+Projetos autorais e educacionais são publicados conforme revisão de segurança, privacidade e autorização. A biblioteca reúne recursos técnicos para estudo e prática; as certificações do roadmap são trilhas de desenvolvimento profissional.
 
-## Biblioteca de conhecimento
+[📁 Repositórios públicos](https://github.com/rodriguesservicedesk-ui?tab=repositories) · [📅 Histórico](CHANGELOG.md) · [🤝 Contribua](CONTRIBUTING.md)
 
-[![Cyber Knowledge Hub](https://img.shields.io/badge/EXPLORAR-CYBER_KNOWLEDGE_HUB-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo)
+## 🌐 Conecte-se
 
-Uma central organizada para aprender, pesquisar e desenvolver competências em tecnologia e segurança digital — Catálogos de tecnologia, segurança defensiva, desenvolvimento, IA, cursos, mídias, comunidades e referências técnicas.
+[![Instagram](https://img.shields.io/badge/Instagram-@r0dr1gu3sprof.felipe-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/r0dr1gu3sprof.felipe/) [![YouTube](https://img.shields.io/badge/YouTube-Felipe%20Rodrigues-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@R0dr1Gu3sBeta)
 
-| 📚 Biblioteca | 🧭 Trilhas | 🔗 Acesso |
-|---|---|---|
-| **3.188 entradas** | **12 módulos · roadmap de certificações** | [Abrir catálogo completo](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/tree/main/catalogo) · [Roadmap](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/blob/main/catalogo/roadmap-certificacoes.md) |
-
-**Explore:** Blue Team & SOC · CTI · AppSec · Cloud · Redes · Privacidade · Laboratórios · Desenvolvimento · Mobile e IoT · IA.
-
-## Trilha de aprendizagem
-
-1. 🌱 Fundamentos de redes, Linux, Windows, Git e programação.
-2. 🔐 Identidade, criptografia, controles e gestão de risco.
-3. 🔵 Monitoramento, análise de logs, SIEM e telemetria.
-4. 🔬 Investigação de incidentes, CTI e documentação de evidências.
-5. ☁️ Secure development, AppSec, segurança em nuvem e automação.
-6. 🚀 Projetos próprios, estudos de caso defensivos e contribuição à comunidade.
-
-## Ética e uso responsável
-
-Todo estudo prático deve respeitar a legislação, privacidade, autorização e escopo acordado. Não publique credenciais, dados de alunos, informações institucionais restritas ou materiais de terceiros sem licença adequada.
-
-Contribuições são bem-vindas: indique fontes oficiais, relate links desatualizados ou sugira melhorias por meio de [Issues](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/issues).
-
----
-
-<div align="center">
-
-**🛡️ Learn · Build · Defend · Share**
-
-*Conhecimento compartilhado. Tecnologia responsável. Segurança em evolução.*
-
-Última curadoria inicial: dezembro de 2026 · Brasil 🇧🇷
-
-</div>
+**Learn · Build · Defend · Share**
