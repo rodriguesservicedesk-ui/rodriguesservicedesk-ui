@@ -37,3 +37,11 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 - 3.176 URLs únicas preservadas; 16 recursos consultados individualmente.
 - 1490 idiomas e 907 custos literalmente a confirmar. Etiquetas provisórias continuam sujeitas à avaliação individual.
 - [Evidências e escopos do lote 04](validacao-individual-lote-04.md). Adobe XD está em manutenção; 1FreeHosting redireciona a uma oferta estática diferente, cuja equivalência não foi confirmada.
+
+
+## Validação editorial — 21/12/2026, lote 05
+
+- 3.176 URLs distintas; 31 recursos consultados; 1459 idiomas e 879 custos literalmente a confirmar.
+- Três URLs canônicas atualizadas (Bootstrap, Brackets e Linux Journey), sem perda de registros. Atom é referência histórica; Attack-Defense redireciona ao INE Skill Dive; artigo APIsec de 2021 sinalizado.
+- Auditoria da main #50829817175: 3.176/3.176 URLs processadas, 2.821 HTTP 2xx, 355 demais, 87 retentativas. Resultado técnico não garante conteúdo ou gratuidade.
+- [Evidências do lote 05](validacao-individual-lote-05.md).
