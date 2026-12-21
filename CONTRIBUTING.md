@@ -2,6 +2,8 @@
 
 Obrigado por ajudar a manter o Cyber Knowledge Hub útil, organizado e atualizado.
 
+Antes de contribuir, consulte as [diretrizes canônicas](DIRETRIZES.md), a [arquitetura](ARQUITETURA.md) e a [política de segurança](SECURITY.md).
+
 ## Critérios editoriais
 
 - Use o endereço direto e oficial do recurso, sem encurtadores ou perfis agregadores quando existir destino próprio.

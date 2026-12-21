@@ -1,5 +1,12 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-21 — Governança, arquitetura e organização canônica
+
+- Diretrizes públicas para identidade visual, capas exclusivas, emojis, curadoria, segurança, arquitetura, Git, Drive e Definition of Done.
+- Documento de arquitetura com componentes, fluxo de dados, camadas de segurança e processo de publicação.
+- Checklist de PR ampliado com acessibilidade, licenças, build, CodeQL, reversão e verificação pós-publicação.
+- Pasta canônica do Drive organizada por governança, planejamento, auditoria, catálogo, identidade, publicações, templates e histórico.
+
 ## 2026-12-21 — Hub 5.2: Estante Técnica Responsável
 
 - Nova central com onze estantes temáticas, cinco estados de leitura, quatro fontes legais e modelo de registro aplicado.
