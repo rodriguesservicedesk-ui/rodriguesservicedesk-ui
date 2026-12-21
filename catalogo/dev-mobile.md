@@ -122,4 +122,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Ionic Tutorial #1 - Overview, installation and creating the project](https://www.youtube.com/watch?v=5Gj4Y8zvl-s) — Material de estudo sobre Ionic. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [This app is amazing | App Review | Ionic, ReactJS, Flutter](https://www.youtube.com/watch?v=J8mSfAQvzJc) — Material de estudo sobre Ionic. · **Inicial** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 
+## Trilha de segurança relacionada
+
+[Mobile Security](mobile-security.md) conecta arquitetura, dados, permissões, armazenamento, comunicação e revisão defensiva em aplicação própria ou laboratório autorizado.
+
 [↑ Voltar à central](README.md)

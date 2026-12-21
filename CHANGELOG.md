@@ -1,5 +1,12 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-21 — Hub 5.1: cinco centrais temáticas
+
+- Novas centrais: Segurança de APIs, Mobile Security, Palestras e Conferências, Mapa de Funções em Cyber e Ferramentas de Pesquisa Responsável.
+- Cinco capas SVG originais, cinco modelos reutilizáveis e integração no perfil, catálogo, portal, roadmaps e laboratórios.
+- Referências já presentes no índice auditado foram reorganizadas sem inflar a contagem de 3.176 URLs distintas.
+- Conteúdo técnico permanece educacional, defensivo e limitado a dados públicos ou ambientes próprios e autorizados.
+
 ## 2026-12-21 — Hub 5.0: expansão orientada 1–10
 
 - Dez centrais novas: biblioteca visual, iniciantes, oportunidades temporais, CTI avançado, OSINT por tarefa, cenários defensivos de Cloud, comunidades, prompts aplicados, progressão AppSec e Adversary Awareness.

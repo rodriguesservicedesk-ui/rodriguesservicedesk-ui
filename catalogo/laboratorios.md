@@ -23,6 +23,11 @@ Use somente dados fictícios, ambientes próprios ou expressamente autorizados. 
 | Prompts aplicados | Testar cinco cartões sem dados sensíveis | Rubrica, casos-limite, falhas e versão |
 | AppSec por progressão | Mapear o próximo marco de uma aplicação de laboratório | Requisitos, testes e evidências |
 | Adversary Awareness | Conduzir tabletop defensivo em alto nível | Matriz comportamento-controle-detecção-resposta |
+| Segurança de APIs | Revisar uma API fictícia ou própria | Inventário, matriz de autorização, testes e reteste |
+| Mobile Security | Revisar aplicativo próprio ou laboratório | Diagrama, inventário de dados e plano de correção |
+| Palestras e Conferências | Fichar três conteúdos técnicos | Autoria, evento, síntese, fontes e aplicação |
+| Mapa de Funções em Cyber | Comparar cinco funções | Tarefas, competências, evidências e plano 30/60/90 |
+| Pesquisa Responsável | Planejar pesquisa sobre tema não pessoal | Matriz fonte-finalidade-risco, proveniência e descarte |
 
 ## Modelos para copiar
 
@@ -43,3 +48,8 @@ Use somente dados fictícios, ambientes próprios ou expressamente autorizados. 
 - [Cartão de prompt aplicado](modelos/cartao-prompt-aplicado.md)
 - [Plano de progressão AppSec](modelos/plano-progressao-appsec.md)
 - [Matriz adversário-controle](modelos/matriz-adversario-controle.md)
+- [Modelo de segurança de APIs](modelos/modelo-seguranca-api.md)
+- [Plano de Mobile Security](modelos/plano-mobile-security.md)
+- [Ficha de palestra ou conferência](modelos/ficha-palestra-conferencia.md)
+- [Mapa de função em Cyber](modelos/mapa-funcao-cyber.md)
+- [Plano de pesquisa responsável](modelos/plano-pesquisa-responsavel.md)

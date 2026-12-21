@@ -13,8 +13,8 @@ class TestPortal(unittest.TestCase):
                 expected=list(csv.DictReader(file))
             self.assertEqual(len(data["resources"]),len(expected))
             self.assertEqual(len({r["url"] for r in data["resources"]}),len(expected))
-            self.assertGreaterEqual(len(data["modules"]),22)
-            required={"biblioteca-visual","trilha-iniciantes","oportunidades-temporais","cti-avancado","osint-por-tarefa","cloud-cenarios-defensivos","comunidades-participacao","prompts-aplicados","appsec-progressao","adversary-awareness"}
+            self.assertGreaterEqual(len(data["modules"]),27)
+            required={"biblioteca-visual","trilha-iniciantes","oportunidades-temporais","cti-avancado","osint-por-tarefa","cloud-cenarios-defensivos","comunidades-participacao","prompts-aplicados","appsec-progressao","adversary-awareness","api-security","mobile-security","palestras-conferencias","mapa-funcoes-cyber","pesquisa-responsavel"}
             self.assertTrue(required.issubset({m["id"] for m in data["modules"]}))
             self.assertTrue(all((ROOT/"assets"/f"hub-{module_id}.svg").exists() for module_id in required))
             self.assertTrue(all((ROOT/"catalogo"/f"{module_id}.md").exists() for module_id in required))
@@ -55,7 +55,7 @@ class TestPortal(unittest.TestCase):
         self.assertIn("inconclusivo",classify(403))
         self.assertIn("confirmar",classify(404))
     def test_hub5_assets_and_navigation(self):
-        required={"biblioteca-visual","trilha-iniciantes","oportunidades-temporais","cti-avancado","osint-por-tarefa","cloud-cenarios-defensivos","comunidades-participacao","prompts-aplicados","appsec-progressao","adversary-awareness"}
+        required={"biblioteca-visual","trilha-iniciantes","oportunidades-temporais","cti-avancado","osint-por-tarefa","cloud-cenarios-defensivos","comunidades-participacao","prompts-aplicados","appsec-progressao","adversary-awareness","api-security","mobile-security","palestras-conferencias","mapa-funcoes-cyber","pesquisa-responsavel"}
         for module_id in required:
             ElementTree.parse(ROOT/"assets"/f"hub-{module_id}.svg")
             page=ROOT/"catalogo"/f"{module_id}.md"
