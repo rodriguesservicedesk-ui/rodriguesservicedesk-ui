@@ -41,3 +41,5 @@ Dossiê visual de três leituras por tema, com síntese autoral e uma aplicaçã
 - [ ] O resultado foi revisado e inclui próximo passo mensurável.
 
 > Conteúdo educacional e defensivo. Pratique somente em ambientes próprios ou autorizados e confirme condições nas fontes oficiais.
+
+**Organização complementar:** [Estante Técnica Responsável](estante-tecnica.md) — onze áreas, estados de leitura e fontes legais.

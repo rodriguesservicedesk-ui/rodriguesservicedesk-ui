@@ -37,4 +37,4 @@ Ficha de leitura com autor, edição, ISBN se comprovado, licença, objetivo e s
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
 
-**Aprofundamento Hub 5.0:** [Biblioteca visual por tema](biblioteca-visual.md).
+**Aprofundamento Hub 5.2:** [Biblioteca visual por tema](biblioteca-visual.md) · [Estante Técnica Responsável](estante-tecnica.md).

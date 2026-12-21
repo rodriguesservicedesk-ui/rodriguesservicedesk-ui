@@ -22,6 +22,7 @@ Obrigado por ajudar a manter o Cyber Knowledge Hub útil, organizado e atualizad
 - Em palestras e conferências, confirme autoria, evento, data e fonte original; produza síntese própria em vez de transcrição extensa.
 - Em mapas de funções, descreva tarefas e competências com fontes rastreáveis, sem prometer contratação ou salário.
 - Em pesquisa responsável, defina finalidade, escolha a fonte menos invasiva, minimize dados e documente retenção e descarte.
+- Em leituras técnicas, registre autoria, edição, ISBN somente se confirmado, fonte legal, licença, idioma, custo e estado; não hospede PDFs, capas ou trechos extensos sem autorização.
 
 ## Ficha de recurso
 

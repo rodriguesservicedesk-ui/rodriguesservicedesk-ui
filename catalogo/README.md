@@ -6,7 +6,7 @@
 
 [🏠 Perfil](../README.md) · [🇺🇸 English](../README.en.md) · [🗺️ Certificações](roadmap-certificacoes.md) · [📋 Como contribuir](../CONTRIBUTING.md) · [📅 Atualizações](../CHANGELOG.md)
 
-## 🌐 Explore o Hub 5.1
+## 🌐 Explore o Hub 5.2
 
 [🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [🧪 Laboratórios e modelos](laboratorios.md) · [📋 Glossário](glossario.md)
 
@@ -44,6 +44,7 @@ Cada central nova combina capa exclusiva, fluxo prático, referências seleciona
 | [![Segurança de APIs](../assets/hub-api-security.svg)](api-security.md) | [![Mobile Security](../assets/hub-mobile-security.svg)](mobile-security.md) |
 | [![Palestras e Conferências](../assets/hub-palestras-conferencias.svg)](palestras-conferencias.md) | [![Mapa de Funções em Cyber](../assets/hub-mapa-funcoes-cyber.svg)](mapa-funcoes-cyber.md) |
 | [![Pesquisa Responsável](../assets/hub-pesquisa-responsavel.svg)](pesquisa-responsavel.md) | **Fluxos, evidências e modelos reutilizáveis** |
+| [![Estante Técnica Responsável](../assets/hub-estante-tecnica.svg)](estante-tecnica.md) | **11 áreas, estados de leitura e fontes legais** |
 
 ## 📚 Biblioteca de recursos
 
