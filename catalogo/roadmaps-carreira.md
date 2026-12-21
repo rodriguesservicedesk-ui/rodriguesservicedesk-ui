@@ -4,6 +4,8 @@
 
 [🏠 Central](README.md) · [🎓 Certificações](roadmap-certificacoes.md)
 
+[🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)
+
 Escolha uma rota conforme seus objetivos. As sequências são recomendações pedagógicas, não requisitos universais de contratação.
 
 | Rota | Fundamentos | Intermediário | Projeto de portfólio |
@@ -27,9 +29,9 @@ Escolha uma rota conforme seus objetivos. As sequências são recomendações pe
 
 ## 📖 Referências oficiais
 
-- [Microsoft PL-300 — laboratórios](https://github.com/MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst) — práticas de análise de dados com Power BI.
-- [NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) — descrição de papéis, tarefas e competências em cibersegurança.
-- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — recomendações técnicas de segurança de aplicações.
-- [roadmap.sh](https://roadmap.sh/) — mapas de estudo por tecnologia e função.
+- [Microsoft PL-300 — laboratórios](https://github.com/MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst) — práticas de análise de dados com Power BI. · **Todos os níveis** · Português (título) · Acesso público ao material (indício; licença/preço a confirmar)
+- [NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) — descrição de papéis, tarefas e competências em cibersegurança. · **Todos os níveis** · A confirmar · A confirmar
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — recomendações técnicas de segurança de aplicações. · **Todos os níveis** · Inglês (título) · A confirmar
+- [roadmap.sh](https://roadmap.sh/) — mapas de estudo por tecnologia e função. · **Todos os níveis** · A confirmar · A confirmar
 
 Revisão editorial: 20/12/2026.

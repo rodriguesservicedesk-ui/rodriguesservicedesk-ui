@@ -16,3 +16,10 @@
 ### Próximas revisões
 
 Atualizar destinos redirecionados e encurtados, confirmar disponibilidade de cursos e vouchers, completar fichas editoriais e verificar recursos pendentes sem remover referências apenas por falhas temporárias.
+
+
+## 20/12/2026 — Curadoria e triagem de links
+
+- Índice CSV com classificação editorial, evidência de idioma e custo e resultados de auditoria.
+- Destinos com erros 404/410 isolados para revisão; substituições oficiais quando localizadas.
+- Navegação preservada; bloqueios e timeouts identificados separadamente.

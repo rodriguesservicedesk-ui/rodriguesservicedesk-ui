@@ -22,17 +22,17 @@
 | Catálogo | Recursos | Área |
 |---|---:|---|
 | [🧰 Ferramentas e projetos técnicos](repositorios.md) | 78 | Ferramentas de segurança, defesa, redes, AppSec, Cloud e IoT. |
-| [🎓 Academia de formação](formacao.md) | 165 | Cursos, capacitações e certificações. |
-| [📖 Biblioteca técnica](referencias.md) | 91 | Documentações, conceitos técnicos, referências e laboratórios. |
-| [🎙️ Mídias e comunidades](canais-e-comunidades.md) | 271 | YouTube, podcasts, palestras, newsletters, notícias e comunidades. |
-| [🧭 Recursos essenciais](recursos-essenciais.md) | 178 | Carreira, livros, plataformas educacionais, CTF, VMs e APIs. |
-| [💻 Formação técnica](formacao-tecnica.md) | 582 | Linguagens, sistemas, redes, Docker e hardware. |
-| [⚙️ Back-end e frameworks](dev-backend-linguagens.md) | 468 | Linguagens de programação, back-end e frameworks. |
-| [☁️ Infraestrutura e DevOps](dev-infra-devops.md) | 152 | Cloud, Git, gerenciamento e infraestrutura. |
-| [🎨 Front-end e design](dev-frontend-design.md) | 565 | Interfaces, design digital e desenvolvimento web. |
-| [🤖 Dados e inteligência artificial](dev-dados-ia.md) | 172 | Bancos de dados, ciência de dados e IA. |
-| [📱 Desenvolvimento mobile](dev-mobile.md) | 101 | Tecnologias e recursos para dispositivos móveis. |
-| [🚀 Carreira e ferramentas Dev](dev-carreira-ferramentas.md) | 365 | Produtividade, aprendizagem e desenvolvimento profissional. |
+| [🎓 Academia de formação](formacao.md) | 148 | Cursos, capacitações e certificações. |
+| [📖 Biblioteca técnica](referencias.md) | 90 | Documentações, conceitos técnicos, referências e laboratórios. |
+| [🎙️ Mídias e comunidades](canais-e-comunidades.md) | 262 | YouTube, podcasts, palestras, newsletters, notícias e comunidades. |
+| [🧭 Recursos essenciais](recursos-essenciais.md) | 174 | Carreira, livros, plataformas educacionais, CTF, VMs e APIs. |
+| [💻 Formação técnica](formacao-tecnica.md) | 573 | Linguagens, sistemas, redes, Docker e hardware. |
+| [⚙️ Back-end e frameworks](dev-backend-linguagens.md) | 451 | Linguagens de programação, back-end e frameworks. |
+| [☁️ Infraestrutura e DevOps](dev-infra-devops.md) | 150 | Cloud, Git, gerenciamento e infraestrutura. |
+| [🎨 Front-end e design](dev-frontend-design.md) | 555 | Interfaces, design digital e desenvolvimento web. |
+| [🤖 Dados e inteligência artificial](dev-dados-ia.md) | 167 | Bancos de dados, ciência de dados e IA. |
+| [📱 Desenvolvimento mobile](dev-mobile.md) | 97 | Tecnologias e recursos para dispositivos móveis. |
+| [🚀 Carreira e ferramentas Dev](dev-carreira-ferramentas.md) | 354 | Produtividade, aprendizagem e desenvolvimento profissional. |
 
 ## 🧩 Explore visualmente
 
@@ -45,10 +45,16 @@
 | [![🎨 Front-end e design](../assets/dev-frontend-design.svg)](dev-frontend-design.md) | [![🤖 Dados e inteligência artificial](../assets/dev-dados-ia.svg)](dev-dados-ia.md) |
 | [![📱 Desenvolvimento mobile](../assets/dev-mobile.svg)](dev-mobile.md) | [![🚀 Carreira e ferramentas Dev](../assets/dev-carreira-ferramentas.svg)](dev-carreira-ferramentas.md) |
 
+## 🏷️ Pesquisa por nível, idioma e custo
+
+- [📥 Índice CSV classificável](indice-recursos.csv) — 3.151 endereços distintos, em ordem alfabética, com categoria, nível recomendado, idioma, custo e estado da triagem.
+- [📋 Critérios e relatório de qualidade](qualidade-links.md)
+- [🧾 Histórico de links em revisão](links-em-revisao.md)
+
 ## 🔎 Qualidade e manutenção
 
 - Os números se referem ao inventário-base, não somam referências repetidas nas centrais temáticas.
-- Recursos são organizados por especialidade e ordem alfabética dentro de cada seção. As fichas detalhadas recebem nível, custo, idioma e última revisão quando confirmados.
+- Recursos são organizados por especialidade e ordem alfabética dentro de cada seção. As fichas e o índice recebem classificação editorial, com evidência ou indicação de pendência.
 - Consulte [critérios editoriais](../CONTRIBUTING.md) e [histórico de atualizações](../CHANGELOG.md).
 - Verifique no destino preços, requisitos, disponibilidade e licenças; uma consulta inconclusiva não significa link quebrado.
 

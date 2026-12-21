@@ -4,6 +4,8 @@
 
 [🏠 Central](README.md) · [🎓 Academia](formacao.md) · [🧭 Certificações](roadmap-certificacoes.md)
 
+[🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)
+
 Acompanhe ofertas de capacitação sem confundir **curso gratuito**, **exame gratuito**, **certificado de conclusão** e **voucher profissional**.
 
 > Revisão: 20/12/2026. Não há promessa de gratuidade ou elegibilidade futura; confirme condições no destino antes de inscrição ou pagamento.

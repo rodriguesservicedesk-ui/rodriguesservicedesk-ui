@@ -4,6 +4,8 @@
 
 [🏠 Central](README.md) · [🗺️ Carreiras](roadmaps-carreira.md) · [🎓 Certificações](roadmap-certificacoes.md)
 
+[🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)
+
 Aprenda a **detectar, investigar e responder** com telemetria de laboratórios e ambientes autorizados.
 
 > Revisão editorial: 20/12/2026. Nível é uma orientação pedagógica. Consulte licenças, preços e requisitos nas páginas oficiais.

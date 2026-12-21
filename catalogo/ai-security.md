@@ -4,6 +4,8 @@
 
 [🏠 Central](README.md) · [📊 Dados e IA](dev-dados-ia.md) · [🗺️ Carreiras](roadmaps-carreira.md)
 
+[🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)
+
 Segurança de modelos, aplicações, dados e agentes de IA. A revisão humana e a privacidade fazem parte do ciclo.
 
 > Revisão editorial: 20/12/2026. Os níveis são recomendações didáticas, não pré-requisitos oficiais.
