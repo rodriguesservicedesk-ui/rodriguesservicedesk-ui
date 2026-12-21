@@ -12,13 +12,13 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 🎮 Sites para aprender a programar jogando
 
-- [CheckiO](https://checkio.org) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
-- [Code](https://code.org/minecraft) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
-- [Code Combat](https://br.codecombat.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
+- [CheckiO](https://checkio.org) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Gratuito (consulta à listagem; prática exige conta; planos a confirmar)
+- [Code](https://code.org/minecraft) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Gratuito (consulta ao catálogo de atividades; condições por atividade)
+- [Code Combat](https://br.codecombat.com) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Freemium (acesso básico e níveis premium)
 - [Code Monkey](https://codemonkey.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
-- [CodeWars](https://www.codewars.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
+- [CodeWars](https://www.codewars.com) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Freemium (prática básica e assinatura Red)
 - [Coding Games](https://www.codingame.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
-- [CSS Grid Attack](https://codingfantasy.com/games/css-grid-attack) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
+- [CSS Grid Attack](https://codingfantasy.com/games/css-grid-attack) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · A confirmar
 - [Edabit](https://edabit.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
 - [Flexbox Defense](http://www.flexboxdefense.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
 - [Flexbox Zombie](https://mastery.games/flexboxzombies) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
@@ -410,7 +410,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 🔤 Linguagens de programação
 
 - [C#](https://docs.microsoft.com/pt-br/dotnet/csharp) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
-- [Clojure](https://clojure.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Clojure](https://clojure.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (código aberto; licença EPL)
 - [Dart](https://dart.dev) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Elixir](https://elixir-lang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [F#](https://docs.microsoft.com/pt-br/dotnet/fsharp) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)

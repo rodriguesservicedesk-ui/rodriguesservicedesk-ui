@@ -45,3 +45,8 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 - Três URLs canônicas atualizadas (Bootstrap, Brackets e Linux Journey), sem perda de registros. Atom é referência histórica; Attack-Defense redireciona ao INE Skill Dive; artigo APIsec de 2021 sinalizado.
 - Auditoria da main #50829817175: 3.176/3.176 URLs processadas, 2.821 HTTP 2xx, 355 demais, 87 retentativas. Resultado técnico não garante conteúdo ou gratuidade.
 - [Evidências do lote 05](validacao-individual-lote-05.md).
+
+## Lote individual 06 — 21/12/2026
+
+- 38 fichas revistas; 3.176 URLs únicas; 1421 idiomas e 847 custos literalmente A confirmar. Indícios e condições variáveis ainda exigem revisão. Cinco destinos atualizados, sem perda de registros.
+- [Escopo e fontes individuais](validacao-individual-lote-06.md). Não confundir consulta editorial com auditoria HTTP.

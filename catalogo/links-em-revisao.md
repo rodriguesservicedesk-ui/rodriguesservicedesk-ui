@@ -121,3 +121,15 @@ URLs originais preservadas como texto para revisão; não são recomendações a
 - Bootstrap: `https://www.getbootstrap.com` → [fonte consultada](https://getbootstrap.com/). Site canônico declara licenças de código e documentação; www redireciona ao endereço principal.
 - Brackets: `http://brackets.io` → [fonte consultada](https://brackets.io/). Página oficial recomenda Phoenix Code; preservar Brackets como referência legada.
 - Linux Journey: `https://linuxjourney.com` → [fonte consultada](https://labex.io/linuxjourney). Página de destino confirma continuidade oficial e gratuita do projeto no LabEx.
+
+## Lote 06 — 21/12/2026
+
+- **Blockchain Threat Intelligence** — `https://newsletter.blockthreat.io` → `https://blockthreat.com/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Blue Team Cheatsheets** — `https://guidance.ctag.org.uk/blue-team-cheatsheet` → `https://guidance.ctag.org.uk/blue-team-cheatsheet`. Revisão editorial: destino atual não corresponde à ficha original.
+- **BugBountyHunter** — `https://www.bugbountyhunter.com` → `https://www.bugbountyhunter.com`. Revisão editorial: plataforma antiga; desafios podem não funcionar.
+- **ChatGPT** — `https://chat.openai.com` → `https://chatgpt.com/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Claude** — `https://claude.ai` → `https://claude.ai`. Acesso direto inconclusivo; oferta confirmada na página oficial de preços.
+- **CodeBlocks** — `http://www.codeblocks.org` → `https://www.codeblocks.org/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **CoderByte** — `https://coderbyte.com` → `https://coderbyte.com`. Revisão editorial: página principal voltada a recrutamento; verificar acesso educacional.
+- **Communications Security** — `https://www.ukcybersecuritycouncil.org.uk/qualifications-and-careers/careers-route-map/cryptography-communications-security` → `https://www.ukcybersecuritycouncil.org.uk/specialisms/cryptography-and-communications-security`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **CSS Grid Garden** — `http://cssgridgarden.com` → `https://cssgridgarden.com/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).

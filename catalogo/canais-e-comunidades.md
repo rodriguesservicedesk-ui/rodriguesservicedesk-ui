@@ -87,11 +87,11 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Adventures of Alice and Bob](https://www.beyondtrust.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (episódios e página consultados) · Acesso público (listagem e player de episódios)
 - [BarCode Cybersecurity Podcast](https://thebarcodepodcast.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Breaking Down Security](https://www.brakeingsecurity.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [Click Here](https://therecord.media/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Click Here](https://therecord.media/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem pública de episódios)
 - [Crypto-Gram Security Podcast](https://crypto-gram.libsyn.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
-- [Cyber Crime Junkies](https://cybercrimejunkies.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Cyber Crime Junkies](https://cybercrimejunkies.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem de episódios; ofertas separadas)
 - [Cyber Security Headlines by the CISO Series](https://cisoseries.com/category/podcast/cyber-security-headlines) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar · ⚠️ Auditoria: 403
-- [Cyber Work](https://www.infosecinstitute.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [Cyber Work](https://www.infosecinstitute.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem de episódios; formação separada)
 - [Cybersecurity Today by ITWC](https://open.spotify.com/show/2YiPcnkJLIcxtQ04nCfaSu) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Cyberside Chats](https://open.spotify.com/show/6kqTXF20QV3gphPsikl1Uo) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [CyberWire Daily](https://thecyberwire.com/podcasts/daily-podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
@@ -204,7 +204,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [AdvisoryWeek](https://advisoryweek.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [API Security Newsletter](https://apisecurity.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página e artigos consultados) · Acesso público (artigos; cadastro para newsletter)
 - [AWS Security Digest](https://awssecuritydigest.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
-- [Blockchain Threat Intelligence](https://newsletter.blockthreat.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [Blockchain Threat Intelligence](https://blockthreat.com/) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Gratuito (arquivo público; condições de assinatura variam)
 - [CyberSecNewsWeekly](https://buttondown.email/CybersecNewsWeekly) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Gov Info Security](https://www.govinfosecurity.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Graham Cluley](https://grahamcluley.com/gchq-newsletter) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
@@ -229,11 +229,11 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [All InfoSec News](https://allinfosecnews.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [BleepingComputer](https://www.bleepingcomputer.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (notícias consultadas) · Acesso público (notícias; outras condições variáveis)
 - [Comodo News](https://blog.comodo.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [CSO Online](https://www.csoonline.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [CSO Online](https://www.csoonline.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem; acesso integral varia)
 - [CVE Trends](https://cvetrends.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Cyber Defense Magazine](https://www.cyberdefensemagazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Cyber Magazine](https://cybermagazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Cyber Security Review](https://www.cybersecurity-review.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Cyber Magazine](https://cybermagazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem de notícias; acesso integral varia)
+- [Cyber Security Review](https://www.cybersecurity-review.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem; publicações integrais podem variar)
 - [Cybers Guards](https://cybersguards.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Cybersecurity Insiders](https://www.cybersecurity-insiders.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Daniel Miessler](https://danielmiessler.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar

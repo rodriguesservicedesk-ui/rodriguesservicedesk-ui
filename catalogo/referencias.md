@@ -47,7 +47,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 - [CTI Self Study Plan Part 2- Katie Nickels](https://medium.com/katies-five-cents/a-cyber-threat-intelligence-self-study-plan-part-2-d04b7a529d36) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [CTI Study Plan - Andy Piazza](https://klrgrz.medium.com/cyber-threat-intelligence-study-plan-c60484d319cb) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Cyber Threat Intelligence: A Product Without a Process?](https://www.tandfonline.com/doi/full/10.1080/08850607.2020.1780062) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [CyberKillChain - e outras coisas](https://www.sans.org/blog/cyber-kill-chain-mitre-attack-purple-team) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
+- [CyberKillChain - e outras coisas](https://www.sans.org/blog/cyber-kill-chain-mitre-attack-purple-team) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Inglês (página consultada) · Gratuito (consulta ao artigo público)
 - [Estudo RAND sobre inteligência](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA300/RRA382-1/RAND_RRA382-1.pdf) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Português (título) · A confirmar · ⚠️ Auditoria: 403
 - [Foundation of Operationalizing MITRE ATT&CK](https://academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
 - [Limites da análise de malware](https://www.dragos.com/wp-content/uploads/Threat-Intelligence-and-the-Limits-of-Malware-Analysis.pdf) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Português (título) · A confirmar · ⚠️ Auditoria: 403
@@ -70,8 +70,8 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 
 ## 🤖 IA e produtividade
 
-- [ChatGPT](https://chat.openai.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
-- [Claude](https://claude.ai) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [ChatGPT](https://chatgpt.com/) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Inglês (página consultada) · Freemium (plano gratuito limitado e planos pagos)
+- [Claude](https://claude.ai) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Inglês (página oficial de preços) · Freemium (plano gratuito limitado e planos pagos)
 - [Curso de engenharia de prompt](https://learnprompting.org/pt/docs/intro) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · A confirmar
 - [Devicon](https://devicon.dev) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
 - [Engenharia de Prompt — Alura](https://www.alura.com.br/artigos/engenharia-prompt) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · A confirmar
