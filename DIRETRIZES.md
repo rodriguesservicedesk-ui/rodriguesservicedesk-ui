@@ -46,6 +46,9 @@ Use nomes em `kebab-case`, links relativos para arquivos internos e URLs diretas
 - Não hospedar PDFs, livros, cursos, capas, vídeos ou trechos extensos sem autorização.
 - Relacionar cada referência a uma tarefa, modelo, laboratório ou evidência de aprendizagem.
 - Revisar recomendações quando a tecnologia, o provedor ou as condições forem temporais.
+- Não mencionar, promover nem direcionar visitantes para outros perfis ou repositórios GitHub nas novas páginas, capas, destaques ou navegação pública do projeto.
+- Usar repositórios de terceiros somente como fonte de pesquisa comparativa interna; registrar a origem na auditoria privada do Drive, sem copiar identidade, texto, imagem, estrutura proprietária ou lista.
+- Na experiência pública, priorizar conteúdo autoral, links internos do próprio Hub e fontes oficiais indispensáveis, evitando transformar o perfil em vitrine de outros repositórios.
 
 ## 5. Segurança, privacidade e uso responsável
 

@@ -57,7 +57,7 @@ Revisão editorial: 20/12/2026.
 | Dados e BI | [Dados e IA](dev-dados-ia.md) | Dashboard com dados abertos |
 | Docência | [Academia](academia.md) · [Prompts](prompts.md) | Aula, rubrica e avaliação |
 
-## Hub 5.2 · progressões complementares
+## Hub 5.3 · progressões complementares
 
 | Necessidade | Central | Evidência principal |
 |---|---|---|
@@ -77,3 +77,4 @@ Revisão editorial: 20/12/2026.
 | Escolher uma função | [Mapa de Funções em Cyber](mapa-funcoes-cyber.md) | Comparativo e plano 30/60/90 |
 | Pesquisar com método | [Pesquisa Responsável](pesquisa-responsavel.md) | Matriz fonte-finalidade-risco e descarte |
 | Organizar leituras técnicas | [Estante Técnica Responsável](estante-tecnica.md) | Onze áreas, fichas legais e aplicação prática |
+| Atuar como engenheiro de AppSec | [Engenharia AppSec na Prática](engenharia-appsec.md) | Dossiê com código, ameaças, esteira, comunicação e maturidade |

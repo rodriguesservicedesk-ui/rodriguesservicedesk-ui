@@ -35,4 +35,4 @@ Entregar modelo de ameaças com diagrama de confiança, requisitos e testes de c
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
 
-**Aprofundamento Hub 5.1:** [AppSec por progressão](appsec-progressao.md) · [Segurança de APIs](api-security.md) · [Mobile Security](mobile-security.md).
+**Aprofundamento Hub 5.3:** [AppSec por progressão](appsec-progressao.md) · [Engenharia AppSec na Prática](engenharia-appsec.md) · [Segurança de APIs](api-security.md) · [Mobile Security](mobile-security.md).

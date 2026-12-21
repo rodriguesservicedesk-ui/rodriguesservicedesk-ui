@@ -19,7 +19,7 @@ Cybersecurity, software development, AI and technology education. I connect ongo
 | 🗺️ Certifications | [Certification roadmap](catalogo/roadmap-certificacoes.md) |
 | 📚 Full library | [Browse 12 core catalogs](catalogo/README.md) |
 
-## Hub 5.2 · sixteen guided centers
+## Hub 5.3 · seventeen guided centers
 
 | Center | Purpose |
 |---|---|
@@ -39,8 +39,9 @@ Cybersecurity, software development, AI and technology education. I connect ongo
 | [Cyber roles map](catalogo/mapa-funcoes-cyber.md) | Work roles, tasks, skills, evidence and 30/60/90 plans |
 | [Responsible research tools](catalogo/pesquisa-responsavel.md) | Purpose, minimization, provenance and responsible closure |
 | [Responsible technical bookshelf](catalogo/estante-tecnica.md) | Eleven themes, reading states, legal sources and applied notes |
+| [AppSec Engineering in Practice](catalogo/engenharia-appsec.md) | Code review, threat modeling, delivery gates, communication and maturity |
 
-The main inventory contains **3,176 entries** and the profile now presents **45 modules and centers**. The specialist hubs are cross-cutting learning paths, not additional unique-entry counts. Catalog content is primarily in Portuguese; the English portal provides navigation.
+The main inventory contains **3,176 entries** and the profile now presents **46 modules and centers**. The specialist hubs are cross-cutting learning paths, not additional unique-entry counts. Catalog content is primarily in Portuguese; the English portal provides navigation.
 
 ## Professional interests
 
