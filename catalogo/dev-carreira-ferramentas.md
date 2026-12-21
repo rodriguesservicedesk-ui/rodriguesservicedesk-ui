@@ -62,7 +62,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [FalaDev](https://open.spotify.com/show/3TNsKUGlP9YbV1pgy3ACrW) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Fora da Norma](https://www.youtube.com/channel/UCPA5AzEp_MGEVTDSVCkgShg) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [Fronteiras da Ciência](http://www.ufrgs.br/frontdaciencia) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (título) · A confirmar
-- [Hipsters.tech](https://hipsters.tech) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Hipsters.tech](https://www.hipsters.tech/) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (página e descrições consultadas) · Acesso público (episódios e notas)
 - [Lambda3](https://www.lambda3.com.br/tag/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: ERROR
 - [NerdCast](https://jovemnerd.com.br/nerdcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar
 - [Pizza de dados](https://pizzadedados.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
@@ -181,10 +181,10 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Digital Innovation One](https://www.dio.me/en) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · A confirmar
 - [edX](https://www.edx.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [FIAPx](https://www.fiap.com.br/fiapx) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Português (indício) · A confirmar
-- [FrontEndMaster](https://frontendmasters.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
-- [GeeksForGeeks](https://www.geeksforgeeks.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [Master.dev (Frontend Masters)](https://master.dev/) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Freemium (cursos selecionados gratuitos e assinatura)
+- [GeeksForGeeks](https://www.geeksforgeeks.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Acesso público (catálogo; cursos e planos variam)
 - [Hackereath](https://www.hackerearth.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
-- [HackerRank](https://www.hackerrank.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [HackerRank](https://www.hackerrank.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Acesso gratuito (conta de prática; serviços empresariais pagos)
 - [Kaggle](https://www.kaggle.com/learn) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [Khan Academy](https://pt.khanacademy.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [Origamid](https://www.origamid.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
@@ -220,9 +220,9 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [DevChallenge](https://www.devchallenge.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar
 - [DevChallenges.io](https://devchallenges.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Acesso gratuito (currículo inicial anunciado; outros planos a confirmar)
 - [Exercism.io](https://exercism.org/) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (exercícios e mentoria anunciados)
-- [Front End Challanged Club](https://piccalil.li/category/front-end-challenges-club) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Front End Challanged Club](https://piccalil.li/category/front-end-challenges-club/) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Acesso público (arquivo de desafios)
 - [Frontend Challengens](https://github.com/felipefialho/frontend-challenges) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
-- [Frontend Mentor](https://www.frontendmentor.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Frontend Mentor](https://www.frontendmentor.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Freemium (desafios gratuitos e Pro)
 - [HackTheBox](https://www.hackthebox.eu) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [LeetCode](https://leetcode.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [OsProgramadores](https://osprogramadores.com/desafios) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
@@ -261,7 +261,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [CodeBlocks](https://www.codeblocks.org/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (software livre GPLv3)
 - [Dev C++](https://sourceforge.net/projects/orwelldevcpp) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (IDE de código aberto; versão legada)
 - [Eclipse](https://www.eclipse.org/downloads) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (downloads; licenças por projeto)
-- [Geany](https://geany.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Geany](https://geany.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (IDE de código aberto GPL-2.0)
 - [IntelliJ IDEA](https://www.jetbrains.com/idea) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [LunarVim](https://www.lunarvim.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [NeoVim](https://neovim.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -390,8 +390,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [CSS Viewer](https://chrome.google.com/webstore/detail/cssviewer/ggfgijbpiheegefliciemofobhmofgce?hl=pt-BR) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [daily.dev](https://chrome.google.com/webstore/detail/dailydev-the-homepage-dev/jlmpjdjjbgclbocgajdjefcidcncaied) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Dark Reader](https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh?hl=pt-BR) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
-- [File Icons for GitHub and GitLab](https://chrome.google.com/webstore/detail/file-icons-for-github-and/ficfmibkjjnpogdcfhfokmihanoldbfe) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [GoFullPage](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [File Icons for GitHub and GitLab](https://chromewebstore.google.com/detail/file-icons-for-github-and/ficfmibkjjnpogdcfhfokmihanoldbfe) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · Inglês (idioma declarado na loja) · A confirmar
+- [GoFullPage](https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (extensão com editor Premium)
 - [Octotree](https://chrome.google.com/webstore/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Vue Devtools](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=pt-BR) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg) — Recurso para extensões para o seu navegador; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
