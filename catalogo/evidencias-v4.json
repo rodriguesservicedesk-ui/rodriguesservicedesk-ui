@@ -403,5 +403,85 @@
     "date": "2026-12-21",
     "source": "https://www.fortinet.com/training/cybersecurity-professionals",
     "scope": "Portal oficial em inglês; opções localizadas não confirmam idioma de cada curso."
+  },
+  "https://dotnetfiddle.net": {
+    "date": "2026-12-21",
+    "source": "https://dotnetfiddle.net/",
+    "scope": "Interface e editor consultados; não confirmei preços nem condições de execução."
+  },
+  "https://100dayscss.com": {
+    "date": "2026-12-21",
+    "source": "https://100dayscss.com/",
+    "scope": "Desafios e exemplos consultáveis; envio depende de CodePen, sem confirmação de planos dessa plataforma."
+  },
+  "https://www.1001fonts.com": {
+    "date": "2026-12-21",
+    "source": "https://www.1001fonts.com/",
+    "scope": "Catálogo anuncia fontes gratuitas e separa licenças comerciais; conferir cada fonte."
+  },
+  "http://www.1freehosting.com": {
+    "date": "2026-12-21",
+    "source": "https://1freehosting.com/",
+    "scope": "Destino mudou para serviço de publicação estática; não confirma equivalência ao serviço legado, revisar antes de recomendar."
+  },
+  "https://delinea.com/events/podcasts": {
+    "date": "2026-12-21",
+    "source": "https://delinea.com/events/podcasts",
+    "scope": "Página oficial lista episódios e links para ouvir; não confirma custos de terceiros."
+  },
+  "https://www.kapwing.com/404-illustrations": {
+    "date": "2026-12-21",
+    "source": "https://www.kapwing.com/404-illustrations",
+    "scope": "Página de ilustrações acessível; não localizei declaração de licença/uso gratuito."
+  },
+  "https://github.com/digitalmethodsinitiative/4cat": {
+    "date": "2026-12-21",
+    "source": "https://github.com/digitalmethodsinitiative/4cat",
+    "scope": "README declara MPL 2.0; não implica gratuidade de hospedagem, APIs ou serviços externos."
+  },
+  "https://www.4devs.com.br": {
+    "date": "2026-12-21",
+    "source": "https://www.4devs.com.br/",
+    "scope": "Página anuncia ferramentas online gratuitas; usar somente dados fictícios para testes autorizados."
+  },
+  "https://github.com/he4rt/4noobs": {
+    "date": "2026-12-21",
+    "source": "https://github.com/he4rt/4noobs",
+    "scope": "Índice público de materiais; licenças e acesso aos links externos são independentes."
+  },
+  "https://7minsec.com": {
+    "date": "2026-12-21",
+    "source": "https://7minsec.com/",
+    "scope": "Página disponibiliza podcast e notas; serviços e treinamentos não incluídos."
+  },
+  "https://thecyberwire.com/podcasts/8th-layer-insights": {
+    "date": "2026-12-21",
+    "source": "https://thecyberwire.com/podcasts/8th-layer-insights",
+    "scope": "Arquivo com player, descrições em inglês e RSS; não se afirma idioma de todo áudio."
+  },
+  "https://absoluteappsec.com": {
+    "date": "2026-12-21",
+    "source": "https://absoluteappsec.com/",
+    "scope": "Página apresenta episódios; não implica gratuidade de cursos ou mercadorias."
+  },
+  "https://www.abstractfonts.com": {
+    "date": "2026-12-21",
+    "source": "https://www.abstractfonts.com/",
+    "scope": "Lista fontes com licença de uso pessoal ou livre; verificar cada licença."
+  },
+  "https://color.adobe.com/pt/create/color-wheel": {
+    "date": "2026-12-21",
+    "source": "https://color.adobe.com/br/create/color-wheel",
+    "scope": "Destino em português redireciona à região BR com gerador de paletas; não confirma condições de exportação/conta."
+  },
+  "https://fonts.adobe.com": {
+    "date": "2026-12-21",
+    "source": "https://fonts.adobe.com/",
+    "scope": "Página informa fontes incluídas na assinatura; não implica acesso gratuito a todas."
+  },
+  "https://www.adobe.com/br/products/xd.html": {
+    "date": "2026-12-21",
+    "source": "https://www.adobe.com/br/products/xd.html",
+    "scope": "Página oficial informa manutenção; não confirma aquisição, preço ou acesso atual ao produto."
   }
 }
