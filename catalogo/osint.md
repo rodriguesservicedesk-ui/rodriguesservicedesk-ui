@@ -33,4 +33,4 @@ Verificar a consistência de dois conjuntos de dados públicos agregados; não i
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
 
-**Aprofundamento Hub 5.0:** [OSINT por tarefa](osint-por-tarefa.md).
+**Aprofundamento Hub 5.1:** [OSINT por tarefa](osint-por-tarefa.md) · [Ferramentas de Pesquisa Responsável](pesquisa-responsavel.md).

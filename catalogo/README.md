@@ -6,7 +6,7 @@
 
 [🏠 Perfil](../README.md) · [🇺🇸 English](../README.en.md) · [🗺️ Certificações](roadmap-certificacoes.md) · [📋 Como contribuir](../CONTRIBUTING.md) · [📅 Atualizações](../CHANGELOG.md)
 
-## 🌐 Explore o Hub 5.0
+## 🌐 Explore o Hub 5.1
 
 [🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [🧪 Laboratórios e modelos](laboratorios.md) · [📋 Glossário](glossario.md)
 
@@ -30,7 +30,7 @@
 | [![DFIR & Resposta a Incidentes](../assets/hub-dfir.svg)](dfir.md) | [![GRC & Privacidade](../assets/hub-grc.svg)](grc.md) |
 | [![Networking & Infrastructure](../assets/hub-networking.svg)](networking.md) | [![Cryptography Hub](../assets/hub-criptografia.svg)](criptografia.md) |
 
-## ✨ Expansão orientada 1–10
+## ✨ Expansão orientada
 
 Cada central nova combina capa exclusiva, fluxo prático, referências selecionadas, modelo reutilizável, entregável e critérios de aceitação.
 
@@ -41,6 +41,9 @@ Cada central nova combina capa exclusiva, fluxo prático, referências seleciona
 | [![OSINT por tarefa](../assets/hub-osint-por-tarefa.svg)](osint-por-tarefa.md) | [![Cloud: cenários defensivos](../assets/hub-cloud-cenarios-defensivos.svg)](cloud-cenarios-defensivos.md) |
 | [![Comunidades e participação](../assets/hub-comunidades-participacao.svg)](comunidades-participacao.md) | [![Prompts aplicados](../assets/hub-prompts-aplicados.svg)](prompts-aplicados.md) |
 | [![AppSec por progressão](../assets/hub-appsec-progressao.svg)](appsec-progressao.md) | [![Adversary Awareness](../assets/hub-adversary-awareness.svg)](adversary-awareness.md) |
+| [![Segurança de APIs](../assets/hub-api-security.svg)](api-security.md) | [![Mobile Security](../assets/hub-mobile-security.svg)](mobile-security.md) |
+| [![Palestras e Conferências](../assets/hub-palestras-conferencias.svg)](palestras-conferencias.md) | [![Mapa de Funções em Cyber](../assets/hub-mapa-funcoes-cyber.svg)](mapa-funcoes-cyber.md) |
+| [![Pesquisa Responsável](../assets/hub-pesquisa-responsavel.svg)](pesquisa-responsavel.md) | **Fluxos, evidências e modelos reutilizáveis** |
 
 ## 📚 Biblioteca de recursos
 

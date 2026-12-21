@@ -685,5 +685,160 @@
       }
     ],
     "project": "Tabletop fictício com matriz comportamento-controle-telemetria-resposta, sem procedimentos de intrusão."
+  },
+  {
+    "id": "api-security",
+    "icon": "🔗",
+    "title": "Segurança de APIs",
+    "desc": "Requisitos, autorização, validação e evidências para APIs seguras.",
+    "color": "#38d6c8",
+    "steps": [
+      "Definir ativos, consumidores, dados e fronteiras de confiança",
+      "Mapear autenticação, autorização, validação e limites de uso",
+      "Testar requisitos em API própria ou laboratório autorizado",
+      "Registrar achados, correções, reteste e riscos residuais"
+    ],
+    "resources": [
+      {
+        "title": "OWASP ASVS",
+        "url": "https://asvs.owasp.org/",
+        "description": "Requisitos verificáveis para aplicações e serviços."
+      },
+      {
+        "title": "API Security Testing Workshop",
+        "url": "https://www.youtube.com/watch?v=l0ISDMUpm68",
+        "description": "Oficina educacional para estudo em laboratório autorizado."
+      },
+      {
+        "title": "Segurança de APIs — Red Hat",
+        "url": "https://www.redhat.com/pt-br/topics/security/api-security",
+        "description": "Visão conceitual sobre riscos e controles em APIs."
+      }
+    ],
+    "project": "API fictícia com inventário de endpoints, matriz de autorização, requisitos de segurança, testes autorizados e relatório de reteste."
+  },
+  {
+    "id": "mobile-security",
+    "icon": "📱",
+    "title": "Mobile Security",
+    "desc": "Arquitetura, armazenamento, comunicação e privacidade em aplicações móveis.",
+    "color": "#70a5ff",
+    "steps": [
+      "Descrever plataforma, arquitetura, dados e permissões",
+      "Revisar armazenamento, comunicação, autenticação e privacidade",
+      "Avaliar aplicação própria ou laboratório autorizado",
+      "Priorizar correções, retestar e documentar limitações"
+    ],
+    "resources": [
+      {
+        "title": "Mobile Security — Oryon Farias",
+        "url": "https://www.youtube.com/watch?v=oMmzSbaj3Gk",
+        "description": "Palestra introdutória em português sobre segurança mobile."
+      },
+      {
+        "title": "Android com Kotlin",
+        "url": "https://www.youtube.com/watch?v=Iz08OTTjR04",
+        "description": "Base de desenvolvimento para compreender a superfície da aplicação."
+      },
+      {
+        "title": "OWASP Global",
+        "url": "https://www.youtube.com/c/OWASPGLOBAL",
+        "description": "Canal comunitário com conteúdo público de segurança de aplicações."
+      }
+    ],
+    "project": "Revisão defensiva de aplicativo de laboratório com diagrama, inventário de dados, checklist de controles e plano de correção."
+  },
+  {
+    "id": "palestras-conferencias",
+    "icon": "🎤",
+    "title": "Palestras e Conferências",
+    "desc": "Curadoria, fichamento e aplicação de conteúdo técnico apresentado ao vivo ou gravado.",
+    "color": "#ffb45d",
+    "steps": [
+      "Definir tema, pergunta de aprendizagem e nível",
+      "Confirmar autoria, evento, data e fonte original",
+      "Registrar ideias, evidências, dúvidas e referências citadas",
+      "Aplicar um insight e revisar o que mudou na prática"
+    ],
+    "resources": [
+      {
+        "title": "Atribuições de Ataques na Visão de CTI",
+        "url": "https://www.youtube.com/watch?v=JallvQuZXZA",
+        "description": "Palestra para refletir sobre atribuição, evidências e limites."
+      },
+      {
+        "title": "DevSecOps Desenvolvimento Seguro",
+        "url": "https://www.youtube.com/watch?v=_ngBWBkq6wA",
+        "description": "Conteúdo sobre integração de segurança ao desenvolvimento."
+      },
+      {
+        "title": "Defesa Cibernética",
+        "url": "https://www.youtube.com/watch?v=Sc1VQkN3xiw",
+        "description": "Palestra introdutória para ampliar repertório defensivo."
+      }
+    ],
+    "project": "Caderno de três palestras com ficha técnica, síntese autoral, referências verificadas e uma aplicação prática por conteúdo."
+  },
+  {
+    "id": "mapa-funcoes-cyber",
+    "icon": "🧭",
+    "title": "Mapa de Funções em Cyber",
+    "desc": "Papéis, tarefas, competências, evidências e rotas de desenvolvimento.",
+    "color": "#b894ff",
+    "steps": [
+      "Selecionar famílias de trabalho e funções de interesse",
+      "Comparar tarefas, conhecimentos, habilidades e contexto",
+      "Mapear lacunas e evidências já existentes",
+      "Definir experimento de carreira e revisão em 30/60/90 dias"
+    ],
+    "resources": [
+      {
+        "title": "NICE Framework",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+        "description": "Estrutura oficial de trabalho e competências em cibersegurança."
+      },
+      {
+        "title": "NICE Framework Resource Center",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+        "description": "Materiais para explorar papéis, tarefas e desenvolvimento."
+      },
+      {
+        "title": "roadmap.sh",
+        "url": "https://roadmap.sh/",
+        "description": "Mapas visuais complementares para tecnologias e funções."
+      }
+    ],
+    "project": "Mapa comparativo de cinco funções com tarefas, competências, lacunas, evidências e plano 30/60/90."
+  },
+  {
+    "id": "pesquisa-responsavel",
+    "icon": "🔎",
+    "title": "Ferramentas de Pesquisa Responsável",
+    "desc": "Seleção de fontes e ferramentas com finalidade, limites e proveniência.",
+    "color": "#45df91",
+    "steps": [
+      "Definir pergunta, finalidade, base de uso e limites",
+      "Selecionar a fonte menos invasiva e registrar termos",
+      "Coletar somente o necessário e preservar proveniência",
+      "Corroborar, declarar incertezas e encerrar com retenção mínima"
+    ],
+    "resources": [
+      {
+        "title": "Dados Abertos do Brasil",
+        "url": "https://dados.gov.br/",
+        "description": "Fonte oficial para exercícios com conjuntos de dados públicos."
+      },
+      {
+        "title": "Wayback Machine",
+        "url": "https://archive.org/web",
+        "description": "Consulta histórica sujeita a contexto, termos e limitações."
+      },
+      {
+        "title": "ANPD",
+        "url": "https://www.gov.br/anpd/pt-br",
+        "description": "Referências oficiais brasileiras sobre proteção de dados."
+      }
+    ],
+    "project": "Plano de pesquisa sobre tema não pessoal com matriz fonte-finalidade-risco, registro de proveniência e política de descarte."
   }
 ]

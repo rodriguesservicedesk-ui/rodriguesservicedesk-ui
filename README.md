@@ -21,7 +21,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 | Visão rápida | Conteúdo |
 |---|---|
 | 🔎 **3.176 URLs distintas** | Recursos pesquisáveis e organizados por categoria, nível, idioma e custo |
-| 🧭 **39 módulos e centrais** | Segurança, desenvolvimento, infraestrutura, IA, carreira e educação |
+| 🧭 **44 módulos e centrais** | Segurança, desenvolvimento, infraestrutura, IA, carreira e educação |
 | 🧪 **Aprendizagem aplicada** | Laboratórios, modelos, glossário, roadmaps e checklists |
 | 📋 **Curadoria transparente** | Critérios editoriais, evidências e histórico de qualidade dos links |
 
@@ -38,7 +38,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 
 [🔐 AppSec & DevSecOps](catalogo/appsec.md) · [🧠 Cyber Threat Intelligence](catalogo/cti.md) · [🔎 OSINT responsável](catalogo/osint.md) · [☁️ Cloud Security](catalogo/cloud-security.md) · [🚨 DFIR](catalogo/dfir.md) · [⚖️ GRC e Privacidade](catalogo/grc.md) · [🌐 Redes e Infraestrutura](catalogo/networking.md) · [🔐 Criptografia](catalogo/criptografia.md)
 
-### Hub 5.0 · expansão 1–10
+### Hub 5.1 · expansão orientada
 
 | | |
 |---|---|
@@ -47,6 +47,9 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 | [![OSINT por tarefa](assets/hub-osint-por-tarefa.svg)](catalogo/osint-por-tarefa.md) | [![Cloud: cenários defensivos](assets/hub-cloud-cenarios-defensivos.svg)](catalogo/cloud-cenarios-defensivos.md) |
 | [![Comunidades e participação](assets/hub-comunidades-participacao.svg)](catalogo/comunidades-participacao.md) | [![Prompts aplicados](assets/hub-prompts-aplicados.svg)](catalogo/prompts-aplicados.md) |
 | [![AppSec por progressão](assets/hub-appsec-progressao.svg)](catalogo/appsec-progressao.md) | [![Adversary Awareness](assets/hub-adversary-awareness.svg)](catalogo/adversary-awareness.md) |
+| [![Segurança de APIs](assets/hub-api-security.svg)](catalogo/api-security.md) | [![Mobile Security](assets/hub-mobile-security.svg)](catalogo/mobile-security.md) |
+| [![Palestras e Conferências](assets/hub-palestras-conferencias.svg)](catalogo/palestras-conferencias.md) | [![Mapa de Funções em Cyber](assets/hub-mapa-funcoes-cyber.svg)](catalogo/mapa-funcoes-cyber.md) |
+| [![Pesquisa Responsável](assets/hub-pesquisa-responsavel.svg)](catalogo/pesquisa-responsavel.md) | **5 novas centrais com modelos reutilizáveis** |
 
 [🏷️ Índice por nível, idioma e custo](catalogo/indice-recursos.csv) · [📋 Qualidade dos links](catalogo/qualidade-links.md) · [📅 Histórico de atualizações](CHANGELOG.md)
 

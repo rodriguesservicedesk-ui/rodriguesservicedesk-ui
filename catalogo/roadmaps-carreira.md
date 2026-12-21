@@ -57,7 +57,7 @@ Revisão editorial: 20/12/2026.
 | Dados e BI | [Dados e IA](dev-dados-ia.md) | Dashboard com dados abertos |
 | Docência | [Academia](academia.md) · [Prompts](prompts.md) | Aula, rubrica e avaliação |
 
-## Hub 5.0 · progressões complementares
+## Hub 5.1 · progressões complementares
 
 | Necessidade | Central | Evidência principal |
 |---|---|---|
@@ -71,3 +71,8 @@ Revisão editorial: 20/12/2026.
 | Usar IA com rigor | [Prompts aplicados](prompts-aplicados.md) | Cartões versionados com testes e salvaguardas |
 | Medir evolução AppSec | [AppSec por progressão](appsec-progressao.md) | Marcos, evidências e próximo nível |
 | Compreender adversários | [Adversary Awareness](adversary-awareness.md) | Tabletop defensivo comportamento-controle |
+| Proteger integrações | [Segurança de APIs](api-security.md) | Inventário, requisitos, testes e reteste |
+| Proteger aplicações móveis | [Mobile Security](mobile-security.md) | Revisão de arquitetura, dados e controles |
+| Aprender com eventos | [Palestras e Conferências](palestras-conferencias.md) | Caderno com síntese, fontes e aplicação |
+| Escolher uma função | [Mapa de Funções em Cyber](mapa-funcoes-cyber.md) | Comparativo e plano 30/60/90 |
+| Pesquisar com método | [Pesquisa Responsável](pesquisa-responsavel.md) | Matriz fonte-finalidade-risco e descarte |
