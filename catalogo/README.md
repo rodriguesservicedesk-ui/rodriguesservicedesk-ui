@@ -6,7 +6,7 @@
 
 [🏠 Perfil](../README.md) · [🇺🇸 English](../README.en.md) · [🗺️ Certificações](roadmap-certificacoes.md) · [📋 Como contribuir](../CONTRIBUTING.md) · [📅 Atualizações](../CHANGELOG.md)
 
-## 🌐 Explore o Hub 4.0
+## 🌐 Explore o Hub 4.1
 
 [🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [🧪 Laboratórios e modelos](laboratorios.md) · [📋 Glossário](glossario.md)
 
