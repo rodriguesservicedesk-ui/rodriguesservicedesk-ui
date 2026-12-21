@@ -53,7 +53,7 @@ flowchart TD
 |---|---|
 | [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | Conceitos básicos da nuvem AWS. |
 | [Certified in Cybersecurity (CC)](https://www.isc2.org/Certifications) | Fundamentos de segurança, riscos e operações; consulte a opção CC. |
-| [GSEC — GIAC Security Essentials](https://www.giac.org/certifications/security-essentials-gsec) | Fundamentos aplicados de defesa, redes e sistemas. |
+| [GSEC — GIAC Security Essentials](https://www.giac.org/certifications/security-essentials-gsec) | Fundamentos aplicados de defesa, redes e sistemas. Exame pago; [taxas oficiais](https://www.giac.org/pricing). |
 | [SC-900 — Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/) | Identidade, conformidade e segurança no ecossistema Microsoft. |
 
 ### 🌐 Redes e infraestrutura
