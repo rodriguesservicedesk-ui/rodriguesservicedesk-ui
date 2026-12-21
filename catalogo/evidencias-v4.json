@@ -268,5 +268,70 @@
     "date": "2026-12-20",
     "source": "https://attack.mitre.org/resources/learn-more-about-attack/training/cti/",
     "scope": "Página oficial atual oferece vídeos e exercícios públicos; acesso a credenciais separado."
+  },
+  "https://azure.microsoft.com/services/devops": {
+    "date": "2026-12-21",
+    "source": "https://azure.microsoft.com/pt-br/pricing/details/devops/azure-devops-services/",
+    "scope": "Página oficial de preços confirma plano básico limitado e modalidades pagas."
+  },
+  "https://www.docker.com/101-tutorial": {
+    "date": "2026-12-21",
+    "source": "https://www.docker.com/101-tutorial/",
+    "scope": "Tutorial em inglês acessível publicamente, com condições do produto separadas."
+  },
+  "https://www.pythoncheatsheet.org": {
+    "date": "2026-12-21",
+    "source": "https://labex.io/pythoncheatsheet/",
+    "scope": "Destino redirecionado a guia em inglês, com capítulos públicos e opção de login."
+  },
+  "https://www.pythonlikeyoumeanit.com": {
+    "date": "2026-12-21",
+    "source": "https://www.pythonlikeyoumeanit.com/",
+    "scope": "Página do autor declara gratuidade e indica versão chinesa."
+  },
+  "https://documentation.wazuh.com/current/getting-started/index.html": {
+    "date": "2026-12-21",
+    "source": "https://documentation.wazuh.com/current/getting-started/index.html",
+    "scope": "Documentação confirma software gratuito e aberto, distinguindo Wazuh Cloud."
+  },
+  "https://owasp.org/projects/genai-security": {
+    "date": "2026-12-21",
+    "source": "https://owasp.org/projects/genai-security",
+    "scope": "Página oficial indica orientações e recursos de acesso gratuito e código aberto."
+  },
+  "https://owasp.org/www-project-podcast": {
+    "date": "2026-12-21",
+    "source": "https://owasp.org/projects/podcast",
+    "scope": "Página consultada em inglês e lista pública; não verificados todos os episódios."
+  },
+  "https://linuxize.com": {
+    "date": "2026-12-21",
+    "source": "https://linuxize.com/",
+    "scope": "Portal de tutoriais em inglês acessível publicamente."
+  },
+  "https://linuxhint.com": {
+    "date": "2026-12-21",
+    "source": "https://linuxhint.com/",
+    "scope": "Índice público de artigos em inglês."
+  },
+  "https://www.skills.google/": {
+    "date": "2026-12-21",
+    "source": "https://cloud.google.com/learn/training?hl=pt-BR",
+    "scope": "Página oficial indica programas gratuitos/baixo custo e créditos de aprendizagem."
+  },
+  "https://cognitiveclass.ai": {
+    "date": "2026-12-21",
+    "source": "https://cognitiveclass.ai/courses/text-analytics-101",
+    "scope": "Catálogo de trilhas consultado em inglês; exemplo oficial de curso gratuito."
+  },
+  "https://www.coursera.org/specializations/python": {
+    "date": "2026-12-21",
+    "source": "https://www.coursera.org/specializations/python",
+    "scope": "FAQ oficial informa pagamento e auxílio; idioma inglês e opções de tradução."
+  },
+  "https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs": {
+    "date": "2026-12-21",
+    "source": "https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs",
+    "scope": "Página oficial em inglês com documentação pública vinculada."
   }
 }

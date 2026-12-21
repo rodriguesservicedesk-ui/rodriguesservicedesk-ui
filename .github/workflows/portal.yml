@@ -22,7 +22,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -31,8 +31,9 @@ jobs:
         run: |
           python3 scripts/test_portal.py
           node --check portal/app.js
+          python3 -m py_compile scripts/curate_urls.py
       - name: Restore latest main audit if available
-        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.audit
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -41,9 +42,9 @@ jobs:
           if test -n "$RUN"; then
             gh run download "$RUN" --repo "$GH_REPO" --name portal-http-audit --dir audit || echo 'Previous audit unavailable; use unverified status.'
           fi
-      - name: Audit all indexed URLs (optional)
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
-        run: python3 scripts/audit_urls.py --out audit/results.json
+      - name: Audit and curate all indexed URLs
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
+        run: python3 scripts/curate_urls.py --out audit/results.json
       - name: Build site
         run: |
           if test -f audit/results.json; then
@@ -52,7 +53,7 @@ jobs:
             python3 scripts/build_portal.py --out _site
           fi
       - name: Save HTTP audit report
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: portal-http-audit

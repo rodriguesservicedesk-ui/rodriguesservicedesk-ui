@@ -2,6 +2,7 @@ import csv, json, tempfile, unittest
 from pathlib import Path
 from build_portal import build, ROOT, safe_url
 from audit_urls import classify, public_url
+from curate_urls import metadata, target
 
 class TestPortal(unittest.TestCase):
     def test_build(self):
@@ -16,6 +17,20 @@ class TestPortal(unittest.TestCase):
             self.assertEqual(len(json.loads((Path(tmp)/"data.json").read_text(encoding="utf-8"))["resources"]),len(expected))
             self.assertTrue((Path(tmp)/"index.html").exists())
             self.assertTrue(all(r["language"] and r["cost"] and r["level"] for r in data["resources"]))
+            with (Path(tmp)/"cyber-hub-recursos.csv").open(encoding="utf-8-sig",newline="") as f:
+                export=list(csv.DictReader(f))
+            self.assertEqual(len(export),len(expected))
+            self.assertEqual({r["url"] for r in export},{r["URL"] for r in expected})
+            self.assertEqual(len(json.loads((Path(tmp)/"cyber-hub-recursos.json").read_text(encoding="utf-8"))),len(expected))
+    def test_metadata(self):
+        m=metadata('<html lang="en"><script type="application/ld+json">{"@type":"Course","inLanguage":"pt-BR","isAccessibleForFree":true}</script></html>')
+        self.assertEqual(m["pageLanguage"],"Inglês")
+        self.assertEqual(m["contentLanguage"],"Português")
+        self.assertTrue(m["declaredCost"].startswith("Gratuito"))
+        self.assertIsNone(metadata('<html lang="en">Free!</html>')["declaredCost"])
+        self.assertIsNone(metadata('<html lang="en">Free!</html>')["contentLanguage"])
+        self.assertIsNone(metadata('<script type="application/ld+json">[{"@type":"Course","inLanguage":"pt"},{"@type":"Course","inLanguage":"en"}]</script>')["contentLanguage"])
+        with self.assertRaises(ValueError):target("http://127.0.0.1/")
     def test_url_policy(self):
         self.assertFalse(safe_url("javascript:alert(1)"))
         self.assertFalse(safe_url("https://user:secret@example.com"))
