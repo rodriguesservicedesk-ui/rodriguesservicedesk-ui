@@ -6,6 +6,10 @@
 
 [🏠 Perfil](../README.md) · [🇺🇸 English](../README.en.md) · [🗺️ Certificações](roadmap-certificacoes.md) · [📋 Como contribuir](../CONTRIBUTING.md) · [📅 Atualizações](../CHANGELOG.md)
 
+## 🌐 Explore o Hub 4.0
+
+[🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [🧪 Laboratórios e modelos](laboratorios.md) · [📋 Glossário](glossario.md)
+
 ## 🎯 Centrais especializadas
 
 | | |
@@ -15,9 +19,20 @@
 
 [![Roadmap de certificações](../assets/roadmap-certificacoes.svg)](roadmap-certificacoes.md)
 
+## 🧩 Centrais e trilhas avançadas
+
+| Central | Central |
+|---|---|
+| [![AppSec & DevSecOps](../assets/hub-appsec.svg)](appsec.md) | [![Cyber Threat Intelligence](../assets/hub-cti.svg)](cti.md) |
+| [![OSINT responsável](../assets/hub-osint.svg)](osint.md) | [![Cloud Security](../assets/hub-cloud-security.svg)](cloud-security.md) |
+| [![Biblioteca editorial](../assets/hub-biblioteca-livros.svg)](biblioteca-livros.md) | [![Purple Team Lab](../assets/hub-purple-team.svg)](purple-team.md) |
+| [![Prompt Engineering Library](../assets/hub-prompts.svg)](prompts.md) | [![Cyber Academy](../assets/hub-academia.svg)](academia.md) |
+| [![DFIR & Resposta a Incidentes](../assets/hub-dfir.svg)](dfir.md) | [![GRC & Privacidade](../assets/hub-grc.svg)](grc.md) |
+| [![Networking & Infrastructure](../assets/hub-networking.svg)](networking.md) | [![Cryptography Hub](../assets/hub-criptografia.svg)](criptografia.md) |
+
 ## 📚 Biblioteca de recursos
 
-**3.188 entradas no inventário-base · 12 catálogos · 4 centrais transversais · roadmap de certificações**
+**3.176 URLs distintas no índice atual; as referências nas centrais podem se repetir.**
 
 | Catálogo | Recursos | Área |
 |---|---:|---|
@@ -47,7 +62,7 @@
 
 ## 🏷️ Pesquisa por nível, idioma e custo
 
-- [📥 Índice CSV classificável](indice-recursos.csv) — 3.151 endereços distintos, em ordem alfabética, com categoria, nível recomendado, idioma, custo e estado da triagem.
+- [📥 Índice CSV classificável](indice-recursos.csv) — 3.176 endereços distintos, em ordem alfabética, com categoria, nível recomendado, idioma, custo e estado da triagem.
 - [📋 Critérios e relatório de qualidade](qualidade-links.md)
 - [🧾 Histórico de links em revisão](links-em-revisao.md)
 

@@ -1,0 +1,232 @@
+{
+  "https://asvs.owasp.org/": {
+    "date": "2026-12-20",
+    "source": "https://asvs.owasp.org/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://owasp.org/projects/samm": {
+    "date": "2026-12-20",
+    "source": "https://owasp.org/projects/samm",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html": {
+    "date": "2026-12-20",
+    "source": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.misp-project.org/documentation/": {
+    "date": "2026-12-20",
+    "source": "https://www.misp-project.org/documentation/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://oasis-open.github.io/cti-documentation/": {
+    "date": "2026-12-20",
+    "source": "https://oasis-open.github.io/cti-documentation/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.gov.br/anpd/pt-br": {
+    "date": "2026-12-20",
+    "source": "https://www.gov.br/anpd/pt-br",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://dados.gov.br/": {
+    "date": "2026-12-20",
+    "source": "https://dados.gov.br/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.openstreetmap.org/": {
+    "date": "2026-12-20",
+    "source": "https://www.openstreetmap.org/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html": {
+    "date": "2026-12-20",
+    "source": "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://docs.cloud.google.com/architecture/framework/security": {
+    "date": "2026-12-20",
+    "source": "https://docs.cloud.google.com/architecture/framework/security",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://learn.microsoft.com/en-us/security/": {
+    "date": "2026-12-20",
+    "source": "https://learn.microsoft.com/en-us/security/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://opendatastructures.org/": {
+    "date": "2026-12-20",
+    "source": "https://opendatastructures.org/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://openstax.org/": {
+    "date": "2026-12-20",
+    "source": "https://openstax.org/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://git-scm.com/book/en/v2": {
+    "date": "2026-12-20",
+    "source": "https://git-scm.com/book/en/v2",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://docs.python.org/3/": {
+    "date": "2026-12-20",
+    "source": "https://docs.python.org/3/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.cl.cam.ac.uk/archive/rja14/book.html": {
+    "date": "2026-12-20",
+    "source": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://linuxcommand.org/tlcl.php": {
+    "date": "2026-12-20",
+    "source": "https://linuxcommand.org/tlcl.php",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://greenteapress.com/wp/think-python-2e": {
+    "date": "2026-12-20",
+    "source": "https://greenteapress.com/wp/think-python-2e/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.nist.gov/cyberframework": {
+    "date": "2026-12-20",
+    "source": "https://www.nist.gov/cyberframework",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.wireshark.org/docs/": {
+    "date": "2026-12-20",
+    "source": "https://www.wireshark.org/docs/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.nist.gov/itl/ai-risk-management-framework": {
+    "date": "2026-12-20",
+    "source": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://cs50.harvard.edu/x/": {
+    "date": "2026-12-20",
+    "source": "https://cs50.harvard.edu/x/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.nist.gov/itl/applied-cybersecurity/nice": {
+    "date": "2026-12-20",
+    "source": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt": {
+    "date": "2026-12-20",
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.iana.org/": {
+    "date": "2026-12-20",
+    "source": "https://www.iana.org/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.rfc-editor.org/": {
+    "date": "2026-12-20",
+    "source": "https://www.rfc-editor.org/",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://www.nist.gov/cryptography": {
+    "date": "2026-12-20",
+    "source": "https://www.nist.gov/cryptography",
+    "scope": "Página oficial consultada; idioma da página, custo de consulta quando indicado; não confirma condições de exame/serviço."
+  },
+  "https://skillbuilder.aws/": {
+    "date": "2026-12-20",
+    "source": "https://aws.amazon.com/pt/training/faqs/?cta=faq&lacp=cta",
+    "scope": "FAQ oficial confirma idiomas e acesso gratuito; página de treinamento distingue assinatura."
+  },
+  "https://www.netacad.com/": {
+    "date": "2026-12-20",
+    "source": "https://www.netacad.com/",
+    "scope": "Portal anuncia cursos gratuitos e trilhas de certificação."
+  },
+  "https://www.netacad.com/courses/cybersecurity/cybersecurity-essentials": {
+    "date": "2026-12-20",
+    "source": "https://www.netacad.com/courses/cybersecurity-essentials?courseLang=pt-BR",
+    "scope": "Oferta ministrada por instrutor; sem preço comprovado."
+  },
+  "https://www.netacad.com/courses/iot/introduction-iot": {
+    "date": "2026-12-20",
+    "source": "https://www.netacad.com/pt/courses/introduction-iot",
+    "scope": "Página oficial em PT indica gratuidade."
+  },
+  "https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity": {
+    "date": "2026-12-20",
+    "source": "https://www.netacad.com/es/courses/introduction-to-cybersecurity?courseLang=en-US",
+    "scope": "Curso oficial com 20 idiomas e oferta gratuita no catálogo."
+  },
+  "https://cryptohack.org": {
+    "date": "2026-12-20",
+    "source": "https://cryptohack.org/",
+    "scope": "Página inicial declara acesso gratuito."
+  },
+  "https://cses.fi/problemset": {
+    "date": "2026-12-20",
+    "source": "https://cses.fi/problemset",
+    "scope": "Enunciados acessíveis sem autenticação; não comprova condições de outros serviços."
+  },
+  "https://www.edx.org": {
+    "date": "2026-12-20",
+    "source": "https://www.edx.org/about-us/how-it-works",
+    "scope": "Política oficial de acesso gratuito limitado e trilha paga."
+  },
+  "https://www.coursera.org": {
+    "date": "2026-12-20",
+    "source": "https://www.coursera.org/",
+    "scope": "FAQ distingue cursos gratuitos, prévias, assinatura e auxílio financeiro."
+  },
+  "https://tryhackme.com": {
+    "date": "2026-12-20",
+    "source": "https://tryhackme.com/pricing",
+    "scope": "Tabela oficial compara planos gratuitos e pagos."
+  },
+  "https://picoctf.org": {
+    "date": "2026-12-20",
+    "source": "https://cylabacademy.org/",
+    "scope": "Redireciona ao novo nome CyLab Security Academy; alias preservado na triagem."
+  },
+  "https://cylabacademy.org/": {
+    "date": "2026-12-20",
+    "source": "https://cylabacademy.org/",
+    "scope": "Portal oficial declara gratuidade; anteriormente picoCTF."
+  },
+  "https://www.python.org": {
+    "date": "2026-12-20",
+    "source": "https://www.python.org/about/",
+    "scope": "Licença aberta e uso gratuito declarados."
+  },
+  "https://owasp.org/www-project-juice-shop": {
+    "date": "2026-12-20",
+    "source": "https://devguide.owasp.org/en/07-training-education/01-vulnerable-apps/01-juice-shop/",
+    "scope": "Guia oficial confirma download e uso gratuitos."
+  },
+  "https://overthewire.org/wargames": {
+    "date": "2026-12-20",
+    "source": "https://overthewire.org/wargames/",
+    "scope": "Página de instruções aberta, acesso aos jogos não testado."
+  },
+  "https://www.freepascal.org/docs/documentation/": {
+    "date": "2026-12-20",
+    "source": "https://www.freepascal.org/docs/documentation/",
+    "scope": "Endereço antigo 404 na automação; documentação oficial atual localizada."
+  },
+  "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html": {
+    "date": "2026-12-20",
+    "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html",
+    "scope": "Catálogo oficial consultado; custos e requisitos de cada exame não confirmados."
+  },
+  "https://www.isaca.org/credentialing": {
+    "date": "2026-12-20",
+    "source": "https://www.isaca.org/credentialing",
+    "scope": "Catálogo oficial consultado; custos e requisitos de cada exame não confirmados."
+  },
+  "https://learn.microsoft.com/en-us/credentials/": {
+    "date": "2026-12-20",
+    "source": "https://learn.microsoft.com/en-us/credentials/",
+    "scope": "Catálogo oficial consultado; custos e requisitos de cada exame não confirmados."
+  }
+}

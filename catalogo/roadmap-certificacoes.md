@@ -109,3 +109,13 @@ flowchart TD
 - [ ] Confirmar requisitos e agendar a prova somente quando estiver preparado.
 
 [↑ Voltar à central](README.md)
+
+## 🧾 Planejamento individual
+
+Para cada certificação, registrar: nome e versão oficial, objetivo, requisitos oficiais, competências, idioma do exame, preço do exame, custo de estudos, política de renovação, validade e data da evidência. Não confundir nível sugerido com requisito do emissor.
+
+- [Cisco Certifications](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/index.html) — portfólio de certificações de redes e segurança.
+- [ISACA Credentials](https://www.isaca.org/credentialing) — certificações de governança, auditoria e segurança.
+- [Microsoft Credentials](https://learn.microsoft.com/en-us/credentials/) — catálogo de credenciais.
+- [Oportunidades e validade](oportunidades.md)
+- [Academia 30/60/90](academia.md)

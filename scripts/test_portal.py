@@ -1,0 +1,28 @@
+import csv, json, tempfile, unittest
+from pathlib import Path
+from build_portal import build, ROOT, safe_url
+from audit_urls import classify, public_url
+
+class TestPortal(unittest.TestCase):
+    def test_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data=build(tmp)
+            with (ROOT/"catalogo"/"indice-recursos.csv").open(encoding="utf-8-sig",newline="") as file:
+                expected=list(csv.DictReader(file))
+            self.assertEqual(len(data["resources"]),len(expected))
+            self.assertEqual(len({r["url"] for r in data["resources"]}),len(expected))
+            self.assertGreaterEqual(len(data["modules"]),12)
+            self.assertTrue(all("audit" not in r for r in data["resources"]))
+            self.assertEqual(len(json.loads((Path(tmp)/"data.json").read_text(encoding="utf-8"))["resources"]),len(expected))
+            self.assertTrue((Path(tmp)/"index.html").exists())
+            self.assertTrue(all(r["language"] and r["cost"] and r["level"] for r in data["resources"]))
+    def test_url_policy(self):
+        self.assertFalse(safe_url("javascript:alert(1)"))
+        self.assertFalse(safe_url("https://user:secret@example.com"))
+        with self.assertRaises(ValueError):public_url("http://127.0.0.1/")
+        with self.assertRaises(ValueError):public_url("http://localhost/")
+    def test_status(self):
+        self.assertEqual(classify(200),"HTTP 2xx")
+        self.assertIn("inconclusivo",classify(403))
+        self.assertIn("confirmar",classify(404))
+if __name__=="__main__":unittest.main()

@@ -423,7 +423,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Kotlin](https://kotlinlang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Lua](https://www.lua.org/portugues.html) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [MatLab](https://www.mathworks.com/help/matlab) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Pascal](https://docs.freepascal.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar) · ⚠️ Auditoria: TIMEOUT
+- [Pascal](https://www.freepascal.org/docs/documentation/) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar) · ⚠️ Auditoria: TIMEOUT
 - [Perl](https://www.perl.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [PHP](https://www.php.net) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Python](https://www.python.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
