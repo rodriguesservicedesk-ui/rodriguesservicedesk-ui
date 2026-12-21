@@ -23,7 +23,6 @@ Oferece leitura defensiva de comportamentos adversários, ligando risco, preven�
 |---|---|
 | [MITRE ATT&CK](https://attack.mitre.org/) | Taxonomia pública de comportamentos para análise defensiva. |
 | [AttackIQ Academy](https://academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck) | Fundamentos de operacionalização defensiva do ATT&CK. |
-| [DetectionLab](https://github.com/clong/DetectionLab) | Ambiente de laboratório para pesquisa defensiva autorizada. |
 
 ## Modelo reutilizável
 

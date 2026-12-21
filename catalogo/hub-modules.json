@@ -13,11 +13,6 @@
     ],
     "resources": [
       {
-        "title": "OpenSSF Scorecard",
-        "url": "https://github.com/ossf/scorecard",
-        "description": "Indicadores de segurança de projetos abertos."
-      },
-      {
         "title": "OWASP ASVS",
         "url": "https://asvs.owasp.org/",
         "description": "Requisitos verificáveis de segurança de aplicações."
@@ -584,11 +579,6 @@
         "title": "OWASP Global",
         "url": "https://www.youtube.com/c/OWASPGLOBAL",
         "description": "Palestras e conteúdo público da comunidade OWASP."
-      },
-      {
-        "title": "IAPro Community",
-        "url": "https://github.com/IAPro-Community/AIOffice",
-        "description": "Exemplo de projeto comunitário aberto para estudo de colaboração."
       }
     ],
     "project": "Mapa de cinco comunidades com critérios, plano de participação e contribuição segura de baixo risco."
@@ -718,11 +708,6 @@
         "title": "AttackIQ Academy",
         "url": "https://academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck",
         "description": "Fundamentos de operacionalização defensiva do ATT&CK."
-      },
-      {
-        "title": "DetectionLab",
-        "url": "https://github.com/clong/DetectionLab",
-        "description": "Ambiente de laboratório para pesquisa defensiva autorizada."
       }
     ],
     "project": "Tabletop fictício com matriz comportamento-controle-telemetria-resposta, sem procedimentos de intrusão."
