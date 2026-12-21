@@ -76,7 +76,10 @@ class PinnedHTTP(http.client.HTTPConnection):
     def connect(self):
         self.sock=socket.create_connection((self.ip,self.port),timeout=self.timeout)
         if self.secure:
-            try:self.sock=ssl.create_default_context().wrap_socket(self.sock,server_hostname=self.host)
+            try:
+                context=ssl.create_default_context()
+                context.minimum_version=ssl.TLSVersion.TLSv1_2
+                self.sock=context.wrap_socket(self.sock,server_hostname=self.host)
             except BaseException:self.sock.close();raise
 
 def observe(url):
