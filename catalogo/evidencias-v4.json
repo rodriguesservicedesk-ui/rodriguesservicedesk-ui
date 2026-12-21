@@ -228,5 +228,45 @@
     "date": "2026-12-20",
     "source": "https://learn.microsoft.com/en-us/credentials/",
     "scope": "Catálogo oficial consultado; custos e requisitos de cada exame não confirmados."
+  },
+  "https://developers.google.com/edu/python": {
+    "date": "2026-12-20",
+    "source": "https://developers.google.com/edu/python",
+    "scope": "Curso e exercícios públicos, gratuidade declarada; vídeos sem revisão integral."
+  },
+  "https://linuxcommand.org": {
+    "date": "2026-12-20",
+    "source": "https://linuxcommand.org/",
+    "scope": "Tutoriais de shell legíveis publicamente; livros externos têm condições próprias."
+  },
+  "https://linuxmint.com": {
+    "date": "2026-12-20",
+    "source": "https://linuxmint.com/about.php",
+    "scope": "Página oficial declara distribuição gratuita e aberta; idioma da página principal em inglês."
+  },
+  "https://linuxsurvival.com": {
+    "date": "2026-12-20",
+    "source": "https://linuxsurvival.com/",
+    "scope": "Tutorial oficial declara ser gratuito e apresenta material em inglês."
+  },
+  "https://atlas.mitre.org/": {
+    "date": "2026-12-20",
+    "source": "https://atlas.mitre.org/",
+    "scope": "Base de conhecimento globalmente acessível, conteúdo em inglês."
+  },
+  "https://saif.google/why-saif": {
+    "date": "2026-12-20",
+    "source": "https://saif.google/why-saif",
+    "scope": "Guia oficial acessível em inglês; serviços de nuvem não incluídos."
+  },
+  "https://pt.khanacademy.org": {
+    "date": "2026-12-20",
+    "source": "https://support.khanacademy.org/hc/pt-br/articles/202260114-A-Khan-Academy-custa-dinheiro",
+    "scope": "Central de ajuda em português confirma gratuidade do conteúdo; idiomas por curso variam."
+  },
+  "https://attack.mitre.org/resources/training/cti": {
+    "date": "2026-12-20",
+    "source": "https://attack.mitre.org/resources/learn-more-about-attack/training/cti/",
+    "scope": "Página oficial atual oferece vídeos e exercícios públicos; acesso a credenciais separado."
   }
 }
