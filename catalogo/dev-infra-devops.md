@@ -105,7 +105,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Dontpad](http://dontpad.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Draw.io](https://app.diagrams.net/) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (editor de diagramas online)
 - [Evernote](https://evernote.com/intl/pt-br) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
-- [Google Keep](https://keep.google.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Google Keep](https://keep.google.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês (documentação oficial consultada) · A confirmar
 - [Jira](https://www.atlassian.com/software/jira) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [lucidchart](https://lucidchart.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Miro](https://miro.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar

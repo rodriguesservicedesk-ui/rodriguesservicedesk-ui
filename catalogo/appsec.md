@@ -17,9 +17,9 @@ Software seguro do desenho à operação.
 
 | Recurso | Finalidade | Nível | Idioma | Custo / acesso |
 |---|---|---|---|---|
-| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Indicadores de segurança de projetos abertos. | Intermediário | A confirmar | A confirmar |
+| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Indicadores de segurança de projetos abertos. | Intermediário | Inglês | Gratuito (código aberto Apache 2.0; infraestrutura à parte) |
 | [OWASP ASVS](https://asvs.owasp.org/) | Requisitos verificáveis de segurança de aplicações. | Intermediário | Inglês | Acesso público ao padrão |
-| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Orientações de controles de software. | Intermediário | A confirmar | A confirmar |
+| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Orientações de controles de software. | Intermediário | Inglês | Consulta pública gratuita |
 | [OWASP SAMM](https://owasp.org/projects/samm) | Modelo de maturidade para práticas de desenvolvimento seguro. | Intermediário | Inglês | Acesso público ao modelo |
 | [OWASP Threat Modeling](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) | Orientação para modelagem de ameaças e mitigação. | Intermediário | Inglês | Consulta pública |
 

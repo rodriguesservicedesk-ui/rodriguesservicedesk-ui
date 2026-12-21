@@ -17,7 +17,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 - [Documentação da linguagem Python](https://docs.python.org/pt-br/3/tutorial) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Português (tutorial oficial consultado) · Consulta pública ao tutorial
 - [Documentação do AWS](https://docs.aws.amazon.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (título) · Acesso público ao material (indício; licença/preço a confirmar)
 - [FreeCodeCamp Python](https://www.freecodecamp.org/learn/scientific-computing-with-python) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
-- [Git](https://git-scm.com/downloads) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
+- [Git](https://git-scm.com/downloads) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Inglês (página consultada) · Gratuito (software livre GPLv2)
 - [LinuxFoundationX](https://www.edx.org/school/linuxfoundationx) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
 - [MDN - APIs](https://developer.mozilla.org/pt-BR/docs/Web/API) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [MDN - HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
@@ -75,7 +75,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 - [Curso de engenharia de prompt](https://learnprompting.org/pt/docs/intro) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · A confirmar
 - [Devicon](https://devicon.dev) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Inglês (página consultada) · Gratuito (ícones com licença MIT; marcas podem ter restrições próprias)
 - [Engenharia de Prompt — Alura](https://www.alura.com.br/artigos/engenharia-prompt) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · A confirmar
-- [Gemini](https://gemini.google.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
+- [Gemini](https://gemini.google.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Inglês (página consultada) · Freemium (acesso básico e planos de IA) · ⚠️ Auditoria: ERROR
 - [Lobe Icons](https://lobehub.com/pt-BR/icons) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · A confirmar
 
 ## 🧱 Fundamentos de aplicações e laboratórios

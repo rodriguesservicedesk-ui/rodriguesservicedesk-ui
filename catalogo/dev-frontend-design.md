@@ -23,7 +23,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## ✨ Templates HTML gratuitos
 
 - [Bootstrap Made](https://bootstrapmade.com) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (modelos gratuitos e pagos; verificar licença)
-- [HTML5 UP](https://html5up.net) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [HTML5 UP](https://html5up.net) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (templates sob licença Creative Commons; condições por licença)
 - [One Page Love](https://onepagelove.com) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [ThemeWagon Freebies](https://themewagon.com/theme_tag/free) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [W3 Layouts](https://w3layouts.com) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -32,12 +32,12 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 - [Bootstrap icons](https://icons.getbootstrap.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (documentação consultada) · Gratuito (biblioteca aberta de ícones)
 - [Eva Icons](https://akveo.github.io/eva-icons) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
-- [Feather Icons](https://feathericons.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Flaticon](https://www.flaticon.com/br) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Font Awesome](https://fontawesome.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Heroicons](https://heroicons.dev) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Iconfinder](https://www.iconfinder.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [iconmonstr](https://iconmonstr.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Feather Icons](https://feathericons.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (ícones com licença MIT)
+- [Flaticon](https://www.flaticon.com/br) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (página consultada) · Freemium (ícones gratuitos e Premium; licença e atribuição variam) · ⚠️ Auditoria: 403
+- [Font Awesome](https://fontawesome.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Freemium (kit gratuito e planos pagos)
+- [Heroicons](https://heroicons.dev) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (ícones com licença MIT)
+- [Magnific Icons (antigo Iconfinder)](https://www.magnific.com/icons) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Freemium (ícones gratuitos PNG e Premium SVG; verificar licença) · ⚠️ Auditoria: 403
+- [iconmonstr](https://iconmonstr.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (ícones; licença própria aplicável)
 - [Icons8](https://icons8.com.br) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
 - [Icons8 Line Awesome](https://icons8.com/line-awesome) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Iconsvg](https://iconsvg.xyz) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
@@ -52,7 +52,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [404 Illustrations (by kapwing)](https://www.kapwing.com/404-illustrations) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Delesing](https://free-designs.delesign.com/free-designs/graphics/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (recursos visuais anunciados; verificar licença e cadastro)
 - [DrawKIT](https://www.drawkit.io) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
-- [Humaaans](https://www.humaaans.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Humaaans](https://www.humaaans.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (ilustrações CC0; serviços de edição à parte)
 - [Iconscout](https://iconscout.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Onfire Craftwork Design](https://onfire.craftwork.design) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Open Doodle](https://www.opendoodles.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
@@ -69,8 +69,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Adobe Fonts](https://fonts.adobe.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Befonts](https://befonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (catálogo consultado) · Gratuito (download anunciado; conferir licença individual)
 - [Dafont](https://www.dafont.com/pt) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
-- [Fontget](https://www.fontget.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Fonts space](https://www.fontspace.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Fontget](https://www.fontget.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (fontes anunciadas; licenças por fonte)
+- [Fonts space](https://www.fontspace.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (downloads; licença por fonte)
 - [Google fonts](https://fonts.google.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Material Design Icons](https://materialdesignicons.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [NetFontes](https://www.netfontes.com.br) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
@@ -101,8 +101,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [CSS Grid Garden](https://cssgridgarden.com/) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · Gratuito (exercícios públicos)
 - [CSS Hell](https://csshell.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · Acesso público (artigos e exemplos consultados) · ⚠️ Auditoria: 429
 - [CSS Tricks](https://css-tricks.com/guides) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
-- [Flex Box Froggy](https://flexboxfroggy.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
-- [Flukeout](http://flukeout.github.io) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
+- [Flex Box Froggy](https://flexboxfroggy.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada; outras versões disponíveis) · Gratuito (jogo aberto; licença MIT)
+- [CSS Diner (Flukeout)](https://cssdiner.com/) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · Acesso público (jogo CSS Diner)
 
 ## 🐏 Sites e cursos para aprender Gatsby
 
@@ -430,13 +430,13 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Banco De Imagens Com Diversidade](https://github.com/JulianaHelena5/BancoDeImagensComDiversidade) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Burst](https://pt.shopify.com/burst) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Cupcake](http://cupcake.nilssonlee.se) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [FlatIcon](https://www.flaticon.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Flickr](https://flickr.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [FlatIcon](https://www.flaticon.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Freemium (ícones gratuitos e Premium; licença e atribuição variam) · ⚠️ Auditoria: 403
+- [Flickr](https://flickr.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Freemium (conta gratuita e Pro; direitos das fotos variam)
 - [FreeImages](https://pt.freeimages.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [FreePik Stories](https://stories.freepik.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Freerange](https://freerangestock.com/index.php) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Freerange](https://freerangestock.com/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (imagens; verificar licença comercial específica)
 - [Glaze](https://www.glazestock.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Gratisography](https://gratisography.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Gratisography](https://gratisography.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (fotos; licença específica aplicável)
 - [Imgur](https://imgur.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [IraDesign](https://iradesign.io/illustrations) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Life of Pix](https://www.lifeofpix.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
@@ -479,12 +479,12 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [DevSamples](https://www.devsamples.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (exemplos de código; licença a confirmar)
 - [Excalidraw](https://excalidraw.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (projeto de código aberto MIT; serviços comerciais à parte)
 - [Flatui Color Picker](http://www.flatuicolorpicker.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [FontPair](https://fontpair.co) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [FontPair](https://fontpair.co) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (combinações de fontes gratuitas e plano Pro)
 - [FontSpark](https://fontspark.app) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [Foundation](https://foundation.zurb.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Framer](https://www.framer.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Foundation](https://get.foundation/) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (framework e documentação; serviços separados)
+- [Framer](https://www.framer.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (plano gratuito e planos pagos)
 - [FreeFrontEnd](https://freefrontend.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Gravit Designer](https://www.designer.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [CorelDRAW Go (antigo Gravit Designer)](https://www.coreldraw.com/en/product/go/) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Pago (teste de 15 dias; assinatura CorelDRAW Go)
 - [Grid Layoutit](https://grid.layoutit.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [HTML DOM](https://htmldom.dev) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [Interfacer](https://interfacer.xyz) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -639,7 +639,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [ColorBox](https://colorbox.io) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [ColorSpace](https://mycolor.space) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (gerador de paletas consultado)
 - [Flat UI Colors](https://flatuicolors.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Grabient](https://www.grabient.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Grabient](https://grabient.com/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Acesso público (gerador e catálogo de gradientes)
 - [Gradient Hunt](https://gradienthunt.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Happy Hues](https://www.happyhues.co) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Paletton](https://paletton.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar

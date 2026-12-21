@@ -1083,5 +1083,25 @@
     "date": "2026-12-21",
     "source": "https://exercism.org/",
     "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (exercícios e mentoria anunciados). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://exercism.io. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://github.com/ossf/scorecard": {
+    "date": "2026-12-21",
+    "source": "https://github.com/ossf/scorecard",
+    "scope": "Idioma: Inglês (README consultado). Custo: Gratuito (código aberto Apache 2.0; infraestrutura e serviços à parte). HTTP em auditoria separada."
+  },
+  "https://filigran.io/docs/opencti/": {
+    "date": "2026-12-21",
+    "source": "https://docs.opencti.io/5.11.X/administration/enterprise/",
+    "scope": "Idioma: Inglês (documentação consultada). Custo: Freemium (Community Edition Apache 2.0; Enterprise Edition e SaaS com condições próprias). HTTP em auditoria separada."
+  },
+  "https://cs50.harvard.edu/x/": {
+    "date": "2026-12-21",
+    "source": "https://cs50.harvard.edu/x/syllabus/",
+    "scope": "Idioma: Inglês. Custo: curso gratuito; certificado CS50 gratuito ao cumprir requisitos; certificado verificado edX pago. Condições podem mudar."
+  },
+  "https://openstax.org/": {
+    "date": "2026-12-21",
+    "source": "https://help.openstax.org/s/article/Openstax-textbook-licensing-and-customization",
+    "scope": "Idioma: Inglês no portal consultado; varia por obra. Custo: leitura online e PDF gratuitos; impressão de baixo custo; licença deve ser verificada por obra."
   }
 }
