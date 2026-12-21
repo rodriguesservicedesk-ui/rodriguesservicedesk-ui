@@ -2,8 +2,6 @@
 
 # 🎙️ Mídias e comunidades
 
-> Para avaliar e participar com segurança, use [Comunidades e participação](comunidades-participacao.md).
-
 [← Central de conhecimento](README.md)
 
 [🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)
@@ -121,7 +119,91 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [The Cyberlaw Podcast](https://www.lawfareblog.com/topic/cyberlaw-podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar · ⚠️ Auditoria: 403
 - [The Hacker Chronicles Podcast](https://www.tenable.com/podcast/hacker-chronicles) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
 - [The Hacker Mind](https://thehackermind.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Shared Security Sho…4210 tokens truncated…· A confirmar
+- [The Shared Security Show](https://sharedsecurity.net) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Shellsharks Podcast](https://shellsharks.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Social-Engineer Podcast](https://open.spotify.com/show/6Pmp3DQKUDW6DXBlnGpxkH) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Virtual CISO Moment](https://virtual-ciso.us) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [Unsupervised Learning](https://open.spotify.com/show/0cIzWAEYacLz7Ag1n1YhUJ) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [We Talk Cyber](https://monicatalkscyber.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [What The Shell](https://open.spotify.com/show/3QcBl6Yf1E3rLdz3UJEzOM) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+
+## 🎥 Canais do YouTube
+
+- [13Cubed](https://www.youtube.com/c/13cubed) — Análise forense digital, investigação de incidentes e ferramentas de defesa. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Black Hat](https://www.youtube.com/c/BlackHatOfficialYT) — Palestras e conferências de pesquisa em segurança digital. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Black Hills Information Security](https://www.youtube.com/c/BlackHillsInformationSecurity) — Educação em defesa, testes autorizados e carreira. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [BlackPerl](https://www.youtube.com/c/BlackPerl) — Investigação digital, análise de arquivos maliciosos e resposta a incidentes. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Bugcrowd](https://www.youtube.com/c/Bugcrowd) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Computerphile](https://www.youtube.com/user/Computerphile) — Ciência da computação, conceitos de segurança e criptografia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Cyber CDH](https://www.youtube.com/c/cybercdh) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Cyberspatial](https://www.youtube.com/c/Cyberspatial) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Cyrill Gössi](https://www.youtube.com/channel/UCp1rLlh9AQN9Pejzbg9dcAg) — Fundamentos e aulas de criptografia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [David Bombal](https://www.youtube.com/c/DavidBombal) — Redes, sistemas, tecnologia e formação em segurança. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Day Cyberwox](https://www.youtube.com/c/DayCyberwox) — Aprendizagem e carreira em segurança de nuvem. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [DC CyberSec](https://www.youtube.com/c/DCcybersec) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [DEF CON Conference](https://www.youtube.com/user/DEFCONConference) — Apresentações de conferência e pesquisa técnica. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Guia Anônima](https://www.youtube.com/user/adsecf) — Educação em segurança digital e comunidade de aprendizagem. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
+- [Hack eXPlorer](https://www.youtube.com/c/HackeXPlorer) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [HackerSploit](https://www.youtube.com/c/HackerSploit) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Hak5](https://www.youtube.com/c/hak5) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Infosec](https://www.youtube.com/c/InfoSecInstitute) — Conscientização, formação e temas de segurança da informação. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [InsiderPHD](https://www.youtube.com/c/InsiderPhD) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [IppSec](https://www.youtube.com/c/ippsec) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [ITProTV](https://www.youtube.com/c/ItproTv) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Joe Collins](https://www.youtube.com/user/BadEditPro) — Linux e administração de sistemas. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [John Hammond](https://www.youtube.com/c/JohnHammond010) — Análise de ameaças, educação cibernética e laboratórios. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [LiveOverflow](https://www.youtube.com/c/LiveOverflow) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [MalwareTechBlog](https://www.youtube.com/c/MalwareTechBlog) — Análise de malware e engenharia reversa. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Mente Binária](https://www.youtube.com/c/PapoBin%C3%A1rio) — Conteúdo em português sobre segurança da informação, programação e engenharia reversa. · **Todos os níveis** · Português (indício) · Acesso público (indício; conteúdo pode exigir conta)
+- [NahamSec](https://www.youtube.com/c/Nahamsec) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Aulas de redes, Linux e tecnologia aplicada. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Null Byte](https://www.youtube.com/c/NullByteWHT) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Offensive Security](https://www.youtube.com/c/OffensiveSecurityTraining) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Outpost Gray](https://www.youtube.com/c/OutpostGray) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [OWASP Foundation](https://www.youtube.com/c/OWASPGLOBAL) — Palestras e boas práticas de segurança de aplicações. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Pentester Academy TV](https://www.youtube.com/c/PentesterAcademyTV) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Peter Yaworski](https://www.youtube.com/c/yaworsk1) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Professor Messer](https://www.youtube.com/c/professormesser) — Formação para exames e fundamentos de infraestrutura e segurança. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [SANS Offensive Operations](https://www.youtube.com/c/SANSOffensiveOperations) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Security Now](https://www.youtube.com/c/securitynow) — Notícias e explicações sobre privacidade e tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Security Weekly](https://www.youtube.com/c/SecurityWeekly) — Entrevistas e análise de notícias de segurança. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [Simply Cyber](https://www.youtube.com/c/GeraldAuger) — Carreira, defesa e discussão de notícias de segurança. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [STÖK](https://www.youtube.com/c/STOKfredrik) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+- [The Cyber Mentor](https://www.youtube.com/c/TheCyberMentor) — Formação de segurança e laboratórios autorizados. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
+- [The Hated One](https://www.youtube.com/c/TheHatedOne) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
+- [The PC Security Channel](https://www.youtube.com/c/thepcsecuritychannel) — Análises de proteção de endpoints e segurança no Windows. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
+- [The XSS Rat](https://www.youtube.com/c/TheXSSrat) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
+- [Z-winK University](https://www.youtube.com/channel/UCDl4jpAVAezUdzsDBDDTGsQ) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
+
+## 🎬 Documentários
+
+- [21st Century Hackers](https://lnkd.in/dvdnZkg5) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [A Origem dos Hackers](https://lnkd.in/dUJgG-6J) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Cyber Defense: Military Training for Cyber Warfare](https://lnkd.in/dhA8c52h) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Cyber War - Dot of Documentary](https://lnkd.in/dhNTBbbx) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [CyberWar Threat - Inside Worlds Deadliest Cyberattack](https://lnkd.in/drmzKJDu) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Dark Web Fighting Cybercrime Full Hacking](https://lnkd.in/dByEzTE9) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Def Con: The Documentary](https://lnkd.in/dPE4jVVA) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [Guardians Of The New World (Hacking Documentary) | Real Stories](https://lnkd.in/dUPybtFd) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [Hacker Hunter: WannaCry The History Marcus Hutchin](https://lnkd.in/dnPcnvSv) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [Hacker The Realm and Electron - Hacker Group](https://lnkd.in/dx_uyTuT) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [Hackers Wanted](https://lnkd.in/du-pMY2R) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Risk (2016)](https://lnkd.in/dMgWT-TN) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Secret History Of Hacking](https://lnkd.in/dnCWU-hp) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [The Future of Cyberwarfare](https://lnkd.in/dE6_rD5x) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Great Hack](https://lnkd.in/dp-MsrQJ) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Internet’s Own Boy: The Story Of Aaron Swartz](https://lnkd.in/d3hQVxqp) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Life Hacker Documentary](https://lnkd.in/djAqBhbw) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Networks Dilemma](https://lnkd.in/dB6rC2RD) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [We Are Legion – The Story Of The Hacktivists](https://lnkd.in/dEihGfAg) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
+- [Web Warriors](https://lnkd.in/dip22djp) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+- [Zero Days (2016)](https://lnkd.in/dq_gZA8z) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
+
+## 📃 Newsletters de cibersegurança
+
+- [AdvisoryWeek](https://advisoryweek.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [API Security Newsletter](https://apisecurity.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página e artigos consultados) · Acesso público (artigos; cadastro para newsletter)
+- [AWS Security Digest](https://awssecuritydigest.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Blockchain Threat Intelligence](https://blockthreat.com/) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Gratuito (arquivo público; condições de assinatura variam)
 - [CyberSecNewsWeekly](https://buttondown.email/CybersecNewsWeekly) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Gov Info Security](https://www.govinfosecurity.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Freemium (notícias públicas e associação Premium)
