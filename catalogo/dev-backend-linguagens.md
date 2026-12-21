@@ -399,8 +399,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 🔗 Bibliotecas JavaScript
 
-- [Animate](https://animate.style) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [ApexCharts](https://apexcharts.com) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Animate](https://animate.style) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · Inglês (documentação consultada) · Gratuito (licença Hippocratic 2.1; observar termos)
+- [ApexCharts](https://apexcharts.com) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · Inglês (documentação consultada) · Freemium (licença Community condicional e comercial/OEM)
 - [Lax.js](https://github.com/alexfoxy/lax.js) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Particles.js](https://vincentgarreau.com/particles.js) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [ScrollMagic](https://scrollmagic.io) — Recurso para bibliotecas javascript; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
