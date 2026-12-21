@@ -333,5 +333,75 @@
     "date": "2026-12-21",
     "source": "https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs",
     "scope": "Página oficial em inglês com documentação pública vinculada."
+  },
+  "https://sql.toad.cz/": {
+    "date": "2026-12-21",
+    "source": "https://github.com/ondras/wwwsqldesigner",
+    "scope": "Repositório oficial aponta para sql.toad.cz; aplicativo acessado e licença BSD-3-Clause declarada."
+  },
+  "https://taiga.io": {
+    "date": "2026-12-21",
+    "source": "https://taiga.io/",
+    "scope": "Página oficial declara ferramenta gratuita e de código aberto; interrupção anterior não reproduzida na consulta externa."
+  },
+  "https://info.revenera.com/SCA-Legal-Certification-Program-Request": {
+    "date": "2026-12-21",
+    "source": "https://www.revenera.com/",
+    "scope": "Endereço original redireciona ao portal corporativo, sem página equivalente do programa; não confirma oferta ou elegibilidade."
+  },
+  "https://nmap.org": {
+    "date": "2026-12-21",
+    "source": "https://nmap.org/book/man-legal.html",
+    "scope": "Licença oficial distingue uso final gratuito de integração/redistribuição comercial."
+  },
+  "https://practicepython.org/": {
+    "date": "2026-12-21",
+    "source": "https://practicepython.org/",
+    "scope": "Página contém catálogo e soluções acessíveis em inglês; domínio www redireciona ao canônico."
+  },
+  "https://docs.python.org/pt-br/3/tutorial": {
+    "date": "2026-12-21",
+    "source": "https://docs.python.org/pt-br/3/tutorial/",
+    "scope": "Tutorial indica público que já programa e está começando em Python; nível pedagógico sugerido ajustado."
+  },
+  "https://learn.microsoft.com/en-us/training/": {
+    "date": "2026-12-21",
+    "source": "https://learn.microsoft.com/en-us/training/support/faq",
+    "scope": "FAQ oficial confirma formação gratuita; não implica gratuidade de exames."
+  },
+  "https://learn.microsoft.com/en-us/training/modules/write-first-python-code/": {
+    "date": "2026-12-21",
+    "source": "https://learn.microsoft.com/en-us/training/modules/write-first-python-code/",
+    "scope": "URL antiga redireciona ao catálogo genérico; módulo introdutório oficial substitui o recurso descontinuado; FAQ oficial confirma gratuidade do treinamento."
+  },
+  "https://learn.microsoft.com/en-us/azure/sentinel/overview": {
+    "date": "2026-12-21",
+    "source": "https://learn.microsoft.com/en-us/azure/sentinel/overview",
+    "scope": "Página técnica descreve o serviço; não equivale a acesso gratuito ao produto."
+  },
+  "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon": {
+    "date": "2026-12-21",
+    "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon",
+    "scope": "Documentação oficial disponibiliza download; não afirma licença irrestrita."
+  },
+  "https://portswigger.net/burp": {
+    "date": "2026-12-21",
+    "source": "https://portswigger.net/burp/communitydownload",
+    "scope": "Edição Community anunciada como gratuita; Professional e outras edições têm condições próprias."
+  },
+  "https://owasp.github.io/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf": {
+    "date": "2026-12-21",
+    "source": "https://owasp.github.io/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf",
+    "scope": "Redirecionamento confirmado para PDF da edição v4; corrige rótulo anterior V10."
+  },
+  "https://www.isc2.org/Landing/1MCC": {
+    "date": "2026-12-21",
+    "source": "https://www.isc2.org/Landing/1MCC",
+    "scope": "Provider confirma encerramento das inscrições e realização até 31/12/2026 com código ainda válido."
+  },
+  "https://www.fortinet.com/training/cybersecurity-professionals": {
+    "date": "2026-12-21",
+    "source": "https://www.fortinet.com/training/cybersecurity-professionals",
+    "scope": "Portal oficial em inglês; opções localizadas não confirmam idioma de cada curso."
   }
 }
