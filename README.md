@@ -21,7 +21,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 | Visão rápida | Conteúdo |
 |---|---|
 | 🔎 **3.176 URLs distintas** | Recursos pesquisáveis e organizados por categoria, nível, idioma e custo |
-| 🧭 **45 módulos e centrais** | Segurança, desenvolvimento, infraestrutura, IA, carreira e educação |
+| 🧭 **46 módulos e centrais** | Segurança, desenvolvimento, infraestrutura, IA, carreira e educação |
 | 🧪 **Aprendizagem aplicada** | Laboratórios, modelos, glossário, roadmaps e checklists |
 | 📋 **Curadoria transparente** | Critérios editoriais, evidências e histórico de qualidade dos links |
 
@@ -38,7 +38,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 
 [🔐 AppSec & DevSecOps](catalogo/appsec.md) · [🧠 Cyber Threat Intelligence](catalogo/cti.md) · [🔎 OSINT responsável](catalogo/osint.md) · [☁️ Cloud Security](catalogo/cloud-security.md) · [🚨 DFIR](catalogo/dfir.md) · [⚖️ GRC e Privacidade](catalogo/grc.md) · [🌐 Redes e Infraestrutura](catalogo/networking.md) · [🔐 Criptografia](catalogo/criptografia.md)
 
-### Hub 5.2 · expansão orientada
+### Hub 5.3 · expansão orientada
 
 | | |
 |---|---|
@@ -51,6 +51,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 | [![Palestras e Conferências](assets/hub-palestras-conferencias.svg)](catalogo/palestras-conferencias.md) | [![Mapa de Funções em Cyber](assets/hub-mapa-funcoes-cyber.svg)](catalogo/mapa-funcoes-cyber.md) |
 | [![Pesquisa Responsável](assets/hub-pesquisa-responsavel.svg)](catalogo/pesquisa-responsavel.md) | **5 novas centrais com modelos reutilizáveis** |
 | [![Estante Técnica Responsável](assets/hub-estante-tecnica.svg)](catalogo/estante-tecnica.md) | **11 áreas, progresso e fontes legais** |
+| [![Engenharia AppSec na Prática](assets/hub-engenharia-appsec.svg)](catalogo/engenharia-appsec.md) | **Código, ameaças, esteira, cultura e maturidade** |
 
 [🏷️ Índice por nível, idioma e custo](catalogo/indice-recursos.csv) · [📋 Qualidade dos links](catalogo/qualidade-links.md) · [📅 Histórico de atualizações](CHANGELOG.md)
 

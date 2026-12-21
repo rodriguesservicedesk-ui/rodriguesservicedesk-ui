@@ -13,11 +13,6 @@
     ],
     "resources": [
       {
-        "title": "OpenSSF Scorecard",
-        "url": "https://github.com/ossf/scorecard",
-        "description": "Indicadores de segurança de projetos abertos."
-      },
-      {
         "title": "OWASP ASVS",
         "url": "https://asvs.owasp.org/",
         "description": "Requisitos verificáveis de segurança de aplicações."
@@ -584,11 +579,6 @@
         "title": "OWASP Global",
         "url": "https://www.youtube.com/c/OWASPGLOBAL",
         "description": "Palestras e conteúdo público da comunidade OWASP."
-      },
-      {
-        "title": "IAPro Community",
-        "url": "https://github.com/IAPro-Community/AIOffice",
-        "description": "Exemplo de projeto comunitário aberto para estudo de colaboração."
       }
     ],
     "project": "Mapa de cinco comunidades com critérios, plano de participação e contribuição segura de baixo risco."
@@ -656,6 +646,47 @@
     "project": "Aplicação de laboratório com threat model, requisitos ASVS, testes autorizados e relatório de correções."
   },
   {
+    "id": "engenharia-appsec",
+    "icon": "🧱",
+    "title": "Engenharia AppSec na Prática",
+    "desc": "Código, ameaças, esteira, cultura e maturidade conectados por evidências.",
+    "color": "#ff6f91",
+    "steps": [
+      "Mapear finalidade, arquitetura, dados, usuários e fronteiras de confiança",
+      "Revisar código e requisitos com critérios verificáveis, sem depender de uma única linguagem",
+      "Projetar controles proporcionais na esteira e validar em ambiente autorizado",
+      "Comunicar risco, acompanhar correção, retestar e priorizar a evolução do programa"
+    ],
+    "resources": [
+      {
+        "title": "OWASP ASVS",
+        "url": "https://asvs.owasp.org/",
+        "description": "Requisitos verificáveis para orientar revisão, implementação e teste."
+      },
+      {
+        "title": "OWASP Threat Modeling",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+        "description": "Orientação oficial para entender sistema, ameaças, controles e validação."
+      },
+      {
+        "title": "OWASP Cheat Sheet Series",
+        "url": "https://cheatsheetseries.owasp.org/",
+        "description": "Recomendações práticas para desenvolvimento e revisão segura."
+      },
+      {
+        "title": "OWASP SAMM",
+        "url": "https://owasp.org/projects/samm",
+        "description": "Modelo para avaliar e evoluir a maturidade de segurança de software."
+      },
+      {
+        "title": "Web Security Academy",
+        "url": "https://portswigger.net/web-security/",
+        "description": "Laboratórios educacionais autorizados para validar conhecimentos."
+      }
+    ],
+    "project": "Dossiê AppSec de uma aplicação própria ou fictícia com mapa de contexto, threat model, revisão de código, matriz de controles da esteira, comunicação de risco, reteste e backlog de maturidade."
+  },
+  {
     "id": "adversary-awareness",
     "icon": "🛡️",
     "title": "Adversary Awareness",
@@ -677,11 +708,6 @@
         "title": "AttackIQ Academy",
         "url": "https://academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck",
         "description": "Fundamentos de operacionalização defensiva do ATT&CK."
-      },
-      {
-        "title": "DetectionLab",
-        "url": "https://github.com/clong/DetectionLab",
-        "description": "Ambiente de laboratório para pesquisa defensiva autorizada."
       }
     ],
     "project": "Tabletop fictício com matriz comportamento-controle-telemetria-resposta, sem procedimentos de intrusão."

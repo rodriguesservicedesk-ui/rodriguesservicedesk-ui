@@ -22,7 +22,6 @@ Vai além de indicar perfis: ensina a avaliar comunidades, entrar com segurança
 | Recurso | Como usar |
 |---|---|
 | [OWASP Global](https://www.youtube.com/c/OWASPGLOBAL) | Palestras e conteúdo público da comunidade OWASP. |
-| [IAPro Community](https://github.com/IAPro-Community/AIOffice) | Exemplo de projeto comunitário aberto para estudo de colaboração. |
 
 ## Modelo reutilizável
 

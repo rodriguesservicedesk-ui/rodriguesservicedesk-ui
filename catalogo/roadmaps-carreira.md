@@ -29,7 +29,7 @@ Escolha uma rota conforme seus objetivos. As sequências são recomendações pe
 
 ## 📖 Referências oficiais
 
-- [Microsoft PL-300 — laboratórios](https://github.com/MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst) — práticas de análise de dados com Power BI. · **Todos os níveis** · Português (título) · Acesso público ao material (indício; licença/preço a confirmar)
+- [Microsoft Learn — PL-300](https://learn.microsoft.com/pt-br/credentials/certifications/power-bi-data-analyst-associate/) — trilha oficial para análise de dados com Power BI. · **Todos os níveis** · Português · Condições a confirmar na fonte oficial
 - [NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) — descrição de papéis, tarefas e competências em cibersegurança. · **Todos os níveis** · A confirmar · A confirmar
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — recomendações técnicas de segurança de aplicações. · **Todos os níveis** · Inglês (título) · A confirmar
 - [roadmap.sh](https://roadmap.sh/) — mapas de estudo por tecnologia e função. · **Todos os níveis** · A confirmar · A confirmar
@@ -57,7 +57,7 @@ Revisão editorial: 20/12/2026.
 | Dados e BI | [Dados e IA](dev-dados-ia.md) | Dashboard com dados abertos |
 | Docência | [Academia](academia.md) · [Prompts](prompts.md) | Aula, rubrica e avaliação |
 
-## Hub 5.2 · progressões complementares
+## Hub 5.3 · progressões complementares
 
 | Necessidade | Central | Evidência principal |
 |---|---|---|
@@ -77,3 +77,4 @@ Revisão editorial: 20/12/2026.
 | Escolher uma função | [Mapa de Funções em Cyber](mapa-funcoes-cyber.md) | Comparativo e plano 30/60/90 |
 | Pesquisar com método | [Pesquisa Responsável](pesquisa-responsavel.md) | Matriz fonte-finalidade-risco e descarte |
 | Organizar leituras técnicas | [Estante Técnica Responsável](estante-tecnica.md) | Onze áreas, fichas legais e aplicação prática |
+| Atuar como engenheiro de AppSec | [Engenharia AppSec na Prática](engenharia-appsec.md) | Dossiê com código, ameaças, esteira, comunicação e maturidade |

@@ -29,6 +29,7 @@ Use somente dados fictícios, ambientes próprios ou expressamente autorizados. 
 | Mapa de Funções em Cyber | Comparar cinco funções | Tarefas, competências, evidências e plano 30/60/90 |
 | Pesquisa Responsável | Planejar pesquisa sobre tema não pessoal | Matriz fonte-finalidade-risco, proveniência e descarte |
 | Estante Técnica Responsável | Organizar seis leituras em onze áreas | Fichas legais, estados, notas e duas aplicações práticas |
+| Engenharia AppSec na Prática | Revisar uma aplicação própria ou fictícia de ponta a ponta | Contexto, threat model, code review, gates, risco, reteste e maturidade |
 
 ## Modelos para copiar
 
@@ -55,3 +56,4 @@ Use somente dados fictícios, ambientes próprios ou expressamente autorizados. 
 - [Mapa de função em Cyber](modelos/mapa-funcao-cyber.md)
 - [Plano de pesquisa responsável](modelos/plano-pesquisa-responsavel.md)
 - [Registro de leitura técnica](modelos/registro-leitura-tecnica.md)
+- [Dossiê de Engenharia AppSec](modelos/dossie-engenharia-appsec.md)

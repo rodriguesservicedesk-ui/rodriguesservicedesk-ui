@@ -1,5 +1,12 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-21 — Hub 5.3: Engenharia AppSec na Prática
+
+- Nova central autoral conectando contexto arquitetural, code review independente de linguagem, modelagem de ameaças, controles da esteira, comunicação de risco, Security Champions e maturidade.
+- Capa SVG original, mapa de capacidades, gates proporcionais e modelo de dossiê integrados ao perfil, catálogo, portal, roadmaps e laboratórios.
+- A pesquisa comparativa permaneceu somente na auditoria interna; nenhum perfil ou repositório externo foi promovido na central pública.
+- Inventário-base preservado em 3.176 URLs distintas; a central reorganiza referências oficiais já auditadas sem inflar a contagem.
+
 ## 2026-12-21 — Governança, arquitetura e organização canônica
 
 - Diretrizes públicas para identidade visual, capas exclusivas, emojis, curadoria, segurança, arquitetura, Git, Drive e Definition of Done.
