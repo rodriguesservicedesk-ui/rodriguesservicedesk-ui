@@ -12,7 +12,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 
 ## 🃏 CheatSheets
 
-- [Blue Team Cheatsheets](https://guidance.ctag.org.uk/blue-team-cheatsheet) — Material de consulta rápida para estudo e prática técnica. · **Todos os níveis** · A confirmar · A confirmar
+- [Blue Team Cheatsheets](https://guidance.ctag.org.uk/blue-team-cheatsheet) — Material de consulta rápida para estudo e prática técnica. · **Todos os níveis** · Inglês (página consultada) · A confirmar
 - [Kali Linux Cheatsheets](https://www.comparitech.com/net-admin/kali-linux-cheat-sheet) — Material de consulta rápida para estudo e prática técnica. · **Todos os níveis** · A confirmar · A confirmar
 - [Linux Command Line Cheatsheets](https://cheatography.com/davechild/cheat-sheets/linux-command-line) — Material de consulta rápida para estudo e prática técnica. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [Nmap Cheatsheets](https://www.stationx.net/nmap-cheat-sheet) — Material de consulta rápida para estudo e prática técnica. · **Todos os níveis** · A confirmar · A confirmar
@@ -44,7 +44,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 
 ## 💰 Sites de Bug Bounty
 
-- [Bug Crowd - Bug Bounty List](https://www.bugcrowd.com/bug-bounty-list) — Plataforma de programas de divulgação responsável de vulnerabilidades. · **Intermediário** · A confirmar · A confirmar
+- [Bug Crowd - Bug Bounty List](https://www.bugcrowd.com/bug-bounty-list) — Plataforma de programas de divulgação responsável de vulnerabilidades. · **Intermediário** · Inglês (página consultada) · Gratuito (consulta à lista; regras por programa)
 
 ## 💻 Máquinas Virtuais
 
@@ -61,9 +61,9 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [Biometrics](https://www.thoughtworks.com/pt-br/insights/decoder/b/biometrics) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Português (indício) · A confirmar
 - [Business Continuity](https://www.zippia.com/business-continuity-planner-jobs) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
 - [Cloud Security](https://www.cybersecurityjobsite.com/staticpages/10291/careers-in-cloud-security) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Communications Security](https://www.ukcybersecuritycouncil.org.uk/qualifications-and-careers/careers-route-map/cryptography-communications-security) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
-- [Cryptography](https://www.wgu.edu/career-guide/information-technology/cryptographer-career.html) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
-- [Cyber Security Engineer](https://onlinedegrees.sandiego.edu/should-you-become-a-cyber-security-engineer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
+- [Communications Security](https://www.ukcybersecuritycouncil.org.uk/specialisms/cryptography-and-communications-security) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Gratuito (consulta ao guia de carreira)
+- [Cryptography](https://www.wgu.edu/career-guide/information-technology/cryptographer-career.html) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Gratuito (artigo público; formação é separada)
+- [Cyber Security Engineer](https://onlinedegrees.sandiego.edu/should-you-become-a-cyber-security-engineer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Gratuito (artigo público; formação é separada)
 - [Data Protection Officer (DPO)](https://www.michaelpage.com.hk/advice/job-description/technology/data-protection-officer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
 - [Defensive Security (Blue Team)](https://www.csnp.org/post/a-career-in-defensive-security-blue-team) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
 - [Forensics](https://imasters.com.br/carreira-dev/profissao-analista-forense-computacional) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Português (indício) · A confirmar
@@ -181,7 +181,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [Alert to win](https://alf.nu/alert1) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Attack-Defense](https://attackdefense.com) — Destino atual INE Skill Dive; conferir condições do serviço. · **Intermediário** · Inglês (página consultada) · A confirmar
 - [Bancocn](https://bancocn.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [BugBountyHunter](https://www.bugbountyhunter.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [BugBountyHunter](https://www.bugbountyhunter.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · A confirmar
 - [bWAPP](http://www.itsecgames.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [CryptoHack](https://cryptohack.org) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [CTF Komodo Security](https://ctf.komodosec.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
