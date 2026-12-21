@@ -11,6 +11,12 @@ Obrigado por ajudar a manter o Cyber Knowledge Hub útil, organizado e atualizad
 - Registre a última revisão em ISO 8601 (AAAA-MM-DD).
 - Não publique material protegido, credenciais, dados pessoais, conteúdo privado ou recursos que facilitem abuso contra terceiros.
 - Prefira documentação oficial, laboratórios autorizados, materiais educacionais e uso defensivo.
+- Em livros, registre edição e licença; não hospede cópias sem autorização.
+- Em oportunidades temporais, registre prazo, fuso, elegibilidade, custo, estado e data de verificação; uma menção antiga não comprova oferta ativa.
+- Em comunidades, confirme canal oficial, regras, moderação e riscos de privacidade antes de recomendar participação.
+- Em OSINT, minimize dados, documente finalidade e proveniência e não produza dossiês sobre pessoas.
+- Em conteúdo adversarial, permaneça em comportamento de alto nível, controles, telemetria e resposta; não inclua procedimentos de intrusão, evasão ou abuso.
+- Em prompts, não use segredos ou dados pessoais e inclua casos de teste, limites e versão.
 
 ## Ficha de recurso
 

@@ -34,3 +34,5 @@ Entregar modelo de ameaças com diagrama de confiança, requisitos e testes de c
 - [ ] Resultado revisado e dados sensíveis excluídos.
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
+
+**Aprofundamento Hub 5.0:** [AppSec por progressão](appsec-progressao.md).

@@ -2,6 +2,8 @@
 
 # 🎓 Cyber Academy
 
+> Para quem está começando, veja a [Trilha para iniciantes](trilha-iniciantes.md).
+
 Plano didático de 30, 60 e 90 dias.
 
 [🏠 Central](README.md) · [🧭 Carreiras](roadmaps-carreira.md) · [🔍 Índice](indice-recursos.csv) · [🧪 Laboratórios](laboratorios.md)

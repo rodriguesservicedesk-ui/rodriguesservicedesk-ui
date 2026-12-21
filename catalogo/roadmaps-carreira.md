@@ -56,3 +56,18 @@ Revisão editorial: 20/12/2026.
 | Suporte e infraestrutura | [Networking](networking.md) | Inventário, topologia, documentação de atendimento |
 | Dados e BI | [Dados e IA](dev-dados-ia.md) | Dashboard com dados abertos |
 | Docência | [Academia](academia.md) · [Prompts](prompts.md) | Aula, rubrica e avaliação |
+
+## Hub 5.0 · progressões complementares
+
+| Necessidade | Central | Evidência principal |
+|---|---|---|
+| Começar com ordem | [Trilha para iniciantes](trilha-iniciantes.md) | Plano 30/60/90 e primeiro laboratório documentado |
+| Ler e aplicar | [Biblioteca visual](biblioteca-visual.md) | Dossiê temático com síntese e aplicação |
+| Planejar certificações | [Radar de oportunidades](oportunidades-temporais.md) | Registro com prazo, elegibilidade e verificação |
+| Evoluir em inteligência | [CTI avançado](cti-avancado.md) | Boletim com hipóteses e confiança |
+| Investigar com limites | [OSINT por tarefa](osint-por-tarefa.md) | Relatório rastreável com minimização de dados |
+| Defender nuvem | [Cenários defensivos de Cloud](cloud-cenarios-defensivos.md) | Threat model, controles, logs e resposta |
+| Aprender em rede | [Comunidades e participação](comunidades-participacao.md) | Plano seguro de participação e contribuição |
+| Usar IA com rigor | [Prompts aplicados](prompts-aplicados.md) | Cartões versionados com testes e salvaguardas |
+| Medir evolução AppSec | [AppSec por progressão](appsec-progressao.md) | Marcos, evidências e próximo nível |
+| Compreender adversários | [Adversary Awareness](adversary-awareness.md) | Tabletop defensivo comportamento-controle |

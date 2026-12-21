@@ -385,5 +385,305 @@
       }
     ],
     "project": "Explicar integridade e cifragem em cenário didático usando bibliotecas padrão; não inventar algoritmos."
+  },
+  {
+    "id": "biblioteca-visual",
+    "icon": "📚",
+    "title": "Biblioteca visual por tema",
+    "desc": "Leitura técnica com seleção, ficha, aplicação e fonte legal.",
+    "color": "#ffbd69",
+    "steps": [
+      "Escolher um tema e definir a pergunta de estudo",
+      "Selecionar uma obra de fonte legal e registrar edição",
+      "Produzir ficha com conceitos, evidências e dúvidas",
+      "Aplicar um conceito em exercício próprio e revisar"
+    ],
+    "resources": [
+      {
+        "title": "OpenStax",
+        "url": "https://openstax.org/",
+        "description": "Livros didáticos abertos e consulta às licenças."
+      },
+      {
+        "title": "Pro Git",
+        "url": "https://git-scm.com/book/en/v2",
+        "description": "Livro oficial e gratuito sobre Git."
+      },
+      {
+        "title": "Python 3 Docs",
+        "url": "https://docs.python.org/3/",
+        "description": "Documentação oficial para leitura técnica aplicada."
+      }
+    ],
+    "project": "Dossiê visual de três leituras por tema, com síntese autoral e uma aplicação verificável."
+  },
+  {
+    "id": "trilha-iniciantes",
+    "icon": "🌱",
+    "title": "Trilha para iniciantes",
+    "desc": "Fundamentos em ordem, prática segura e primeiro portfólio.",
+    "color": "#57e3a1",
+    "steps": [
+      "Mapear objetivo, tempo disponível e conhecimentos prévios",
+      "Estudar sistemas, redes, lógica e segurança básica",
+      "Praticar em laboratório próprio com registro de evidências",
+      "Publicar um primeiro projeto sem segredos ou dados pessoais"
+    ],
+    "resources": [
+      {
+        "title": "CS50x",
+        "url": "https://cs50.harvard.edu/x/",
+        "description": "Fundamentos de computação e resolução de problemas."
+      },
+      {
+        "title": "NICE Framework",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+        "description": "Papéis, conhecimentos e habilidades em cibersegurança."
+      },
+      {
+        "title": "Python 3 Docs",
+        "url": "https://docs.python.org/3/",
+        "description": "Base oficial para automações iniciais."
+      }
+    ],
+    "project": "Plano 30/60/90 dias e um laboratório introdutório com README, diagrama e retrospectiva."
+  },
+  {
+    "id": "oportunidades-temporais",
+    "icon": "⏳",
+    "title": "Radar de oportunidades",
+    "desc": "Cursos, bolsas e vouchers com prazo, elegibilidade e verificação.",
+    "color": "#ff8d8d",
+    "steps": [
+      "Registrar provedor, oportunidade e fonte oficial",
+      "Confirmar prazo, elegibilidade, custo e região",
+      "Classificar como ativa, futura, encerrada ou a confirmar",
+      "Definir ação e revisar na data prevista"
+    ],
+    "resources": [
+      {
+        "title": "ISC2 Certifications",
+        "url": "https://www.isc2.org/Certifications",
+        "description": "Fonte oficial de certificações e requisitos."
+      },
+      {
+        "title": "NICE Framework Resource Center",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+        "description": "Recursos para planejar desenvolvimento profissional."
+      }
+    ],
+    "project": "Radar mensal com status, prazo, evidência de verificação, decisão e próxima revisão."
+  },
+  {
+    "id": "cti-avancado",
+    "icon": "🧠",
+    "title": "CTI avançado",
+    "desc": "Requisitos, coleta, análise, confiança e comunicação.",
+    "color": "#a68fff",
+    "steps": [
+      "Definir PIR, decisão apoiada e prazo",
+      "Coletar fontes públicas autorizadas e registrar proveniência",
+      "Analisar hipóteses concorrentes e nível de confiança",
+      "Comunicar impacto, controles, validade e feedback"
+    ],
+    "resources": [
+      {
+        "title": "MITRE ATT&CK CTI Training",
+        "url": "https://attack.mitre.org/resources/training/cti",
+        "description": "Treinamento oficial para uso analítico do ATT&CK."
+      },
+      {
+        "title": "MISP",
+        "url": "https://www.misp-project.org/documentation/",
+        "description": "Documentação para organização e intercâmbio de inteligência."
+      },
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Base de conhecimento para contexto e mapeamento defensivo."
+      }
+    ],
+    "project": "Boletim CTI fictício com PIR, fontes, hipóteses, confiança, recomendações e validade."
+  },
+  {
+    "id": "osint-por-tarefa",
+    "icon": "🔎",
+    "title": "OSINT por tarefa",
+    "desc": "Planejamento responsável, validação e evidências.",
+    "color": "#35d0ba",
+    "steps": [
+      "Definir pergunta, base legal, autorização e limites",
+      "Planejar fontes públicas e minimizar dados coletados",
+      "Corroborar achados e preservar proveniência",
+      "Entregar síntese, limitações e descarte seguro"
+    ],
+    "resources": [
+      {
+        "title": "Portal Brasileiro de Dados Abertos",
+        "url": "https://dados.gov.br/",
+        "description": "Conjuntos públicos para exercícios responsáveis."
+      },
+      {
+        "title": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "description": "Dados geográficos abertos sujeitos aos termos."
+      },
+      {
+        "title": "ANPD",
+        "url": "https://www.gov.br/anpd/pt-br",
+        "description": "Referências oficiais brasileiras de proteção de dados."
+      }
+    ],
+    "project": "Relatório OSINT sobre organização fictícia ou dados próprios, sem identificação indevida de pessoas."
+  },
+  {
+    "id": "cloud-cenarios-defensivos",
+    "icon": "☁️",
+    "title": "Cloud: cenários defensivos",
+    "desc": "Risco, controle, evidência e resposta em nuvem.",
+    "color": "#5aa9ff",
+    "steps": [
+      "Descrever arquitetura, dados e responsabilidade compartilhada",
+      "Modelar abuso e impacto sem executar ataque",
+      "Selecionar controles preventivos e detectivos",
+      "Definir evidências, resposta e validação"
+    ],
+    "resources": [
+      {
+        "title": "AWS Well-Architected Security",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html",
+        "description": "Princípios e perguntas de revisão de segurança."
+      },
+      {
+        "title": "Microsoft Security",
+        "url": "https://learn.microsoft.com/en-us/security/",
+        "description": "Documentação de segurança e proteção em nuvem."
+      },
+      {
+        "title": "Google Cloud Security Pillar",
+        "url": "https://docs.cloud.google.com/architecture/framework/security",
+        "description": "Orientação arquitetural oficial de segurança."
+      }
+    ],
+    "project": "Threat model de ambiente fictício multicloud com controles, logs, resposta e critérios de teste."
+  },
+  {
+    "id": "comunidades-participacao",
+    "icon": "🤝",
+    "title": "Comunidades e participação",
+    "desc": "Escolha, segurança, contribuição e aprendizagem em comunidade.",
+    "color": "#f39be8",
+    "steps": [
+      "Definir objetivo e critérios de escolha",
+      "Verificar regras, moderação, privacidade e canais oficiais",
+      "Observar antes de contribuir e proteger dados pessoais",
+      "Registrar aprendizados, contribuições e decisão de permanência"
+    ],
+    "resources": [
+      {
+        "title": "OWASP Global",
+        "url": "https://www.youtube.com/c/OWASPGLOBAL",
+        "description": "Palestras e conteúdo público da comunidade OWASP."
+      },
+      {
+        "title": "IAPro Community",
+        "url": "https://github.com/IAPro-Community/AIOffice",
+        "description": "Exemplo de projeto comunitário aberto para estudo de colaboração."
+      }
+    ],
+    "project": "Mapa de cinco comunidades com critérios, plano de participação e contribuição segura de baixo risco."
+  },
+  {
+    "id": "prompts-aplicados",
+    "icon": "🧩",
+    "title": "Prompts aplicados",
+    "desc": "Contexto, teste, avaliação e proteção de dados.",
+    "color": "#ffd75e",
+    "steps": [
+      "Definir tarefa, público, dados permitidos e sucesso",
+      "Escrever contexto, instruções, formato e exemplos",
+      "Testar casos normais, limites e falhas",
+      "Registrar versão, avaliação e salvaguardas"
+    ],
+    "resources": [
+      {
+        "title": "Learn Prompting",
+        "url": "https://learnprompting.org/pt/docs/intro",
+        "description": "Introdução em português a técnicas e limitações."
+      },
+      {
+        "title": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "description": "Gestão de riscos para sistemas de IA."
+      },
+      {
+        "title": "Engenharia de Prompt — Alura",
+        "url": "https://www.alura.com.br/artigos/engenharia-prompt",
+        "description": "Visão introdutória em português."
+      }
+    ],
+    "project": "Biblioteca de cinco cartões de prompt avaliados com casos de teste, limites e histórico de versão."
+  },
+  {
+    "id": "appsec-progressao",
+    "icon": "🔐",
+    "title": "AppSec por progressão",
+    "desc": "Fundamentos, práticas, evidências e marcos de portfólio.",
+    "color": "#ff7f6e",
+    "steps": [
+      "Fundamentos: HTTP, código, Git e modelagem de ameaças",
+      "Prática: requisitos, revisão e testes em laboratório",
+      "Integração: pipeline, dependências e evidências",
+      "Programa: métricas, governança e melhoria contínua"
+    ],
+    "resources": [
+      {
+        "title": "OWASP ASVS",
+        "url": "https://asvs.owasp.org/",
+        "description": "Requisitos verificáveis de segurança de aplicações."
+      },
+      {
+        "title": "OWASP SAMM",
+        "url": "https://owasp.org/projects/samm",
+        "description": "Modelo de maturidade para programas de segurança."
+      },
+      {
+        "title": "Web Security Academy",
+        "url": "https://portswigger.net/web-security/",
+        "description": "Laboratórios educacionais autorizados de segurança web."
+      }
+    ],
+    "project": "Aplicação de laboratório com threat model, requisitos ASVS, testes autorizados e relatório de correções."
+  },
+  {
+    "id": "adversary-awareness",
+    "icon": "🛡️",
+    "title": "Adversary Awareness",
+    "desc": "Comportamentos adversários traduzidos em controles e detecções.",
+    "color": "#ff5f9e",
+    "steps": [
+      "Selecionar cenário fictício e ativos críticos",
+      "Mapear comportamentos em alto nível com ATT&CK",
+      "Relacionar controles, telemetria e hipóteses de detecção",
+      "Executar tabletop e registrar lacunas defensivas"
+    ],
+    "resources": [
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Taxonomia pública de comportamentos para análise defensiva."
+      },
+      {
+        "title": "AttackIQ Academy",
+        "url": "https://academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck",
+        "description": "Fundamentos de operacionalização defensiva do ATT&CK."
+      },
+      {
+        "title": "DetectionLab",
+        "url": "https://github.com/clong/DetectionLab",
+        "description": "Ambiente de laboratório para pesquisa defensiva autorizada."
+      }
+    ],
+    "project": "Tabletop fictício com matriz comportamento-controle-telemetria-resposta, sem procedimentos de intrusão."
   }
 ]
