@@ -1,5 +1,12 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-21 — Hub 5.2: Estante Técnica Responsável
+
+- Nova central com onze estantes temáticas, cinco estados de leitura, quatro fontes legais e modelo de registro aplicado.
+- Capa SVG original integrada ao perfil, catálogo, portal, roadmaps, laboratórios e bibliotecas existentes.
+- Auditoria comparativa preservada no Drive; nenhum PDF, capa, link de afiliado ou descrição de terceiros foi copiado.
+- Inventário-base preservado em 3.176 URLs distintas; a central reorganiza recursos já auditados.
+
 ## 2026-12-21 — Hub 5.1: cinco centrais temáticas
 
 - Novas centrais: Segurança de APIs, Mobile Security, Palestras e Conferências, Mapa de Funções em Cyber e Ferramentas de Pesquisa Responsável.

@@ -840,5 +840,41 @@
       }
     ],
     "project": "Plano de pesquisa sobre tema não pessoal com matriz fonte-finalidade-risco, registro de proveniência e política de descarte."
+  },
+  {
+    "id": "estante-tecnica",
+    "icon": "📚",
+    "title": "Estante Técnica Responsável",
+    "desc": "Categorias, metadados, progresso e fontes legais para leitura técnica.",
+    "color": "#f0a85a",
+    "steps": [
+      "Definir objetivo e selecionar uma das onze estantes",
+      "Confirmar autoria, edição, fonte legal, idioma e licença",
+      "Registrar estado, progresso, notas próprias e dúvidas",
+      "Aplicar um conceito, revisar evidências e escolher a próxima leitura"
+    ],
+    "resources": [
+      {
+        "title": "Open Data Structures",
+        "url": "https://opendatastructures.org/",
+        "description": "Livro aberto de estruturas de dados e algoritmos."
+      },
+      {
+        "title": "Pro Git",
+        "url": "https://git-scm.com/book/en/v2",
+        "description": "Livro oficial e gratuito sobre Git e colaboração."
+      },
+      {
+        "title": "Security Engineering",
+        "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+        "description": "Página autoral para estudo de engenharia de segurança."
+      },
+      {
+        "title": "The Linux Command Line",
+        "url": "https://linuxcommand.org/tlcl.php",
+        "description": "Edição online disponibilizada pelo autor."
+      }
+    ],
+    "project": "Estante com onze áreas, seis fichas bibliográficas legais e dois relatórios de leitura aplicada, sem redistribuir obras protegidas."
   }
 ]

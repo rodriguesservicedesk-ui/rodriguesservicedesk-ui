@@ -25,6 +25,7 @@ MODULES = [
     dict(id="palestras-conferencias", icon="🎤", badge="TALKS", title="Palestras e Conferências", desc="Curadoria, fichamento e aplicação de conteúdo técnico apresentado ao vivo ou gravado.", subtitle="Assistir com objetivo, verificar fontes e transformar ideias em prática.", color="#ffb45d", add="Torna palestras e conferências um percurso de aprendizagem com contexto, evidências, síntese autoral e aplicação, em vez de uma lista solta de vídeos.", steps=["Definir tema, pergunta de aprendizagem e nível", "Confirmar autoria, evento, data e fonte original", "Registrar ideias, evidências, dúvidas e referências citadas", "Aplicar um insight e revisar o que mudou na prática"], resources=[("Atribuições de Ataques na Visão de CTI", "https://www.youtube.com/watch?v=JallvQuZXZA", "Palestra para refletir sobre atribuição, evidências e limites."), ("DevSecOps Desenvolvimento Seguro", "https://www.youtube.com/watch?v=_ngBWBkq6wA", "Conteúdo sobre integração de segurança ao desenvolvimento."), ("Defesa Cibernética", "https://www.youtube.com/watch?v=Sc1VQkN3xiw", "Palestra introdutória para ampliar repertório defensivo.")], project="Caderno de três palestras com ficha técnica, síntese autoral, referências verificadas e uma aplicação prática por conteúdo.", template="ficha-palestra-conferencia.md", fields=["Palestra, autoria, evento, data e URL", "Pergunta de aprendizagem e contexto", "Ideias centrais e evidências", "Referências citadas e verificação", "Aplicação, limites e próxima palestra"]),
     dict(id="mapa-funcoes-cyber", icon="🧭", badge="ROLES", title="Mapa de Funções em Cyber", desc="Papéis, tarefas, competências, evidências e rotas de desenvolvimento.", subtitle="Escolher uma função pelo trabalho real, não apenas pelo título.", color="#b894ff", add="Expande os roadmaps em um mapa comparável de funções, conectando tarefas, conhecimentos, habilidades, projetos e próximos passos.", steps=["Selecionar famílias de trabalho e funções de interesse", "Comparar tarefas, conhecimentos, habilidades e contexto", "Mapear lacunas e evidências já existentes", "Definir experimento de carreira e revisão em 30/60/90 dias"], resources=[("NICE Framework", "https://www.nist.gov/itl/applied-cybersecurity/nice", "Estrutura oficial de trabalho e competências em cibersegurança."), ("NICE Framework Resource Center", "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center", "Materiais para explorar papéis, tarefas e desenvolvimento."), ("roadmap.sh", "https://roadmap.sh/", "Mapas visuais complementares para tecnologias e funções.")], project="Mapa comparativo de cinco funções com tarefas, competências, lacunas, evidências e plano 30/60/90.", template="mapa-funcao-cyber.md", fields=["Função, família e contexto de trabalho", "Tarefas e resultados esperados", "Conhecimentos, habilidades e ferramentas", "Evidências existentes e lacunas", "Experimento e plano 30/60/90"]),
     dict(id="pesquisa-responsavel", icon="🔎", badge="RESEARCH", title="Ferramentas de Pesquisa Responsável", desc="Seleção de fontes e ferramentas com finalidade, limites e proveniência.", subtitle="Pesquisar com método, minimização de dados e responsabilidade.", color="#45df91", add="Cria uma caixa de ferramentas orientada por tarefa e risco, distinguindo fonte pública, dado aberto, arquivo histórico e tratamento responsável.", steps=["Definir pergunta, finalidade, base de uso e limites", "Selecionar a fonte menos invasiva e registrar termos", "Coletar somente o necessário e preservar proveniência", "Corroborar, declarar incertezas e encerrar com retenção mínima"], resources=[("Dados Abertos do Brasil", "https://dados.gov.br/", "Fonte oficial para exercícios com conjuntos de dados públicos."), ("Wayback Machine", "https://archive.org/web", "Consulta histórica sujeita a contexto, termos e limitações."), ("ANPD", "https://www.gov.br/anpd/pt-br", "Referências oficiais brasileiras sobre proteção de dados.")], project="Plano de pesquisa sobre tema não pessoal com matriz fonte-finalidade-risco, registro de proveniência e política de descarte.", template="plano-pesquisa-responsavel.md", fields=["Pergunta, finalidade, autorização e limites", "Ferramenta, fonte, termos e justificativa", "Dados mínimos e proveniência", "Corroboração, incertezas e riscos", "Entrega, retenção, descarte e revisão"]),
+    dict(id="estante-tecnica", icon="📚", badge="SHELF", title="Estante Técnica Responsável", desc="Categorias, metadados, progresso e fontes legais para leitura técnica.", subtitle="Uma biblioteca visual sem PDFs irregulares ou capas copiadas.", color="#f0a85a", add="Converte uma lista extensa de livros em uma estante responsável: temas claros, fonte legal, edição, idioma, licença, estado de leitura e aplicação prática.", steps=["Definir objetivo e selecionar uma das onze estantes", "Confirmar autoria, edição, fonte legal, idioma e licença", "Registrar estado, progresso, notas próprias e dúvidas", "Aplicar um conceito, revisar evidências e escolher a próxima leitura"], resources=[("Open Data Structures", "https://opendatastructures.org/", "Livro aberto de estruturas de dados e algoritmos."), ("Pro Git", "https://git-scm.com/book/en/v2", "Livro oficial e gratuito sobre Git e colaboração."), ("Security Engineering", "https://www.cl.cam.ac.uk/archive/rja14/book.html", "Página autoral para estudo de engenharia de segurança."), ("The Linux Command Line", "https://linuxcommand.org/tlcl.php", "Edição online disponibilizada pelo autor.")], project="Estante com onze áreas, seis fichas bibliográficas legais e dois relatórios de leitura aplicada, sem redistribuir obras protegidas.", template="registro-leitura-tecnica.md", fields=["Estante, objetivo e pergunta de leitura", "Título, autoria, edição e ISBN confirmado", "Fonte legal, licença, idioma e custo", "Estado, progresso, notas e evidências", "Aplicação prática, revisão e próxima leitura"], shelves=[("Algoritmos e estruturas", "Raciocínio, complexidade e estruturas de dados", "formacao-tecnica.md"), ("Arquitetura e sistemas", "Decisões, componentes, integração e qualidade", "dev-backend-linguagens.md"), ("Carreira e aprendizagem", "Plano de desenvolvimento, comunicação e prática", "roadmaps-carreira.md"), ("Dados e estatística", "Análise, modelagem, visualização e interpretação", "dev-dados-ia.md"), ("Agilidade e entrega", "Valor, ciclos curtos, testes e retrospectivas", "laboratorios.md"), ("DevOps e confiabilidade", "Automação, infraestrutura, observabilidade e operação", "dev-infra-devops.md"), ("Cultura organizacional", "Colaboração, decisão e melhoria contínua", "comunidades-participacao.md"), ("Entrevistas técnicas", "Fundamentos, comunicação e evidências de competência", "trilha-iniciantes.md"), ("Liderança e equipes", "Feedback, facilitação, responsabilidade e segurança psicológica", "roadmaps-carreira.md"), ("Métodos e métricas", "Fluxo, previsibilidade, experimentos e limites", "laboratorios.md"), ("Padrões e design", "Manutenibilidade, refatoração, UX e decisões de projeto", "dev-frontend-design.md")], states=["Selecionado", "Na fila", "Em leitura", "Aplicado", "Revisado"]),
 ]
 
 def cover(m: dict) -> str:
@@ -33,6 +34,23 @@ def cover(m: dict) -> str:
 def page(m: dict) -> str:
     resources = "\n".join(f"| [{n}]({u}) | {d} |" for n, u, d in m["resources"])
     steps = "\n".join(f"- [ ] {s}" for s in m["steps"])
+    shelves = ""
+    if m.get("shelves"):
+        shelf_rows = "\n".join(f"| {name} | {focus} | [Explorar]({link}) |" for name, focus, link in m["shelves"])
+        states = " → ".join(m["states"])
+        shelves = f'''## Estantes temáticas
+
+| Estante | Foco | Continuidade no Hub |
+|---|---|---|
+{shelf_rows}
+
+## Estados de leitura
+
+`{states}`
+
+O estado indica organização pessoal, não qualidade da obra. Registre data, evidência e próximo passo no modelo; não publique cópias, capas ou trechos extensos sem licença.
+
+'''
     return f'''![{m['title']}](../assets/hub-{m['id']}.svg)
 
 # {m['icon']} {m['title']}
@@ -49,7 +67,7 @@ def page(m: dict) -> str:
 
 {steps}
 
-## Referências selecionadas
+{shelves}## Referências selecionadas
 
 | Recurso | Como usar |
 |---|---|
@@ -102,6 +120,8 @@ def main() -> None:
         cover_svg = cover(module)
         if module["id"] in {"api-security", "mobile-security", "palestras-conferencias", "mapa-funcoes-cyber", "pesquisa-responsavel"}:
             cover_svg = cover_svg.replace("CYBER KNOWLEDGE HUB 5.0", "CYBER KNOWLEDGE HUB 5.1")
+        elif module["id"] == "estante-tecnica":
+            cover_svg = cover_svg.replace("CYBER KNOWLEDGE HUB 5.0", "CYBER KNOWLEDGE HUB 5.2")
         (ASSETS / f"hub-{module['id']}.svg").write_text(cover_svg, encoding="utf-8", newline="\n")
         (CATALOG / f"{module['id']}.md").write_text(page(module), encoding="utf-8", newline="\n")
         (MODELS / module["template"]).write_text(model(module), encoding="utf-8", newline="\n")

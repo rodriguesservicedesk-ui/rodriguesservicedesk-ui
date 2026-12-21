@@ -28,6 +28,7 @@ Use somente dados fictícios, ambientes próprios ou expressamente autorizados. 
 | Palestras e Conferências | Fichar três conteúdos técnicos | Autoria, evento, síntese, fontes e aplicação |
 | Mapa de Funções em Cyber | Comparar cinco funções | Tarefas, competências, evidências e plano 30/60/90 |
 | Pesquisa Responsável | Planejar pesquisa sobre tema não pessoal | Matriz fonte-finalidade-risco, proveniência e descarte |
+| Estante Técnica Responsável | Organizar seis leituras em onze áreas | Fichas legais, estados, notas e duas aplicações práticas |
 
 ## Modelos para copiar
 
@@ -53,3 +54,4 @@ Use somente dados fictícios, ambientes próprios ou expressamente autorizados. 
 - [Ficha de palestra ou conferência](modelos/ficha-palestra-conferencia.md)
 - [Mapa de função em Cyber](modelos/mapa-funcao-cyber.md)
 - [Plano de pesquisa responsável](modelos/plano-pesquisa-responsavel.md)
+- [Registro de leitura técnica](modelos/registro-leitura-tecnica.md)
