@@ -22,3 +22,11 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 - [Lote individual 02](validacao-individual-lote-02.md) e [evidências v4](evidencias-v4.json).
 - A auditoria nº 3 ocorreu antes da mesclagem nº 2. Resultados de erro foram marcados como inconclusivos ou sujeitos a confirmação; ausência de erro não comprova disponibilidade.
 - O portal gera resultados e filtros a partir do CSV; a rotina de auditoria HTTP registra data por URL. Respostas 2xx não comprovam conteúdo, licença, custo ou segurança; 403, 429 e timeout são inconclusivos.
+
+## Hub 4.1 — 21/12/2026 (estado mais recente)
+
+- Índice: 3176 URLs únicas. Após este lote: 1504 idiomas e 915 custos literalmente **A confirmar**; 1573 idiomas por título/indício e 2171 custos com indicação provisória explícita. Não equivalem a confirmação editorial.
+- Última auditoria publicada anterior a este lote: [execução 50726021728](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/actions/runs/50726021728), 3.176/3.176 observados, 2.712 HTTP 2xx, 464 outros resultados (372 acesso restrito, 28 conexão, 20 limites de redirecionamento, 16 timeout, 10 exclusões, 18 outros HTTP). Nenhum destes números demonstra indisponibilidade definitiva. Uma nova execução deverá atualizar as observações após a publicação deste lote.
+- Foram revistas 14 fichas com fontes oficiais, incluindo substituição de URLs legadas e descrição de limitações de oferta. [Evidências e escopo](validacao-individual-lote-03.md). Revenera permanece histórica e sinalizada, sem equivalente comprovado.
+- O nível é sugestão pedagógica; idioma da página, do conteúdo e das legendas são dimensões diferentes; preço varia por modalidade, região e data. Não ocultar pendências para melhorar indicadores.
+- [Fila de revisão do portal](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/curadoria-pendente.csv): gerada por compilação, inclui recurso, metadados indicativos e status HTTP quando disponível; ausência de linha é triagem concluída por critérios automatizados, não garantia editorial definitiva.
