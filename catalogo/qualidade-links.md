@@ -55,3 +55,5 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 
 - 52 fichas revistas; 3176 URLs únicas; 1370 idiomas e 798 custos literalmente A confirmar. Indícios e condições variáveis ainda exigem revisão. Sete destinos normalizados, incluindo atualização explícita de versão AttackIQ v13 → v19.
 - [Escopo e fontes individuais](validacao-individual-lote-07.md). Consulta editorial não equivale à auditoria HTTP.
+
+- Auditoria publicada após PR 15: [execução 50834010924](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/actions/runs/50834010924): 3.176/3.176 URLs, 2.645 HTTP 2xx, 531 outros resultados. Dois HTTP 404: Taiga e Revenera histórico; Taiga reconfirmado editorialmente por documentação oficial, Revenera continua histórico. A auditoria do novo lote ocorrerá após sua publicação.
