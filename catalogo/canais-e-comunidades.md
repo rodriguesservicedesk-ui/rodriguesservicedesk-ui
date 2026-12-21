@@ -94,8 +94,8 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Cyber Work](https://www.infosecinstitute.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem de episódios; formação separada)
 - [Cybersecurity Today by ITWC](https://open.spotify.com/show/2YiPcnkJLIcxtQ04nCfaSu) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Cyberside Chats](https://open.spotify.com/show/6kqTXF20QV3gphPsikl1Uo) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
-- [CyberWire Daily](https://thecyberwire.com/podcasts/daily-podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
-- [Darknet Diaries](https://darknetdiaries.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [CyberWire Daily](https://thecyberwire.com/podcasts/daily-podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de episódios; serviços adicionais à parte)
+- [Darknet Diaries](https://darknetdiaries.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Freemium (episódios públicos e assinatura Plus)
 - [Defrag This](https://open.spotify.com/show/6AIuefXVoa6XXriNo4ZAuF) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Dr Dark Web Podcast](https://www.cybersixgill.com/resources/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [H4unt3d Hacker](https://thehauntedhacker.com/podcasts) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
@@ -228,16 +228,16 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 
 - [All InfoSec News](https://allinfosecnews.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [BleepingComputer](https://www.bleepingcomputer.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (notícias consultadas) · Acesso público (notícias; outras condições variáveis)
-- [Comodo News](https://blog.comodo.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Comodo News](https://blog.comodo.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (portal de notícias; serviços à parte)
 - [CSO Online](https://www.csoonline.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem; acesso integral varia)
 - [CVE Trends](https://cvetrends.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Cyber Defense Magazine](https://www.cyberdefensemagazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Cyber Magazine](https://cybermagazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem de notícias; acesso integral varia)
 - [Cyber Security Review](https://www.cybersecurity-review.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (consulta à listagem; publicações integrais podem variar)
-- [Cybers Guards](https://cybersguards.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Cybersecurity Insiders](https://www.cybersecurity-insiders.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Daniel Miessler](https://danielmiessler.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Dark Reading](https://www.darkreading.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Cybers Guards](https://cybersguards.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de notícias consultada)
+- [Cybersecurity Insiders](https://www.cybersecurity-insiders.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de notícias; relatórios variam)
+- [Daniel Miessler](https://danielmiessler.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (página de recursos; assinaturas e livros à parte)
+- [Dark Reading](https://www.darkreading.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de notícias; acesso integral pode variar)
 - [Errata Security](https://blog.erratasec.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [GBHackers On Security](https://gbhackers.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Graham Cluley](https://grahamcluley.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
