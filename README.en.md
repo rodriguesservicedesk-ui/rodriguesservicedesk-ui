@@ -19,7 +19,7 @@ Cybersecurity, software development, AI and technology education. I connect ongo
 | 🗺️ Certifications | [Certification roadmap](catalogo/roadmap-certificacoes.md) |
 | 📚 Full library | [Browse 12 core catalogs](catalogo/README.md) |
 
-The main inventory contains **3,188 entries**. The specialist hubs are cross-cutting learning paths, not additional unique-entry counts. Catalog content is primarily in Portuguese; the English portal provides navigation.
+The main inventory contains **3,176 entries**. The specialist hubs are cross-cutting learning paths, not additional unique-entry counts. Catalog content is primarily in Portuguese; the English portal provides navigation.
 
 ## Professional interests
 
