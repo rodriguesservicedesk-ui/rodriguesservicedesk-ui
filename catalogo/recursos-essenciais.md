@@ -26,16 +26,16 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 
 ## 🐧 Distros de Linux
 
-- [Arch Linux](https://archlinux.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
-- [Black Arch Linux](https://blackarch.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
+- [Arch Linux](https://archlinux.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (página e documentação consultadas) · Acesso público (ISO e documentação)
+- [Black Arch Linux](https://blackarch.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (página consultada) · Acesso público (downloads; licenças de componentes variam)
 - [Debian](https://www.debian.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Fedora Linux](https://www.fedoraproject.org/pt-br/) — Distribuição Linux de código aberto; página oficial em português. · **Inicial** · Português (confirmado) · Gratuito (confirmado)
-- [Kali Linux](https://www.kali.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
+- [Kali Linux](https://www.kali.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (documentação consultada) · Código aberto (distribuição gratuita; cursos à parte)
 - [KDE Neon](https://www.neon.kde.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Kubuntu](https://kubuntu.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Linux Mint](https://linuxmint.com) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [openSUSE](https://www.opensuse.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
-- [Parrot Security](https://www.parrotsec.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
+- [Parrot Security](https://www.parrotsec.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (página consultada) · Acesso público (downloads; serviços à parte)
 - [Pop!_OS](https://pop.system76.com) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Solus](https://www.getsol.us) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Tails](https://www.tails.boum.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
@@ -56,7 +56,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 
 ## 💼 Carreiras na área de cibersegurança
 
-- [Application Security](https://www.appsecengineer.com/blog/guide-to-becoming-an-application-security-engineer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
+- [Application Security](https://www.appsecengineer.com/blog/guide-to-becoming-an-application-security-engineer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (artigo consultado) · Acesso público (artigo; cursos à parte)
 - [Big Data Security](https://www.simplilearn.com/cyber-security-vs-data-science-best-career-option-article) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
 - [Biometrics](https://www.thoughtworks.com/pt-br/insights/decoder/b/biometrics) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Português (indício) · A confirmar
 - [Business Continuity](https://www.zippia.com/business-continuity-planner-jobs) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
@@ -131,7 +131,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [API Security Best Practices MegaGuide](https://expeditedsecurity.com/api-security-best-practices-megaguide) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · A confirmar
 - [API Security Testing Workshop - Grant Ongers](https://www.youtube.com/watch?v=l0ISDMUpm68) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [API Security: The Complete Guide to Threats, Methods & Tools](https://brightsec.com/blog/api-security) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (título) · A confirmar
-- [APIsec OWASP API Security Top 10: A Deep Dive](https://www.apisec.ai/blog/what-is-owasp-api-security-top-10) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · A confirmar
+- [APIsec OWASP API Security Top 10: A Deep Dive](https://www.apisec.ai/blog/what-is-owasp-api-security-top-10) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (artigo consultado) · Acesso público (artigo)
 - [Bad API, hAPI Hackers! by jr0ch17](https://www.youtube.com/watch?v=UT7-ZVawdzA) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [Bugcrowd, API Security 101 - Sadako](https://www.youtube.com/watch?v=ijalD2NkRFg) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [David Bombal, Free API Hacking Course](https://www.youtube.com/watch?v=CkVvB5woQRM) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (título) · Gratuito/aberto (indício; ver termos)
@@ -179,7 +179,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 ## 🚩 Capture the Flag
 
 - [Alert to win](https://alf.nu/alert1) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [Attack-Defense](https://attackdefense.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Attack-Defense](https://attackdefense.com) — Destino atual INE Skill Dive; conferir condições do serviço. · **Intermediário** · Inglês (página consultada) · A confirmar
 - [Bancocn](https://bancocn.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [BugBountyHunter](https://www.bugbountyhunter.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [bWAPP](http://www.itsecgames.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
