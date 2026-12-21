@@ -414,9 +414,9 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Dart](https://dart.dev) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (linguagem de código aberto; licença própria de documentação e código)
 - [Elixir](https://elixir-lang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (código aberto com licença Apache 2.0)
 - [F#](https://docs.microsoft.com/pt-br/dotnet/fsharp) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
-- [Fortran](https://www.fortran90.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Go](https://golang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Haskell](https://www.haskell.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Fortran](https://www.fortran90.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (documentação e referências)
+- [Go](https://go.dev/) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (linguagem de código aberto)
+- [Haskell](https://www.haskell.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (compilador GHC de código aberto)
 - [Java](https://www.java.com/pt_BR) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [JavaScript](http://brasil.js.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Julia](https://julialang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
