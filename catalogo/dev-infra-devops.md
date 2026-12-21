@@ -19,7 +19,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Byet](https://byet.host) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [DigitalOcean](https://www.digitalocean.com) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [DreamHost](https://www.dreamhost.com) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
-- [Github Pages](https://pages.github.com) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
+- [Github Pages](https://pages.github.com) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · Inglês (documentação consultada) · Freemium (repositórios públicos no GitHub Free; privados conforme plano)
 - [GoDaddy](https://br.godaddy.com/hosting/web-hosting) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar) · ⚠️ Auditoria: 403
 - [GoDaddy](https://br.godaddy.com) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar) · ⚠️ Auditoria: 403
 - [Google Cloud](https://cloud.google.com/solutions/smb/web-hosting) — Serviço de hospedagem ou implantação de projetos web. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
