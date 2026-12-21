@@ -133,3 +133,17 @@ URLs originais preservadas como texto para revisão; não são recomendações a
 - **CoderByte** — `https://coderbyte.com` → `https://coderbyte.com`. Revisão editorial: página principal voltada a recrutamento; verificar acesso educacional.
 - **Communications Security** — `https://www.ukcybersecuritycouncil.org.uk/qualifications-and-careers/careers-route-map/cryptography-communications-security` → `https://www.ukcybersecuritycouncil.org.uk/specialisms/cryptography-and-communications-security`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
 - **CSS Grid Garden** — `http://cssgridgarden.com` → `https://cssgridgarden.com/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+
+## Lote 07 — 21/12/2026
+
+- **AttackIQ — Foundations of Operationalizing MITRE ATT&CK v19** — `https://www.academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck-v13` → `https://www.academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attack-v19`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **ChallengeRocket** — `https://challengerocket.com` → `https://challengerocket.com`. Página comercial consultada; verificar adequação como desafio educacional.
+- **Codility** — `https://app.codility.com` → `https://app.codility.com`. Página comercial consultada; verificar adequação como desafio educacional.
+- **Coding Ground** — `https://www.tutorialspoint.com/codingground.htm` → `https://www.tutorialspoint.com/compilers/index.htm`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Taiga** — `https://taiga.io` → `https://taiga.io`. Página oficial e documentação consultadas; 404 automatizado anterior inconclusivo.
+- **Defensive Security (Blue Team)** — `https://www.csnp.org/post/a-career-in-defensive-security-blue-team` → `https://www.csnp.org/blog/a-career-in-defensive-security-blue-team`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Delesing** — `https://delesign.com/free-designs/graphics` → `https://free-designs.delesign.com/free-designs/graphics/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Dev C++** — `https://sourceforge.net/projects/orwelldevcpp` → `https://sourceforge.net/projects/orwelldevcpp`. Página oficial de distribuição consultada; versão legada; verificar manutenção.
+- **Digital Innovation One** — `http://digitalinnovation.one` → `https://www.dio.me/en`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Draw.io** — `https://www.draw.io` → `https://app.diagrams.net/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).
+- **Exercism.io** — `https://exercism.io` → `https://exercism.org/`. Página consultada individualmente (escopo registrado; HTTP em auditoria separada).

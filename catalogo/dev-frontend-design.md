@@ -50,7 +50,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 - [404 Illustrations](https://error404.fun) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [404 Illustrations (by kapwing)](https://www.kapwing.com/404-illustrations) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Delesing](https://delesign.com/free-designs/graphics) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Delesing](https://free-designs.delesign.com/free-designs/graphics/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (recursos visuais anunciados; verificar licença e cadastro)
 - [DrawKIT](https://www.drawkit.io) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [Humaaans](https://www.humaaans.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Iconscout](https://iconscout.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
@@ -79,7 +79,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 🎨 Sites para desenvolvedor front-end
 
 - [Baseline CSS Filters](https://baseline.is/tools/css-photo-filters) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (ferramenta consultada) · Acesso público (ferramenta e exemplos CSS)
-- [Couleur](https://couleur.io) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Couleur](https://couleur.io) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (gerador de paletas; licença a confirmar)
 - [Meta Tags](https://metatags.io) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Naevner](https://naevner.com) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Shape Dividers](https://shapedividers.com) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -88,7 +88,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 🎭 Sites para praticar UI/UX
 
-- [Daily UI](https://www.dailyui.co) — Recurso para sites para praticar ui/ux; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Daily UI](https://www.dailyui.co) — Recurso para sites para praticar ui/ux; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (desafios anunciados; inscrição por e-mail)
 - [Drawerrr](https://drawerrr.com/challenge) — Recurso para sites para praticar ui/ux; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Sharpen](https://sharpen.design) — Recurso para sites para praticar ui/ux; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Uplabs](https://www.uplabs.com/challenges) — Recurso para sites para praticar ui/ux; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -99,7 +99,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [100 Dias de CSS](https://100dayscss.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
 - [CSS Battle](https://cssbattle.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · A confirmar
 - [CSS Grid Garden](https://cssgridgarden.com/) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · Gratuito (exercícios públicos)
-- [CSS Hell](https://csshell.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 429
+- [CSS Hell](https://csshell.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · Acesso público (artigos e exemplos consultados) · ⚠️ Auditoria: 429
 - [CSS Tricks](https://css-tricks.com/guides) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
 - [Flex Box Froggy](https://flexboxfroggy.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
 - [Flukeout](http://flukeout.github.io) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
@@ -467,17 +467,17 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Bootstrap](https://getbootstrap.com/) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (documentação consultada) · Código aberto (MIT; documentação CC BY 3.0)
 - [BuildBootstrap](https://buildbootstrap.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Bulma CSS](https://bulma.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (código aberto)
-- [Canva](https://www.canva.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [Canva](https://www.canva.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (plano gratuito e planos pagos) · ⚠️ Auditoria: 403
 - [Chart.js](https://www.chartjs.org) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (biblioteca de código aberto)
-- [Colors and Fonts](https://www.colorsandfonts.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Colors and Fonts](https://www.colorsandfonts.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (geradores e bibliotecas anunciados)
 - [Colors lol](https://colors.lol) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Coolors](https://coolors.co) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Cruip](https://cruip.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Cruip](https://cruip.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (templates gratuitos e premium; verificar licença)
 - [CSS Layout](https://csslayout.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [CSS Reference](https://cssreference.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (guia visual aberto à consulta)
 - [CSS Tricks](https://css-tricks.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [DevSamples](https://www.devsamples.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Excalidraw](https://excalidraw.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [DevSamples](https://www.devsamples.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (exemplos de código; licença a confirmar)
+- [Excalidraw](https://excalidraw.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (projeto de código aberto MIT; serviços comerciais à parte)
 - [Flatui Color Picker](http://www.flatuicolorpicker.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [FontPair](https://fontpair.co) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [FontSpark](https://fontspark.app) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR

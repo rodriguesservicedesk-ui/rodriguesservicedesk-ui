@@ -103,7 +103,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Asana](https://asana.com/pt) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [Azure DevOps](https://azure.microsoft.com/services/devops) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [Dontpad](http://dontpad.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Draw.io](https://www.draw.io) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Draw.io](https://app.diagrams.net/) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (editor de diagramas online)
 - [Evernote](https://evernote.com/intl/pt-br) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [Google Keep](https://keep.google.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Jira](https://www.atlassian.com/software/jira) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -113,7 +113,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Pipefy](https://www.pipefy.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Protectedtext](https://www.protectedtext.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Slack](https://slack.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Taiga](https://taiga.io) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês (página oficial consultada; interface não auditada) · Gratuito (software de código aberto; hospedagem e serviços à parte)
+- [Taiga](https://taiga.io) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Multilíngue (mais de 20 idiomas anunciados; documentação consultada em inglês) · Gratuito (software de código aberto; hospedagem e serviços à parte)
 - [Taskade](https://www.taskade.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Things](https://culturedcode.com/things) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Todoist](https://todoist.com/app?lang=pt_BR) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar

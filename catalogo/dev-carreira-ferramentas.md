@@ -30,10 +30,10 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Best Folios](https://www.bestfolios.com/home) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Best Web Site](https://bestwebsite.gallery) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · Inglês (galeria consultada) · Acesso público (galeria de inspiração)
 - [Builders Club](https://builders-club.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Collect UI](https://collectui.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [CSS Nectar](https://cssnectar.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Collect UI](https://collectui.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (galeria; direitos das obras variam)
+- [CSS Nectar](https://cssnectar.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (galeria; submissões podem ter condições próprias)
 - [Deviant Art](https://www.deviantart.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Dribbble](https://dribbble.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Dribbble](https://dribbble.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (galeria; serviços de contratação e planos à parte)
 - [Httpster](https://httpster.net/2021/jun) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Hyper Pixel](https://hyperpixel.io) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 530
 - [Land Book](https://land-book.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -54,7 +54,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Codigo Aberto](https://www.b9.com.br/shows/codigoaberto) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · Gratuito/aberto (indício; ver termos)
 - [Cooperati](https://cooperati.com.br) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar
 - [Coruja de TI](https://blog.corujadeti.com.br) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: 502
-- [Dev.to](https://dev.to) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Dev.to](https://dev.to) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Acesso público (leitura de artigos; conta para participar)
 - [DevNaEstrada](https://devnaestrada.com.br) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [Dicas de programação](https://dicasdeprogramacao.com.br) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar
 - [DioCast](https://castbox.fm/app/castbox/player/id1323408) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
@@ -173,12 +173,12 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [CodePen](https://codepen.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Freemium (plano gratuito e PRO)
 - [CoderByte](https://coderbyte.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · A confirmar
 - [Coderchef](https://www.codechef.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · A confirmar
-- [Coding Ground](https://www.tutorialspoint.com/codingground.htm) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [Coding Ground](https://www.tutorialspoint.com/compilers/index.htm) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Acesso público (catálogo de compiladores; cursos à parte)
 - [Complete Intro to Web Development](https://btholt.github.io/intro-to-web-dev-v2) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Coursera](https://www.coursera.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [Curso em Vídeo](https://www.cursoemvideo.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Português (título) · A confirmar · ⚠️ Auditoria: 403
 - [DataScienceAcademy](https://www.datascienceacademy.com.br) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Português (indício) · A confirmar
-- [Digital Innovation One](http://digitalinnovation.one) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [Digital Innovation One](https://www.dio.me/en) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · A confirmar
 - [edX](https://www.edx.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [FIAPx](https://www.fiap.com.br/fiapx) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Português (indício) · A confirmar
 - [FrontEndMaster](https://frontendmasters.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
@@ -207,19 +207,19 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [App Ideas](https://github.com/florinpop17/app-ideas) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [BinarySearch](https://binarysearch.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Capture The Flag - CTF](https://capturetheflag.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar
-- [ChallengeRocket](https://challengerocket.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [ChallengeRocket](https://challengerocket.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Variável (recrutamento comercial; cobrança na contratação)
 - [Code Golf - StackExchange](https://codegolf.stackexchange.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (leitura pública; conta para participar)
 - [CodeAbbey](https://www.codeabbey.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (exercícios públicos; conta para participação)
 - [CodeForces](https://codeforces.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [CodePen Challenges](https://codepen.io/challenges) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (consulta aos desafios; conta para participar)
-- [CodeSignal](https://app.codesignal.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [Codility](https://app.codility.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [CodeSignal](https://app.codesignal.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Freemium (Learn com início gratuito; outros planos variam)
+- [Codility](https://app.codility.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Variável (plataforma comercial; avaliação e testes conforme oferta)
 - [CSES](https://cses.fi/problemset) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [DailyCodingProblem](https://www.dailycodingproblem.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Desafio333](https://github.com/codigofalado/desafio333) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [DevChallenge](https://www.devchallenge.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar
-- [DevChallenges.io](https://devchallenges.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [Exercism.io](https://exercism.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [DevChallenges.io](https://devchallenges.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Acesso gratuito (currículo inicial anunciado; outros planos a confirmar)
+- [Exercism.io](https://exercism.org/) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (exercícios e mentoria anunciados)
 - [Front End Challanged Club](https://piccalil.li/category/front-end-challenges-club) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Frontend Challengens](https://github.com/felipefialho/frontend-challenges) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Frontend Mentor](https://www.frontendmentor.io) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
@@ -259,8 +259,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Brackets](https://brackets.io/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Código aberto (editor; verificar condições da migração)
 - [Code with Mu](https://codewith.mu) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (título) · A confirmar
 - [CodeBlocks](https://www.codeblocks.org/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (software livre GPLv3)
-- [Dev C++](https://sourceforge.net/projects/orwelldevcpp) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Eclipse](https://www.eclipse.org/downloads) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Dev C++](https://sourceforge.net/projects/orwelldevcpp) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (IDE de código aberto; versão legada)
+- [Eclipse](https://www.eclipse.org/downloads) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (downloads; licenças por projeto)
 - [Geany](https://geany.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [IntelliJ IDEA](https://www.jetbrains.com/idea) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [LunarVim](https://www.lunarvim.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
@@ -279,7 +279,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 📱 Apps para praticar programação
 
 - [Codecademy Android](https://play.google.com/store/apps/details?id=com.ryzac.codecademygo&hl=pt_BR&gl=US) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
-- [Codecademy iOS](https://apps.apple.com/us/app/codecademy-go/id1376029326) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Codecademy iOS](https://apps.apple.com/us/app/codecademy-go/id1376029326) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Inglês (idioma do aplicativo declarado na App Store) · Freemium (download gratuito e compras no aplicativo)
 - [GrassHopper Android](https://play.google.com/store/apps/details?id=com.area120.grasshopper&hl=pt_BR&gl=US6) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: 400
 - [Mimo Android](https://play.google.com/store/apps/details?id=com.getmimo&hl=pt_BR&gl=US) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [Pydriod3 Android](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3&hl=en_US&gl=US) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Inglês (indício) · A confirmar
@@ -289,7 +289,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 - [BairesDev](https://www.bairesdev.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · Inglês (página consultada) · Variável (serviços comerciais; orçamento)
 - [Bergamot](https://bergamot.io) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Coodesh](https://coodesh.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar
+- [Coodesh](https://coodesh.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · Português (página consultada) · A confirmar
 - [Há Vagas](https://havagas.pt) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · Português (título) · A confirmar
 - [Hired](https://hired.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar
 - [JustRemote](https://justremote.co) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar

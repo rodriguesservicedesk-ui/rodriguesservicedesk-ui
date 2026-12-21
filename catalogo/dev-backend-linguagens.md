@@ -15,7 +15,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [CheckiO](https://checkio.org) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Gratuito (consulta à listagem; prática exige conta; planos a confirmar)
 - [Code](https://code.org/minecraft) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Gratuito (consulta ao catálogo de atividades; condições por atividade)
 - [Code Combat](https://br.codecombat.com) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Freemium (acesso básico e níveis premium)
-- [Code Monkey](https://codemonkey.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
+- [Code Monkey](https://codemonkey.com) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Pago (planos domésticos anunciados; outras modalidades podem variar)
 - [CodeWars](https://www.codewars.com) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · Freemium (prática básica e assinatura Red)
 - [Coding Games](https://www.codingame.com) — Material de estudo sobre a programar jogando. · **Inicial** · A confirmar · A confirmar
 - [CSS Grid Attack](https://codingfantasy.com/games/css-grid-attack) — Material de estudo sobre a programar jogando. · **Inicial** · Inglês (página consultada) · A confirmar
@@ -411,8 +411,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 - [C#](https://docs.microsoft.com/pt-br/dotnet/csharp) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [Clojure](https://clojure.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (código aberto; licença EPL)
-- [Dart](https://dart.dev) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Elixir](https://elixir-lang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Dart](https://dart.dev) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (linguagem de código aberto; licença própria de documentação e código)
+- [Elixir](https://elixir-lang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (código aberto com licença Apache 2.0)
 - [F#](https://docs.microsoft.com/pt-br/dotnet/fsharp) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [Fortran](https://www.fortran90.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Go](https://golang.org) — Recurso para linguagens de programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar

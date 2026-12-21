@@ -28,7 +28,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 
 - [Arch Linux](https://archlinux.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (página e documentação consultadas) · Acesso público (ISO e documentação)
 - [Black Arch Linux](https://blackarch.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (página consultada) · Acesso público (downloads; licenças de componentes variam)
-- [Debian](https://www.debian.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
+- [Debian](https://www.debian.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Multilíngue (página oferece traduções) · Gratuito (sistema operacional livre)
 - [Fedora Linux](https://www.fedoraproject.org/pt-br/) — Distribuição Linux de código aberto; página oficial em português. · **Inicial** · Português (confirmado) · Gratuito (confirmado)
 - [Kali Linux](https://www.kali.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (documentação consultada) · Código aberto (distribuição gratuita; cursos à parte)
 - [KDE Neon](https://www.neon.kde.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
@@ -64,8 +64,8 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [Communications Security](https://www.ukcybersecuritycouncil.org.uk/specialisms/cryptography-and-communications-security) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Gratuito (consulta ao guia de carreira)
 - [Cryptography](https://www.wgu.edu/career-guide/information-technology/cryptographer-career.html) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Gratuito (artigo público; formação é separada)
 - [Cyber Security Engineer](https://onlinedegrees.sandiego.edu/should-you-become-a-cyber-security-engineer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Gratuito (artigo público; formação é separada)
-- [Data Protection Officer (DPO)](https://www.michaelpage.com.hk/advice/job-description/technology/data-protection-officer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
-- [Defensive Security (Blue Team)](https://www.csnp.org/post/a-career-in-defensive-security-blue-team) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
+- [Data Protection Officer (DPO)](https://www.michaelpage.com.hk/advice/job-description/technology/data-protection-officer) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Acesso público (descrição de carreira; cursos e serviços à parte)
+- [Defensive Security (Blue Team)](https://www.csnp.org/blog/a-career-in-defensive-security-blue-team) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Inglês (página consultada) · Acesso público (artigo de carreira)
 - [Forensics](https://imasters.com.br/carreira-dev/profissao-analista-forense-computacional) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · Português (indício) · A confirmar
 - [Fraud Prevention](https://www.zippia.com/fraud-prevention-specialist-jobs) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar
 - [Hardware Hacking](https://www.helpnetsecurity.com/2019/07/15/hardware-hacker) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 405
@@ -163,7 +163,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 
 - [Certified Secure](https://www.certifiedsecure.com/frontpage) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · Inglês (título) · Variável (curso/exame; confirmar condições)
 - [CyberSecLabs](https://www.cyberseclabs.co.uk) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
-- [Cybrary](https://www.cybrary.it) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [Cybrary](https://www.cybrary.it) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Freemium (cursos introdutórios e ofertas pagas)
 - [EchoCTF](https://echoctf.red) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [HackXpert](https://hackxpert.com) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [LetsDefend](https://letsdefend.io) — Recurso para sites para estudar cibersegurança; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
@@ -186,7 +186,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [CryptoHack](https://cryptohack.org) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [CTF Komodo Security](https://ctf.komodosec.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [CTFChallenge](https://ctfchallenge.co.uk) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Ctftime](https://ctftime.org) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Ctftime](https://ctftime.org) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Acesso público (calendário; inscrições variam por evento)
 - [Cyber Defenders](https://lnkd.in/dVcmjEw8) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [DVWA](https://dvwa.co.uk) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Explotation Education](https://exploit.education) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
