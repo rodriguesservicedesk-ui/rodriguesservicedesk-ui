@@ -50,3 +50,8 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 
 - 38 fichas revistas; 3.176 URLs únicas; 1421 idiomas e 847 custos literalmente A confirmar. Indícios e condições variáveis ainda exigem revisão. Cinco destinos atualizados, sem perda de registros.
 - [Escopo e fontes individuais](validacao-individual-lote-06.md). Não confundir consulta editorial com auditoria HTTP.
+
+## Lote individual 07 — 21/12/2026
+
+- 52 fichas revistas; 3176 URLs únicas; 1370 idiomas e 798 custos literalmente A confirmar. Indícios e condições variáveis ainda exigem revisão. Sete destinos normalizados, incluindo atualização explícita de versão AttackIQ v13 → v19.
+- [Escopo e fontes individuais](validacao-individual-lote-07.md). Consulta editorial não equivale à auditoria HTTP.
