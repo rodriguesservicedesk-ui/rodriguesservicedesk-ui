@@ -100,7 +100,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Dr Dark Web Podcast](https://www.cybersixgill.com/resources/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [H4unt3d Hacker](https://thehauntedhacker.com/podcasts) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Hacker Valley Studio Podcast](https://hackervalley.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
-- [Hacking Humans](https://thecyberwire.com/podcasts/hacking-humans) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Hacking Humans](https://thecyberwire.com/podcasts/hacking-humans) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de episódios; outros serviços à parte)
 - [Identity at the Center](https://www.identityatthecenter.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
 - [InfoSec Live](https://www.youtube.com/c/infoseclive) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [InfoSec Real](https://www.youtube.com/channel/UC2flvup7giBpysO-4wdynMg/featured) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
@@ -206,8 +206,8 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [AWS Security Digest](https://awssecuritydigest.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Blockchain Threat Intelligence](https://blockthreat.com/) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Gratuito (arquivo público; condições de assinatura variam)
 - [CyberSecNewsWeekly](https://buttondown.email/CybersecNewsWeekly) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
-- [Gov Info Security](https://www.govinfosecurity.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
-- [Graham Cluley](https://grahamcluley.com/gchq-newsletter) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [Gov Info Security](https://www.govinfosecurity.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Freemium (notícias públicas e associação Premium)
+- [Smashing Security Weekly](https://www.smashingsecurity.com/newsletter/) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Gratuito (newsletter semanal)
 - [Krebs On Security](https://krebsonsecurity.com/subscribe) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Naked Security](https://nakedsecurity.sophos.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Risky Biz](https://risky.biz/subscribe) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
@@ -239,11 +239,11 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Daniel Miessler](https://danielmiessler.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (página de recursos; assinaturas e livros à parte)
 - [Dark Reading](https://www.darkreading.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de notícias; acesso integral pode variar)
 - [Errata Security](https://blog.erratasec.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [GBHackers On Security](https://gbhackers.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Graham Cluley](https://grahamcluley.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [GBHackers On Security](https://gbhackers.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (listagem de notícias; cursos à parte)
+- [Graham Cluley](https://grahamcluley.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (site e artigos; palestras e serviços à parte)
 - [Hacker Combat](https://hackercombat.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [HackRead](https://www.hackread.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Help Net Security](https://www.helpnetsecurity.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Help Net Security](https://www.helpnetsecurity.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (notícias e listagem; serviços adicionais variam)
 - [Information Security Buzz](https://informationsecuritybuzz.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Infosec Land](https://pentester.land) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Infosecurity Magazine](https://www.infosecurity-magazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
