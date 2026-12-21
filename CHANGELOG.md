@@ -1,5 +1,13 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-21 — Hub 5.0: expansão orientada 1–10
+
+- Dez centrais novas: biblioteca visual, iniciantes, oportunidades temporais, CTI avançado, OSINT por tarefa, cenários defensivos de Cloud, comunidades, prompts aplicados, progressão AppSec e Adversary Awareness.
+- Dez capas SVG originais e dez modelos reutilizáveis no mesmo sistema visual do Hub.
+- Perfil, catálogo, portal, roadmaps, laboratórios, documentação essencial em inglês e testes integrados.
+- Fontes já catalogadas foram reutilizadas; estados temporais exigem confirmação no provedor.
+- Adversary Awareness permanece defensivo e de alto nível, sem procedimentos operacionais de ataque.
+
 ## 2026-12-21 — Hub 4.1: lote de manutenção editorial
 
 - Revisão documentada de 14 recursos, correções de URL e confirmação das condições ISC2.

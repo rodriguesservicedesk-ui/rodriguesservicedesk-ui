@@ -31,6 +31,8 @@ Criar prompt versionado com testes e critérios de aceitação.
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
 
+**Aprofundamento Hub 5.0:** [Prompts aplicados](prompts-aplicados.md).
+
 ## Prompts autorais editáveis
 
 ### SOC

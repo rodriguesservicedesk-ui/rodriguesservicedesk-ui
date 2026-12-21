@@ -2,6 +2,8 @@
 
 # 🎙️ Mídias e comunidades
 
+> Para avaliar e participar com segurança, use [Comunidades e participação](comunidades-participacao.md).
+
 [← Central de conhecimento](README.md)
 
 [🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)
@@ -245,61 +247,543 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [HackRead](https://www.hackread.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Help Net Security](https://www.helpnetsecurity.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Acesso público (notícias e listagem; serviços adicionais variam)
 - [Information Security Buzz](https://informationsecuritybuzz.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Infosec Land](https://pentester.land) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Infosecurity Magazine](https://www.infosecurity-magazine.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Internet Storm Center | SANS](https://isc.sans.edu) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [IT Security Guru](https://www.itsecurityguru.org) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Krebs on Security](https://krebsonsecurity.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Malwarebytes Blog](https://www.malwarebytes.com/blog) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Reddit](https://www.reddit.com/search/?q=Security%20news) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [SearchSecurity](https://www.techtarget.com/searchsecurity) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Securibee](https://securib.ee) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Security Gladiators](https://securitygladiators.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
-- [TaoSecurity](https://www.taosecurity.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [TechWorm](https://www.techworm.net/category/security-news) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [The CyberWire](https://thecyberwire.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Last Watchdog](https://www.lastwatchdog.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Security Ledger](https://securityledger.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (título) · A confirmar
-- [threatABLE](https://www.threatable.io) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [Threatpost](https://threatpost.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Troy Hunt Blog](https://www.troyhunt.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-
-## 📽️ Palestras
-
-- [Atribuições de Ataques na Visão de Cyber Threat Intelligence - Robson Silva](https://www.youtube.com/watch?v=JallvQuZXZA) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Certificações em Cibersegurança - Fábio Augusto](https://www.youtube.com/watch?v=b7Pwl3RGo9E) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Como se manter hacker num mundo de segurança - Thauan Santos](https://www.youtube.com/watch?v=uo3STUx5mMk) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Como se tornar um Hacker em um mundo de script kiddies - Rafael Sousa](https://www.youtube.com/watch?v=veFyCTv5i3g) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Defesa Cibernética - Milena Barboza](https://www.youtube.com/watch?v=Sc1VQkN3xiw) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [DevSecOps Desenvolvimento Seguro - Michelle Mesquita](https://www.youtube.com/watch?v=_ngBWBkq6wA) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Engenharia Social e Humand Hacking - Marina Ciavatta](https://www.youtube.com/watch?v=7mj2i2E5QMI) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Hardware Hacking e Bad USB - Leonardo La Rosa](https://www.youtube.com/watch?v=s25Fw69u9tM) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Hardware Hacking, Vulnerabilidades em RFID e NFC - Davi Mikael](https://www.youtube.com/watch?v=zTv7JZpO-IA) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Linguagem de Baixo Nível, Assembly e binários - Carolina Trigo](https://www.youtube.com/watch?v=CL51I8xzzf8) — Apresentação técnica para aprofundar conceitos e experiências. · **Avançado** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Mobile Security - Oryon Farias](https://www.youtube.com/watch?v=oMmzSbaj3Gk) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Python 101 - André Castro](https://www.youtube.com/watch?v=AGxleHdhY8Q) — Apresentação técnica para aprofundar conceitos e experiências. · **Todos os níveis** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Segurança Ofensiva, Red Team e GRC - João Góes](https://www.youtube.com/watch?v=q_moH0u9cFE) — Apresentação técnica para aprofundar conceitos e experiências. · **Avançado** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-
-## 🦤 Perfis no X (Twitter)
-
-- [Aditya Shende](https://twitter.com/ADITYASHENDE17) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Ashish Kunwar](https://twitter.com/D0rkerDevil) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [based god](https://twitter.com/hacker) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Ben Sadeghipour](https://twitter.com/NahamSec) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Brute Logic](https://twitter.com/brutelogic) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Bug Bounty Reports Explained](https://twitter.com/gregxsunday) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Emad Shanab](https://twitter.com/Alra3ees) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Farah Hawa](https://twitter.com/Farah_Hawaa) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [GodFather Orwa](https://twitter.com/GodfatherOrwa) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Hussein Daher](https://twitter.com/HusseiN98D) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Jason Haddix](https://twitter.com/Jhaddix) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Payloadartist](https://twitter.com/payloadartist) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Remon](https://twitter.com/remonsec) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Shubs](https://twitter.com/infosec_au) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [STÖK](https://twitter.com/stokfredrik) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [The XSS Rat](https://twitter.com/theXSSrat) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · Inglês (título) · A confirmar
-- [TomNomNom](https://twitter.com/TomNomNom) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [Vickie Li](https://twitter.com/vickieli7) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-- [zseano](https://twitter.com/zseano) — Perfil para acompanhar conteúdo e novidades da comunidade de tecnologia. · **Todos os níveis** · A confirmar · A confirmar
-
-[↑ Voltar à central](README.md)
+- [Infosec Lan…6817 tokens truncated…n      "Resumir conceitos em notas originais",
+      "Produzir aplicação prática e registrar progresso"
+    ],
+    "resources": [
+      {
+        "title": "Open Data Structures",
+        "url": "https://opendatastructures.org/",
+        "description": "Pat Morin — estruturas de dados e algoritmos."
+      },
+      {
+        "title": "OpenStax",
+        "url": "https://openstax.org/",
+        "description": "Biblioteca educacional de livros digitais; confirmar licença e idioma por obra."
+      },
+      {
+        "title": "Pro Git",
+        "url": "https://git-scm.com/book/en/v2",
+        "description": "Livro de Scott Chacon e Ben Straub, segunda edição, sobre Git."
+      },
+      {
+        "title": "Python — Documentação oficial",
+        "url": "https://docs.python.org/3/",
+        "description": "Referência técnica e tutoriais para Python."
+      },
+      {
+        "title": "Security Engineering",
+        "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+        "description": "Ross Anderson — engenharia de segurança; conferir edição e condições por formato."
+      },
+      {
+        "title": "The Linux Command Line",
+        "url": "https://linuxcommand.org/tlcl.php",
+        "description": "William Shotts — linha de comando Linux."
+      },
+      {
+        "title": "Think Python (2ª edição)",
+        "url": "https://greenteapress.com/wp/think-python-2e",
+        "description": "Allen B. Downey — programação e pensamento computacional."
+      }
+    ],
+    "project": "Ficha de leitura com autor, edição, ISBN se comprovado, licença, objetivo e síntese própria."
+  },
+  {
+    "id": "purple-team",
+    "icon": "🟣",
+    "title": "Purple Team Lab",
+    "desc": "Validação defensiva, telemetria e mitigação.",
+    "color": "#cf7bff",
+    "steps": [
+      "Definir escopo e hipótese de controle",
+      "Criar telemetria fictícia e linha de base",
+      "Testar alertas e mitigação sem ações invasivas",
+      "Registrar evidências, lacunas e melhoria"
+    ],
+    "resources": [
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Taxonomia para alinhamento de controles defensivos."
+      },
+      {
+        "title": "NIST CSF",
+        "url": "https://www.nist.gov/cyberframework",
+        "description": "Organização de resultados de segurança."
+      },
+      {
+        "title": "Wireshark",
+        "url": "https://www.wireshark.org/docs/",
+        "description": "Análise de capturas de laboratório."
+      }
+    ],
+    "project": "Simular alertas sintéticos e avaliar falso positivo, cobertura e tempo de triagem."
+  },
+  {
+    "id": "prompts",
+    "icon": "🤖",
+    "title": "Prompt Engineering Library",
+    "desc": "Modelos originais para produtividade e revisão responsável.",
+    "color": "#36e4c8",
+    "steps": [
+      "Definir tarefa, dados permitidos e resultado",
+      "Especificar formato, critérios e fontes",
+      "Testar com dados sintéticos e revisão humana",
+      "Registrar falhas, limites e versão"
+    ],
+    "resources": [
+      {
+        "title": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "description": "Framework de gestão de riscos de IA."
+      }
+    ],
+    "project": "Criar prompt versionado com testes e critérios de aceitação."
+  },
+  {
+    "id": "academia",
+    "icon": "🎓",
+    "title": "Cyber Academy",
+    "desc": "Plano didático de 30, 60 e 90 dias.",
+    "color": "#f5b86c",
+    "steps": [
+      "Dias 1–30: fundamentos de computação, Linux, redes, Git e lógica",
+      "Dias 31–60: segurança, criptografia, logs, Python e aplicações",
+      "Dias 61–90: escolher especialização e produzir projeto didático",
+      "Avaliação: explicar decisões, demonstrar controles e registrar evidências"
+    ],
+    "resources": [
+      {
+        "title": "CS50x",
+        "url": "https://cs50.harvard.edu/x/",
+        "description": "Curso introdutório de computação; certificado e condições distintos."
+      },
+      {
+        "title": "NICE Framework",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+        "description": "Referência para competências e funções de cibersegurança."
+      },
+      {
+        "title": "Python — Documentação",
+        "url": "https://docs.python.org/3/",
+        "description": "Tutorial e referência de programação."
+      }
+    ],
+    "project": "Portfólio de três atividades: mapa de rede, relatório de logs sintéticos e projeto defensivo documentado."
+  },
+  {
+    "id": "dfir",
+    "icon": "🖥️",
+    "title": "DFIR & Resposta a Incidentes",
+    "desc": "Investigação, preservação e recuperação.",
+    "color": "#66b9ff",
+    "steps": [
+      "Definir escopo, autorização e cadeia de custódia",
+      "Preservar evidências fictícias e calcular integridade",
+      "Organizar linha do tempo e hipóteses",
+      "Relatar achados, incertezas, recuperação e recomendações"
+    ],
+    "resources": [
+      {
+        "title": "NIST CFTT",
+        "url": "https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt",
+        "description": "Programa de testes de ferramentas forenses."
+      },
+      {
+        "title": "Velociraptor",
+        "url": "https://docs.velociraptor.app/docs/overview/",
+        "description": "Visibilidade e resposta em endpoints autorizados."
+      },
+      {
+        "title": "Wireshark",
+        "url": "https://www.wireshark.org/docs/",
+        "description": "Documentação para análise de tráfego autorizado."
+      }
+    ],
+    "project": "Relatório de incidente fictício com linha do tempo e cadeia de custódia."
+  },
+  {
+    "id": "grc",
+    "icon": "🏛️",
+    "title": "GRC & Privacidade",
+    "desc": "Governança, riscos, conformidade e privacidade.",
+    "color": "#ffa967",
+    "steps": [
+      "Inventariar ativos, responsáveis e objetivos",
+      "Avaliar risco e definir critérios",
+      "Selecionar controles e evidências de conformidade",
+      "Reavaliar riscos residuais e elaborar plano"
+    ],
+    "resources": [
+      {
+        "title": "ANPD",
+        "url": "https://www.gov.br/anpd/pt-br",
+        "description": "Referências oficiais de proteção de dados no Brasil."
+      },
+      {
+        "title": "NIST CSF",
+        "url": "https://www.nist.gov/cyberframework",
+        "description": "Framework para governança e gestão de riscos de segurança."
+      }
+    ],
+    "project": "Matriz fictícia de riscos com tratamento, responsável, prazo e evidência; não constitui parecer legal."
+  },
+  {
+    "id": "networking",
+    "icon": "🌐",
+    "title": "Networking & Infrastructure",
+    "desc": "Protocolos, topologia e operação segura.",
+    "color": "#23b9f5",
+    "steps": [
+      "Modelo OSI/TCP-IP, endereçamento e DNS",
+      "Roteamento, segmentação e virtualização",
+      "Monitoramento de tráfego em rede própria",
+      "Documentar controles e disponibilidade"
+    ],
+    "resources": [
+      {
+        "title": "IANA",
+        "url": "https://www.iana.org/",
+        "description": "Registros oficiais de parâmetros e números da Internet."
+      },
+      {
+        "title": "RFC Editor",
+        "url": "https://www.rfc-editor.org/",
+        "description": "Especificações técnicas e padrões da Internet."
+      },
+      {
+        "title": "Wireshark",
+        "url": "https://www.wireshark.org/docs/",
+        "description": "Protocolos e inspeção de tráfego de laboratório."
+      }
+    ],
+    "project": "Diagrama de rede fictícia, tabela de endereçamento e checklist de isolamento."
+  },
+  {
+    "id": "criptografia",
+    "icon": "🔏",
+    "title": "Cryptography Hub",
+    "desc": "Conceitos, gestão de chaves e proteção de dados.",
+    "color": "#ab91ff",
+    "steps": [
+      "Identificar objetivos de confidencialidade, integridade e autenticidade",
+      "Diferenciar hash, criptografia, assinatura e certificados",
+      "Entender ciclo de vida de chaves e riscos de configuração",
+      "Validar uso de bibliotecas confiáveis com dados de teste"
+    ],
+    "resources": [
+      {
+        "title": "NIST Cryptography",
+        "url": "https://www.nist.gov/cryptography",
+        "description": "Pesquisa, padrões e orientação criptográfica."
+      },
+      {
+        "title": "RFC Editor",
+        "url": "https://www.rfc-editor.org/",
+        "description": "Especificações públicas de protocolos e formatos."
+      }
+    ],
+    "project": "Explicar integridade e cifragem em cenário didático usando bibliotecas padrão; não inventar algoritmos."
+  },
+  {
+    "id": "biblioteca-visual",
+    "icon": "📚",
+    "title": "Biblioteca visual por tema",
+    "desc": "Leitura técnica com seleção, ficha, aplicação e fonte legal.",
+    "color": "#ffbd69",
+    "steps": [
+      "Escolher um tema e definir a pergunta de estudo",
+      "Selecionar uma obra de fonte legal e registrar edição",
+      "Produzir ficha com conceitos, evidências e dúvidas",
+      "Aplicar um conceito em exercício próprio e revisar"
+    ],
+    "resources": [
+      {
+        "title": "OpenStax",
+        "url": "https://openstax.org/",
+        "description": "Livros didáticos abertos e consulta às licenças."
+      },
+      {
+        "title": "Pro Git",
+        "url": "https://git-scm.com/book/en/v2",
+        "description": "Livro oficial e gratuito sobre Git."
+      },
+      {
+        "title": "Python 3 Docs",
+        "url": "https://docs.python.org/3/",
+        "description": "Documentação oficial para leitura técnica aplicada."
+      }
+    ],
+    "project": "Dossiê visual de três leituras por tema, com síntese autoral e uma aplicação verificável."
+  },
+  {
+    "id": "trilha-iniciantes",
+    "icon": "🌱",
+    "title": "Trilha para iniciantes",
+    "desc": "Fundamentos em ordem, prática segura e primeiro portfólio.",
+    "color": "#57e3a1",
+    "steps": [
+      "Mapear objetivo, tempo disponível e conhecimentos prévios",
+      "Estudar sistemas, redes, lógica e segurança básica",
+      "Praticar em laboratório próprio com registro de evidências",
+      "Publicar um primeiro projeto sem segredos ou dados pessoais"
+    ],
+    "resources": [
+      {
+        "title": "CS50x",
+        "url": "https://cs50.harvard.edu/x/",
+        "description": "Fundamentos de computação e resolução de problemas."
+      },
+      {
+        "title": "NICE Framework",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+        "description": "Papéis, conhecimentos e habilidades em cibersegurança."
+      },
+      {
+        "title": "Python 3 Docs",
+        "url": "https://docs.python.org/3/",
+        "description": "Base oficial para automações iniciais."
+      }
+    ],
+    "project": "Plano 30/60/90 dias e um laboratório introdutório com README, diagrama e retrospectiva."
+  },
+  {
+    "id": "oportunidades-temporais",
+    "icon": "⏳",
+    "title": "Radar de oportunidades",
+    "desc": "Cursos, bolsas e vouchers com prazo, elegibilidade e verificação.",
+    "color": "#ff8d8d",
+    "steps": [
+      "Registrar provedor, oportunidade e fonte oficial",
+      "Confirmar prazo, elegibilidade, custo e região",
+      "Classificar como ativa, futura, encerrada ou a confirmar",
+      "Definir ação e revisar na data prevista"
+    ],
+    "resources": [
+      {
+        "title": "ISC2 Certifications",
+        "url": "https://www.isc2.org/Certifications",
+        "description": "Fonte oficial de certificações e requisitos."
+      },
+      {
+        "title": "NICE Framework Resource Center",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center",
+        "description": "Recursos para planejar desenvolvimento profissional."
+      }
+    ],
+    "project": "Radar mensal com status, prazo, evidência de verificação, decisão e próxima revisão."
+  },
+  {
+    "id": "cti-avancado",
+    "icon": "🧠",
+    "title": "CTI avançado",
+    "desc": "Requisitos, coleta, análise, confiança e comunicação.",
+    "color": "#a68fff",
+    "steps": [
+      "Definir PIR, decisão apoiada e prazo",
+      "Coletar fontes públicas autorizadas e registrar proveniência",
+      "Analisar hipóteses concorrentes e nível de confiança",
+      "Comunicar impacto, controles, validade e feedback"
+    ],
+    "resources": [
+      {
+        "title": "MITRE ATT&CK CTI Training",
+        "url": "https://attack.mitre.org/resources/training/cti",
+        "description": "Treinamento oficial para uso analítico do ATT&CK."
+      },
+      {
+        "title": "MISP",
+        "url": "https://www.misp-project.org/documentation/",
+        "description": "Documentação para organização e intercâmbio de inteligência."
+      },
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Base de conhecimento para contexto e mapeamento defensivo."
+      }
+    ],
+    "project": "Boletim CTI fictício com PIR, fontes, hipóteses, confiança, recomendações e validade."
+  },
+  {
+    "id": "osint-por-tarefa",
+    "icon": "🔎",
+    "title": "OSINT por tarefa",
+    "desc": "Planejamento responsável, validação e evidências.",
+    "color": "#35d0ba",
+    "steps": [
+      "Definir pergunta, base legal, autorização e limites",
+      "Planejar fontes públicas e minimizar dados coletados",
+      "Corroborar achados e preservar proveniência",
+      "Entregar síntese, limitações e descarte seguro"
+    ],
+    "resources": [
+      {
+        "title": "Portal Brasileiro de Dados Abertos",
+        "url": "https://dados.gov.br/",
+        "description": "Conjuntos públicos para exercícios responsáveis."
+      },
+      {
+        "title": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "description": "Dados geográficos abertos sujeitos aos termos."
+      },
+      {
+        "title": "ANPD",
+        "url": "https://www.gov.br/anpd/pt-br",
+        "description": "Referências oficiais brasileiras de proteção de dados."
+      }
+    ],
+    "project": "Relatório OSINT sobre organização fictícia ou dados próprios, sem identificação indevida de pessoas."
+  },
+  {
+    "id": "cloud-cenarios-defensivos",
+    "icon": "☁️",
+    "title": "Cloud: cenários defensivos",
+    "desc": "Risco, controle, evidência e resposta em nuvem.",
+    "color": "#5aa9ff",
+    "steps": [
+      "Descrever arquitetura, dados e responsabilidade compartilhada",
+      "Modelar abuso e impacto sem executar ataque",
+      "Selecionar controles preventivos e detectivos",
+      "Definir evidências, resposta e validação"
+    ],
+    "resources": [
+      {
+        "title": "AWS Well-Architected Security",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html",
+        "description": "Princípios e perguntas de revisão de segurança."
+      },
+      {
+        "title": "Microsoft Security",
+        "url": "https://learn.microsoft.com/en-us/security/",
+        "description": "Documentação de segurança e proteção em nuvem."
+      },
+      {
+        "title": "Google Cloud Security Pillar",
+        "url": "https://docs.cloud.google.com/architecture/framework/security",
+        "description": "Orientação arquitetural oficial de segurança."
+      }
+    ],
+    "project": "Threat model de ambiente fictício multicloud com controles, logs, resposta e critérios de teste."
+  },
+  {
+    "id": "comunidades-participacao",
+    "icon": "🤝",
+    "title": "Comunidades e participação",
+    "desc": "Escolha, segurança, contribuição e aprendizagem em comunidade.",
+    "color": "#f39be8",
+    "steps": [
+      "Definir objetivo e critérios de escolha",
+      "Verificar regras, moderação, privacidade e canais oficiais",
+      "Observar antes de contribuir e proteger dados pessoais",
+      "Registrar aprendizados, contribuições e decisão de permanência"
+    ],
+    "resources": [
+      {
+        "title": "OWASP Global",
+        "url": "https://www.youtube.com/c/OWASPGLOBAL",
+        "description": "Palestras e conteúdo público da comunidade OWASP."
+      },
+      {
+        "title": "IAPro Community",
+        "url": "https://github.com/IAPro-Community/AIOffice",
+        "description": "Exemplo de projeto comunitário aberto para estudo de colaboração."
+      }
+    ],
+    "project": "Mapa de cinco comunidades com critérios, plano de participação e contribuição segura de baixo risco."
+  },
+  {
+    "id": "prompts-aplicados",
+    "icon": "🧩",
+    "title": "Prompts aplicados",
+    "desc": "Contexto, teste, avaliação e proteção de dados.",
+    "color": "#ffd75e",
+    "steps": [
+      "Definir tarefa, público, dados permitidos e sucesso",
+      "Escrever contexto, instruções, formato e exemplos",
+      "Testar casos normais, limites e falhas",
+      "Registrar versão, avaliação e salvaguardas"
+    ],
+    "resources": [
+      {
+        "title": "Learn Prompting",
+        "url": "https://learnprompting.org/pt/docs/intro",
+        "description": "Introdução em português a técnicas e limitações."
+      },
+      {
+        "title": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "description": "Gestão de riscos para sistemas de IA."
+      },
+      {
+        "title": "Engenharia de Prompt — Alura",
+        "url": "https://www.alura.com.br/artigos/engenharia-prompt",
+        "description": "Visão introdutória em português."
+      }
+    ],
+    "project": "Biblioteca de cinco cartões de prompt avaliados com casos de teste, limites e histórico de versão."
+  },
+  {
+    "id": "appsec-progressao",
+    "icon": "🔐",
+    "title": "AppSec por progressão",
+    "desc": "Fundamentos, práticas, evidências e marcos de portfólio.",
+    "color": "#ff7f6e",
+    "steps": [
+      "Fundamentos: HTTP, código, Git e modelagem de ameaças",
+      "Prática: requisitos, revisão e testes em laboratório",
+      "Integração: pipeline, dependências e evidências",
+      "Programa: métricas, governança e melhoria contínua"
+    ],
+    "resources": [
+      {
+        "title": "OWASP ASVS",
+        "url": "https://asvs.owasp.org/",
+        "description": "Requisitos verificáveis de segurança de aplicações."
+      },
+      {
+        "title": "OWASP SAMM",
+        "url": "https://owasp.org/projects/samm",
+        "description": "Modelo de maturidade para programas de segurança."
+      },
+      {
+        "title": "Web Security Academy",
+        "url": "https://portswigger.net/web-security/",
+        "description": "Laboratórios educacionais autorizados de segurança web."
+      }
+    ],
+    "project": "Aplicação de laboratório com threat model, requisitos ASVS, testes autorizados e relatório de correções."
+  },
+  {
+    "id": "adversary-awareness",
+    "icon": "🛡️",
+    "title": "Adversary Awareness",
+    "desc": "Comportamentos adversários traduzidos em controles e detecções.",
+    "color": "#ff5f9e",
+    "steps": [
+      "Selecionar cenário fictício e ativos críticos",
+      "Mapear comportamentos em alto nível com ATT&CK",
+      "Relacionar controles, telemetria e hipóteses de detecção",
+      "Executar tabletop e registrar lacunas defensivas"
+    ],
+    "resources": [
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Taxonomia pública de comportamentos para análise defensiva."
+      },
+      {
+        "title": "AttackIQ Academy",
+        "url": "https://academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck",
+        "description": "Fundamentos de operacionalização defensiva do ATT&CK."
+      },
+      {
+        "title": "DetectionLab",
+        "url": "https://github.com/clong/DetectionLab",
+        "description": "Ambiente de laboratório para pesquisa defensiva autorizada."
+      }
+    ],
+    "project": "Tabletop fictício com matriz comportamento-controle-telemetria-resposta, sem procedimentos de intrusão."
+  }
+]

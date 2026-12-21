@@ -1,4 +1,5 @@
-import csv, json, tempfile, unittest
+import csv, json, re, tempfile, unittest
+from xml.etree import ElementTree
 from pathlib import Path
 from build_portal import build, ROOT, safe_url, review_flags
 from audit_urls import classify, public_url
@@ -12,7 +13,11 @@ class TestPortal(unittest.TestCase):
                 expected=list(csv.DictReader(file))
             self.assertEqual(len(data["resources"]),len(expected))
             self.assertEqual(len({r["url"] for r in data["resources"]}),len(expected))
-            self.assertGreaterEqual(len(data["modules"]),12)
+            self.assertGreaterEqual(len(data["modules"]),22)
+            required={"biblioteca-visual","trilha-iniciantes","oportunidades-temporais","cti-avancado","osint-por-tarefa","cloud-cenarios-defensivos","comunidades-participacao","prompts-aplicados","appsec-progressao","adversary-awareness"}
+            self.assertTrue(required.issubset({m["id"] for m in data["modules"]}))
+            self.assertTrue(all((ROOT/"assets"/f"hub-{module_id}.svg").exists() for module_id in required))
+            self.assertTrue(all((ROOT/"catalogo"/f"{module_id}.md").exists() for module_id in required))
             self.assertTrue(all("audit" not in r for r in data["resources"]))
             self.assertEqual(len(json.loads((Path(tmp)/"data.json").read_text(encoding="utf-8"))["resources"]),len(expected))
             self.assertTrue((Path(tmp)/"index.html").exists())
@@ -49,4 +54,13 @@ class TestPortal(unittest.TestCase):
         self.assertEqual(classify(200),"HTTP 2xx")
         self.assertIn("inconclusivo",classify(403))
         self.assertIn("confirmar",classify(404))
+    def test_hub5_assets_and_navigation(self):
+        required={"biblioteca-visual","trilha-iniciantes","oportunidades-temporais","cti-avancado","osint-por-tarefa","cloud-cenarios-defensivos","comunidades-participacao","prompts-aplicados","appsec-progressao","adversary-awareness"}
+        for module_id in required:
+            ElementTree.parse(ROOT/"assets"/f"hub-{module_id}.svg")
+            page=ROOT/"catalogo"/f"{module_id}.md"
+            text=page.read_text(encoding="utf-8")
+            for href in re.findall(r"\[[^]]+\]\(([^)]+)\)",text):
+                if "://" not in href and not href.startswith("#"):
+                    self.assertTrue((page.parent/href).resolve().exists(),f"Broken local link in {page.name}: {href}")
 if __name__=="__main__":unittest.main()

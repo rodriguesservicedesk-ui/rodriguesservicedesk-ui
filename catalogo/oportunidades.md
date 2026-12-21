@@ -2,6 +2,8 @@
 
 # 🎟️ Central de cursos, bolsas e vouchers
 
+> Use também o [Radar de oportunidades temporais](oportunidades-temporais.md) para registrar prazo, fuso, elegibilidade, custo, estado e data de verificação.
+
 [🏠 Central](README.md) · [🎓 Academia](formacao.md) · [🧭 Certificações](roadmap-certificacoes.md)
 
 [🏷️ Índice classificável](indice-recursos.csv) · [📋 Critérios e auditoria](qualidade-links.md)

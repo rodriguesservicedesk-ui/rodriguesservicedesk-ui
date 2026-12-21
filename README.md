@@ -21,7 +21,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 | Visão rápida | Conteúdo |
 |---|---|
 | 🔎 **3.176 URLs distintas** | Recursos pesquisáveis e organizados por categoria, nível, idioma e custo |
-| 🧭 **29 módulos e centrais** | Segurança, desenvolvimento, infraestrutura, IA, carreira e educação |
+| 🧭 **39 módulos e centrais** | Segurança, desenvolvimento, infraestrutura, IA, carreira e educação |
 | 🧪 **Aprendizagem aplicada** | Laboratórios, modelos, glossário, roadmaps e checklists |
 | 📋 **Curadoria transparente** | Critérios editoriais, evidências e histórico de qualidade dos links |
 
@@ -37,6 +37,16 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 ### Trilhas especializadas
 
 [🔐 AppSec & DevSecOps](catalogo/appsec.md) · [🧠 Cyber Threat Intelligence](catalogo/cti.md) · [🔎 OSINT responsável](catalogo/osint.md) · [☁️ Cloud Security](catalogo/cloud-security.md) · [🚨 DFIR](catalogo/dfir.md) · [⚖️ GRC e Privacidade](catalogo/grc.md) · [🌐 Redes e Infraestrutura](catalogo/networking.md) · [🔐 Criptografia](catalogo/criptografia.md)
+
+### Hub 5.0 · expansão 1–10
+
+| | |
+|---|---|
+| [![Biblioteca visual](assets/hub-biblioteca-visual.svg)](catalogo/biblioteca-visual.md) | [![Trilha para iniciantes](assets/hub-trilha-iniciantes.svg)](catalogo/trilha-iniciantes.md) |
+| [![Radar de oportunidades](assets/hub-oportunidades-temporais.svg)](catalogo/oportunidades-temporais.md) | [![CTI avançado](assets/hub-cti-avancado.svg)](catalogo/cti-avancado.md) |
+| [![OSINT por tarefa](assets/hub-osint-por-tarefa.svg)](catalogo/osint-por-tarefa.md) | [![Cloud: cenários defensivos](assets/hub-cloud-cenarios-defensivos.svg)](catalogo/cloud-cenarios-defensivos.md) |
+| [![Comunidades e participação](assets/hub-comunidades-participacao.svg)](catalogo/comunidades-participacao.md) | [![Prompts aplicados](assets/hub-prompts-aplicados.svg)](catalogo/prompts-aplicados.md) |
+| [![AppSec por progressão](assets/hub-appsec-progressao.svg)](catalogo/appsec-progressao.md) | [![Adversary Awareness](assets/hub-adversary-awareness.svg)](catalogo/adversary-awareness.md) |
 
 [🏷️ Índice por nível, idioma e custo](catalogo/indice-recursos.csv) · [📋 Qualidade dos links](catalogo/qualidade-links.md) · [📅 Histórico de atualizações](CHANGELOG.md)
 

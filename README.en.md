@@ -19,6 +19,21 @@ Cybersecurity, software development, AI and technology education. I connect ongo
 | 🗺️ Certifications | [Certification roadmap](catalogo/roadmap-certificacoes.md) |
 | 📚 Full library | [Browse 12 core catalogs](catalogo/README.md) |
 
+## Hub 5.0 · ten new guided centers
+
+| Center | Purpose |
+|---|---|
+| [Visual topic library](catalogo/biblioteca-visual.md) | Legal sources, reading notes and practical application |
+| [Beginner pathway](catalogo/trilha-iniciantes.md) | Foundations, safe practice and a first portfolio project |
+| [Time-sensitive opportunities](catalogo/oportunidades-temporais.md) | Deadlines, eligibility, cost and verification status |
+| [Advanced CTI](catalogo/cti-avancado.md) | Requirements, analysis, confidence and communication |
+| [Task-based OSINT](catalogo/osint-por-tarefa.md) | Responsible planning, corroboration and evidence |
+| [Defensive cloud scenarios](catalogo/cloud-cenarios-defensivos.md) | Risk, controls, telemetry and response |
+| [Communities and participation](catalogo/comunidades-participacao.md) | Safe selection, contribution and learning |
+| [Applied prompts](catalogo/prompts-aplicados.md) | Testable prompts, evaluation and data safeguards |
+| [AppSec progression](catalogo/appsec-progressao.md) | Milestones from foundations to a security program |
+| [Adversary Awareness](catalogo/adversary-awareness.md) | Defensive behavior mapping without attack procedures |
+
 The main inventory contains **3,176 entries**. The specialist hubs are cross-cutting learning paths, not additional unique-entry counts. Catalog content is primarily in Portuguese; the English portal provides navigation.
 
 ## Professional interests
