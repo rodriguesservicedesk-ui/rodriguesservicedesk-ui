@@ -18,9 +18,9 @@ Inteligência orientada a decisões e fontes confiáveis.
 | Recurso | Finalidade | Nível | Idioma | Custo / acesso |
 |---|---|---|---|---|
 | [MISP](https://www.misp-project.org/documentation/) | Documentação de intercâmbio de inteligência. | Intermediário | Inglês | Consulta pública à documentação |
-| [MITRE ATT&CK](https://attack.mitre.org/) | Base de conhecimento para mapear riscos e controles. | Intermediário | A confirmar | A confirmar |
+| [MITRE ATT&CK](https://attack.mitre.org/) | Base de conhecimento para mapear riscos e controles. | Intermediário | Inglês | Gratuito (uso da base sem cobrança, sujeito aos termos) |
 | [OASIS STIX/TAXII](https://oasis-open.github.io/cti-documentation/) | Padrões de representação e intercâmbio de inteligência. | Intermediário | Inglês | Consulta pública |
-| [OpenCTI](https://filigran.io/docs/opencti/) | Documentação de organização da inteligência. | Intermediário | A confirmar | A confirmar |
+| [OpenCTI](https://filigran.io/docs/opencti/) | Documentação de organização da inteligência. | Intermediário | Inglês | Freemium (Community Apache 2.0; Enterprise/SaaS à parte) |
 
 ## 🧪 Entregável de portfólio
 

@@ -17,7 +17,7 @@ Validação defensiva, telemetria e mitigação.
 
 | Recurso | Finalidade | Nível | Idioma | Custo / acesso |
 |---|---|---|---|---|
-| [MITRE ATT&CK](https://attack.mitre.org/) | Taxonomia para alinhamento de controles defensivos. | Intermediário | A confirmar | A confirmar |
+| [MITRE ATT&CK](https://attack.mitre.org/) | Taxonomia para alinhamento de controles defensivos. | Intermediário | Inglês | Gratuito (uso da base sem cobrança, sujeito aos termos) |
 | [NIST CSF](https://www.nist.gov/cyberframework) | Organização de resultados de segurança. | Inicial | Inglês | Consulta pública |
 | [Wireshark](https://www.wireshark.org/docs/) | Análise de capturas de laboratório. | Inicial | Inglês | Consulta pública à documentação |
 

@@ -57,3 +57,9 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 - [Escopo e fontes individuais](validacao-individual-lote-07.md). Consulta editorial não equivale à auditoria HTTP.
 
 - Auditoria publicada após PR 15: [execução 50834010924](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/actions/runs/50834010924): 3.176/3.176 URLs, 2.645 HTTP 2xx, 531 outros resultados. Dois HTTP 404: Taiga e Revenera histórico; Taiga reconfirmado editorialmente por documentação oficial, Revenera continua histórico. A auditoria do novo lote ocorrerá após sua publicação.
+
+## Lote individual 08 — 21/12/2026
+
+- Seis fichas reconciliadas entre o índice e as centrais AppSec, CTI, Purple Team, Cyber Academy e Biblioteca editorial.
+- Quatro pendências literais do índice foram reduzidas: OpenSSF Scorecard, OpenCTI, CS50x e OpenStax. OWASP Cheat Sheet Series e MITRE ATT&CK já tinham evidência no índice; suas visões transversais foram sincronizadas.
+- [Escopo e fontes individuais](validacao-individual-lote-08.md). O lote não altera a auditoria HTTP nem configurações de segurança ou permissões.

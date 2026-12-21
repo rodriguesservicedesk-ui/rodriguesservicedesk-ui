@@ -18,7 +18,7 @@ Leitura técnica legal, fichas e progressão.
 | Recurso | Finalidade | Nível | Idioma | Custo / acesso |
 |---|---|---|---|---|
 | [Open Data Structures](https://opendatastructures.org/) | Pat Morin — estruturas de dados e algoritmos. | Intermediário | Inglês | Leitura online pública |
-| [OpenStax](https://openstax.org/) | Biblioteca educacional de livros digitais; confirmar licença e idioma por obra. | Inicial | Inglês | A confirmar |
+| [OpenStax](https://openstax.org/) | Biblioteca educacional de livros digitais; idioma varia por obra. | Inicial | Inglês (portal consultado) | Gratuito online/PDF; impressão de baixo custo e licença por obra |
 | [Pro Git](https://git-scm.com/book/en/v2) | Livro de Scott Chacon e Ben Straub, segunda edição, sobre Git. | Inicial | Inglês | Leitura online pública |
 | [Python — Documentação oficial](https://docs.python.org/3/) | Referência técnica e tutoriais para Python. | Inicial | Inglês | Consulta pública |
 | [Security Engineering](https://www.cl.cam.ac.uk/archive/rja14/book.html) | Ross Anderson — engenharia de segurança; conferir edição e condições por formato. | Avançado | Inglês | Página autoral pública; edição impressa pode ser paga |

@@ -17,7 +17,7 @@ Plano didático de 30, 60 e 90 dias.
 
 | Recurso | Finalidade | Nível | Idioma | Custo / acesso |
 |---|---|---|---|---|
-| [CS50x](https://cs50.harvard.edu/x/) | Curso introdutório de computação; certificado e condições distintos. | Inicial | Inglês | A confirmar |
+| [CS50x](https://cs50.harvard.edu/x/) | Curso introdutório de computação; certificado e condições distintos. | Inicial | Inglês | Gratuito (curso e certificado CS50; certificado verificado edX pago) |
 | [NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice) | Referência para competências e funções de cibersegurança. | Inicial | Inglês | Consulta pública |
 | [Python — Documentação](https://docs.python.org/3/) | Tutorial e referência de programação. | Inicial | Inglês | Consulta pública |
 
