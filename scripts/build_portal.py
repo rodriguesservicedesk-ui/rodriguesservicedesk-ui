@@ -31,6 +31,24 @@ def descriptions():
                     out[url]=clean(desc.split(" · ")[0])
     return out
 
+def review_flags(r):
+    """Conservative, reproducible queue; flags indicate review, not link death."""
+    flags=[]
+    language=r["language"].casefold()
+    cost=r["cost"].casefold()
+    status=r.get("audit",{}).get("status")
+    if "confirmar" in language or "título" in language or "indício" in language or "pendente" in language:
+        flags.append("idioma")
+    if "confirmar" in cost or "indício" in cost or "pendente" in cost:
+        flags.append("custo")
+    if not r.get("evidence"):
+        flags.append("evidência editorial")
+    if status != "HTTP 2xx":
+        flags.append("HTTP inconclusivo" if status else "HTTP não observado")
+    if "revisão necessária" in r["status"].casefold():
+        flags.append("destino")
+    return flags
+
 def build(output, audit_path=None):
     output=Path(output)
     output.mkdir(parents=True,exist_ok=True)
@@ -92,6 +110,19 @@ def build(output, audit_path=None):
             values={**r,"httpStatus":a.get("status"),"httpDate":a.get("date"),"curationDate":m.get("date"),"pageLanguage":m.get("pageLanguage"),"contentLanguage":m.get("contentLanguage"),"declaredCost":m.get("declaredCost"),"curationState":m.get("state"),"evidence":e.get("source")}
             writer.writerow({k:sanitized(values.get(k)) for k in fields})
     (output/"cyber-hub-recursos.json").write_text(json.dumps(result,ensure_ascii=False),encoding="utf-8")
+    queue_fields=["priority","title","url","module","level","language","cost","httpStatus","httpDate","flags","evidence"]
+    queue=[]
+    for r in result:
+        flags=review_flags(r)
+        if not flags:
+            continue
+        a=r.get("audit",{})
+        priority=1 if "destino" in flags or any(code in str(a.get("status","")) for code in ("404","410")) else 2 if "HTTP inconclusivo" in flags else 3
+        queue.append(dict(priority=priority,title=r["title"],url=r["url"],module=r["module"],level=r["level"],language=r["language"],cost=r["cost"],httpStatus=a.get("status"),httpDate=a.get("date"),flags="; ".join(flags),evidence=r.get("evidence",{}).get("source")))
+    queue.sort(key=lambda x:(x["priority"],x["title"].casefold()))
+    with (output/"curadoria-pendente.csv").open("w",encoding="utf-8-sig",newline="") as f:
+        writer=csv.DictWriter(f,fieldnames=queue_fields);writer.writeheader()
+        writer.writerows({k:sanitized(v) for k,v in row.items()} for row in queue)
     (output/".nojekyll").touch()
     print(f"Built {len(result)} resources, {len(modules)} specialist modules and {len(opportunities)} opportunities; {checked} HTTP observations.")
     return data
