@@ -341,8 +341,8 @@
   },
   "https://taiga.io": {
     "date": "2026-12-21",
-    "source": "https://taiga.io/",
-    "scope": "Página oficial declara ferramenta gratuita e de código aberto; interrupção anterior não reproduzida na consulta externa."
+    "source": "https://docs.taiga.io/",
+    "scope": "Idioma: Multilíngue (mais de 20 idiomas anunciados; documentação consultada em inglês). Custo: Gratuito (software de código aberto; hospedagem e serviços à parte). Página oficial e documentação consultadas; 404 automatizado anterior inconclusivo. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
   },
   "https://info.revenera.com/SCA-Legal-Certification-Program-Request": {
     "date": "2026-12-21",
@@ -828,5 +828,260 @@
     "date": "2026-12-21",
     "source": "https://www.sans.org/blog/cyber-kill-chain-mitre-attack-purple-team",
     "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (consulta ao artigo público). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.academy.attackiq.com/courses/foundations-of-breach-attack-simulation": {
+    "date": "2026-12-21",
+    "source": "https://www.academy.attackiq.com/courses/foundations-of-breach-attack-simulation",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (curso anunciado; conta necessária). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attack-v19": {
+    "date": "2026-12-21",
+    "source": "https://www.academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attack-v19",
+    "scope": "Idioma: Inglês (descrição do curso consultada). Custo: Gratuito (curso v19 anunciado; conta necessária). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://www.academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck-v13. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.academy.attackiq.com/courses/foundations-of-purple-teaming": {
+    "date": "2026-12-21",
+    "source": "https://www.academy.attackiq.com/courses/foundations-of-purple-teaming",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (curso anunciado; conta necessária). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.canva.com": {
+    "date": "2026-12-21",
+    "source": "https://www.canva.com/pricing/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Freemium (plano gratuito e planos pagos). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://challengerocket.com": {
+    "date": "2026-12-21",
+    "source": "https://challengerocket.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Variável (recrutamento comercial; cobrança na contratação). Página comercial consultada; verificar adequação como desafio educacional. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://codemonkey.com": {
+    "date": "2026-12-21",
+    "source": "https://app.codemonkey.com/home-plans",
+    "scope": "Idioma: Inglês (página consultada). Custo: Pago (planos domésticos anunciados; outras modalidades podem variar). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://apps.apple.com/us/app/codecademy-go/id1376029326": {
+    "date": "2026-12-21",
+    "source": "https://apps.apple.com/us/app/codecademy-go/id1376029326",
+    "scope": "Idioma: Inglês (idioma do aplicativo declarado na App Store). Custo: Freemium (download gratuito e compras no aplicativo). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.codequizzes.com/apache-spark/spark/datasets-spark-sql": {
+    "date": "2026-12-21",
+    "source": "https://www.codequizzes.com/apache-spark/spark/datasets-spark-sql",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (página de exercícios consultada). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://app.codesignal.com": {
+    "date": "2026-12-21",
+    "source": "https://codesignal.com/learn-app/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Freemium (Learn com início gratuito; outros planos variam). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://app.codility.com": {
+    "date": "2026-12-21",
+    "source": "https://www.codility.com/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Variável (plataforma comercial; avaliação e testes conforme oferta). Página comercial consultada; verificar adequação como desafio educacional. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.tutorialspoint.com/compilers/index.htm": {
+    "date": "2026-12-21",
+    "source": "https://www.tutorialspoint.com/compilers/index.htm",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (catálogo de compiladores; cursos à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://www.tutorialspoint.com/codingground.htm. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://collectui.com": {
+    "date": "2026-12-21",
+    "source": "https://collectui.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (galeria; direitos das obras variam). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.colorsandfonts.com": {
+    "date": "2026-12-21",
+    "source": "https://www.colorsandfonts.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (geradores e bibliotecas anunciados). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://blog.comodo.com": {
+    "date": "2026-12-21",
+    "source": "https://blog.comodo.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (portal de notícias; serviços à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://coodesh.com": {
+    "date": "2026-12-21",
+    "source": "https://coodesh.com",
+    "scope": "Idioma: Português (página consultada). Custo: A confirmar. Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://couleur.io": {
+    "date": "2026-12-21",
+    "source": "https://couleur.io",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (gerador de paletas; licença a confirmar). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://cruip.com": {
+    "date": "2026-12-21",
+    "source": "https://cruip.com/free-templates/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Freemium (templates gratuitos e premium; verificar licença). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://csshell.dev": {
+    "date": "2026-12-21",
+    "source": "https://csshell.dev",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (artigos e exemplos consultados). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://cssnectar.com": {
+    "date": "2026-12-21",
+    "source": "https://cssnectar.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (galeria; submissões podem ter condições próprias). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://ctftime.org": {
+    "date": "2026-12-21",
+    "source": "https://ctftime.org/event/list/upcoming",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (calendário; inscrições variam por evento). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://cybersguards.com": {
+    "date": "2026-12-21",
+    "source": "https://cybersguards.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (listagem de notícias consultada). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.cybersecurity-insiders.com": {
+    "date": "2026-12-21",
+    "source": "https://www.cybersecurity-insiders.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (listagem de notícias; relatórios variam). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://thecyberwire.com/podcasts/daily-podcast": {
+    "date": "2026-12-21",
+    "source": "https://thecyberwire.com/podcasts/daily-podcast",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (listagem de episódios; serviços adicionais à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.cybrary.it": {
+    "date": "2026-12-21",
+    "source": "https://www.cybrary.it",
+    "scope": "Idioma: Inglês (página consultada). Custo: Freemium (cursos introdutórios e ofertas pagas). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.dailyui.co": {
+    "date": "2026-12-21",
+    "source": "https://www.dailyui.co",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (desafios anunciados; inscrição por e-mail). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://danielmiessler.com": {
+    "date": "2026-12-21",
+    "source": "https://danielmiessler.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (página de recursos; assinaturas e livros à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.darkreading.com": {
+    "date": "2026-12-21",
+    "source": "https://www.darkreading.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (listagem de notícias; acesso integral pode variar). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://darknetdiaries.com": {
+    "date": "2026-12-21",
+    "source": "https://darknetdiaries.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Freemium (episódios públicos e assinatura Plus). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://dart.dev": {
+    "date": "2026-12-21",
+    "source": "https://dart.dev",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (linguagem de código aberto; licença própria de documentação e código). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.michaelpage.com.hk/advice/job-description/technology/data-protection-officer": {
+    "date": "2026-12-21",
+    "source": "https://www.michaelpage.com.hk/advice/job-description/technology/data-protection-officer",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (descrição de carreira; cursos e serviços à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.debian.org": {
+    "date": "2026-12-21",
+    "source": "https://www.debian.org",
+    "scope": "Idioma: Multilíngue (página oferece traduções). Custo: Gratuito (sistema operacional livre). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.csnp.org/blog/a-career-in-defensive-security-blue-team": {
+    "date": "2026-12-21",
+    "source": "https://www.csnp.org/blog/a-career-in-defensive-security-blue-team",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (artigo de carreira). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://www.csnp.org/post/a-career-in-defensive-security-blue-team. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://free-designs.delesign.com/free-designs/graphics/": {
+    "date": "2026-12-21",
+    "source": "https://free-designs.delesign.com/free-designs/graphics/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (recursos visuais anunciados; verificar licença e cadastro). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://delesign.com/free-designs/graphics. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://sourceforge.net/projects/orwelldevcpp": {
+    "date": "2026-12-21",
+    "source": "https://sourceforge.net/projects/orwelldevcpp",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (IDE de código aberto; versão legada). Página oficial de distribuição consultada; versão legada; verificar manutenção. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://dev.to": {
+    "date": "2026-12-21",
+    "source": "https://dev.to",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (leitura de artigos; conta para participar). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://devchallenges.io": {
+    "date": "2026-12-21",
+    "source": "https://devchallenges.io",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso gratuito (currículo inicial anunciado; outros planos a confirmar). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://devicon.dev": {
+    "date": "2026-12-21",
+    "source": "https://devicon.dev",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (ícones com licença MIT; marcas podem ter restrições próprias). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.devsamples.com": {
+    "date": "2026-12-21",
+    "source": "https://www.devsamples.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (exemplos de código; licença a confirmar). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.dio.me/en": {
+    "date": "2026-12-21",
+    "source": "https://www.dio.me/en",
+    "scope": "Idioma: Inglês (página consultada). Custo: A confirmar. Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: http://digitalinnovation.one. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.digitalocean.com/community/tags/mysql": {
+    "date": "2026-12-21",
+    "source": "https://www.digitalocean.com/community/tags/mysql",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (listagem de tutoriais; hospedagem à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://diveintopython3.net": {
+    "date": "2026-12-21",
+    "source": "https://diveintopython3.net",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (livro online; licença Creative Commons BY-SA). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://app.diagrams.net/": {
+    "date": "2026-12-21",
+    "source": "https://app.diagrams.net/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (editor de diagramas online). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://www.draw.io. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://dribbble.com": {
+    "date": "2026-12-21",
+    "source": "https://dribbble.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (galeria; serviços de contratação e planos à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.eclipse.org/downloads": {
+    "date": "2026-12-21",
+    "source": "https://www.eclipse.org/downloads",
+    "scope": "Idioma: Inglês (página consultada). Custo: Acesso público (downloads; licenças por projeto). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.efset.org/ef-set-50": {
+    "date": "2026-12-21",
+    "source": "https://www.efset.org/ef-set-50",
+    "scope": "Idioma: Inglês (teste de proficiência em inglês). Custo: Gratuito (teste e certificado anunciado). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.efset.org/quick-check": {
+    "date": "2026-12-21",
+    "source": "https://www.efset.org/quick-check",
+    "scope": "Idioma: Inglês (teste de prática de inglês). Custo: Gratuito (teste de prática; não equivale à certificação). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.elastic.co/security": {
+    "date": "2026-12-21",
+    "source": "https://www.elastic.co/subscriptions",
+    "scope": "Idioma: Inglês (página consultada). Custo: Variável (licença, implantação e assinatura; teste gratuito anunciado). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://www.elementsofai.com": {
+    "date": "2026-12-21",
+    "source": "https://www.elementsofai.com",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (cursos anunciados). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://elixir-lang.org": {
+    "date": "2026-12-21",
+    "source": "https://github.com/elixir-lang/elixir",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (código aberto com licença Apache 2.0). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://excalidraw.com": {
+    "date": "2026-12-21",
+    "source": "https://github.com/excalidraw/excalidraw",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (projeto de código aberto MIT; serviços comerciais à parte). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Não confirma idioma de todos os materiais nem condições de serviços adicionais."
+  },
+  "https://exercism.org/": {
+    "date": "2026-12-21",
+    "source": "https://exercism.org/",
+    "scope": "Idioma: Inglês (página consultada). Custo: Gratuito (exercícios e mentoria anunciados). Página consultada individualmente (escopo registrado; HTTP em auditoria separada). Endereço anterior: https://exercism.io. Não confirma idioma de todos os materiais nem condições de serviços adicionais."
   }
 }
