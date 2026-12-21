@@ -30,3 +30,10 @@ A automação de verificação permanece semanal e somente gera relatórios. Uma
 - Foram revistas 14 fichas com fontes oficiais, incluindo substituição de URLs legadas e descrição de limitações de oferta. [Evidências e escopo](validacao-individual-lote-03.md). Revenera permanece histórica e sinalizada, sem equivalente comprovado.
 - O nível é sugestão pedagógica; idioma da página, do conteúdo e das legendas são dimensões diferentes; preço varia por modalidade, região e data. Não ocultar pendências para melhorar indicadores.
 - [Fila de revisão do portal](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/curadoria-pendente.csv): gerada por compilação, inclui recurso, metadados indicativos e status HTTP quando disponível; ausência de linha é triagem concluída por critérios automatizados, não garantia editorial definitiva.
+
+
+## Validação editorial — 21/12/2026, lote 04
+
+- 3.176 URLs únicas preservadas; 16 recursos consultados individualmente.
+- 1490 idiomas e 907 custos literalmente a confirmar. Etiquetas provisórias continuam sujeitas à avaliação individual.
+- [Evidências e escopos do lote 04](validacao-individual-lote-04.md). Adobe XD está em manutenção; 1FreeHosting redireciona a uma oferta estática diferente, cuja equivalência não foi confirmada.
