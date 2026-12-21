@@ -1,5 +1,12 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-21 — Hub 4.1: lote de manutenção editorial
+
+- Revisão documentada de 14 recursos, correções de URL e confirmação das condições ISC2.
+- Atualização dos critérios de qualidade e fila exportável de curadoria; preservação de limitações de auditoria.
+- Melhoria incremental de acessibilidade e testes; sem introduzir funcionalidades da versão 5.0.
+
+
 ## 2026-12-20 — Cyber Knowledge Hub 4.0
 
 - 12 centrais temáticas, academia 30/60/90, laboratório e glossário; capas originais consistentes.
