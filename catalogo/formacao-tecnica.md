@@ -100,7 +100,7 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 - [Curso SQL com python](https://www.youtube.com/playlist?list=PLLWTDkRZXQa88Opt03kzilhx_NGEYSfFt) — Material de estudo sobre Python. · **Inicial** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [Data Analysis with Python Course](https://www.youtube.com/playlist?list=PLWKjhJtqVAblvI1i46ScbKV2jH1gdL7VQ) — Material de estudo sobre Python. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Data Structures and Algorithms in Python - Full Course for Beginners](https://www.youtube.com/watch?v=pkYVOmU3MgA) — Material de estudo sobre Python. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Dive Into Python 3](https://diveintopython3.net) — Material de estudo sobre Python. · **Inicial** · A confirmar · A confirmar
+- [Dive Into Python 3](https://diveintopython3.net) — Material de estudo sobre Python. · **Inicial** · Inglês (página consultada) · Gratuito (livro online; licença Creative Commons BY-SA)
 - [Exercícios de Python 3 - Curso em vídeo](https://www.youtube.com/playlist?list=PLHz_AreHm4dm6wYOIW20Nyg12TAjmMGT-) — Material de estudo sobre Python. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Full Stack Python](https://www.fullstackpython.com) — Material de estudo sobre Python. · **Inicial** · A confirmar · A confirmar
 - [Google's Python Class](https://developers.google.com/edu/python) — Material de estudo sobre Python. · **Inicial** · A confirmar · A confirmar
@@ -332,7 +332,7 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 
 ## 🐴 Sites e cursos para aprender MySQL
 
-- [CodeQuizzes](https://www.codequizzes.com/apache-spark/spark/datasets-spark-sql) — Material de estudo sobre MySQL. · **Inicial** · A confirmar · A confirmar
+- [CodeQuizzes](https://www.codequizzes.com/apache-spark/spark/datasets-spark-sql) — Material de estudo sobre MySQL. · **Inicial** · Inglês (página consultada) · Acesso público (página de exercícios consultada)
 - [Curso completo MySQL WorkBench](https://www.youtube.com/playlist?list=PLq-sApY8QuyeEq4L_ECA7yYgOJH6IUphP) — Material de estudo sobre MySQL. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Curso de Banco de Dados MySQL](https://www.youtube.com/playlist?list=PLHz_AreHm4dkBs-795Dsgvau_ekxg8g1r) — Material de estudo sobre MySQL. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Curso de MySQL - Bóson Treinamentos](https://www.youtube.com/playlist?list=PLucm8g_ezqNrWAQH2B_0AnrFY5dJcgOLR) — Material de estudo sobre MySQL. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
@@ -343,7 +343,7 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 - [Curso de SQL com MySQL (Completo) - Ótavio Miranda](https://www.youtube.com/playlist?list=PLbIBj8vQhvm2WT-pjGS5x7zUzmh4VgvRk) — Material de estudo sobre MySQL. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Curso Gratuito MySQL Server](https://www.youtube.com/playlist?list=PLiLrXujC4CW1HSOb8i7j8qXIJmSqX44KH) — Material de estudo sobre MySQL. · **Inicial** · A confirmar · Gratuito/aberto (indício; ver termos)
 - [Curso SQL Completo 2022 em 4 horas - Dev Aprender](https://www.youtube.com/watch?v=G7bMwefn8RQ) — Material de estudo sobre MySQL. · **Inicial** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Digital Ocean Basic MySQL Tutorial](https://www.digitalocean.com/community/tags/mysql) — Material de estudo sobre MySQL. · **Inicial** · A confirmar · A confirmar
+- [Digital Ocean Basic MySQL Tutorial](https://www.digitalocean.com/community/tags/mysql) — Material de estudo sobre MySQL. · **Inicial** · Inglês (página consultada) · Acesso público (listagem de tutoriais; hospedagem à parte)
 - [Full MySQL Course for Beginners](https://www.youtube.com/playlist?list=PLyuRouwmQCjlXvBkTfGeDTq79r9_GoMt9) — Material de estudo sobre MySQL. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Journal to SQL Authority, Pinal Dave](https://blog.sqlauthority.com) — Material de estudo sobre MySQL. · **Inicial** · A confirmar · A confirmar
 - [KillerPHP MySQL Video Tutorials](https://www.killerphp.com/mysql/videos) — Material de estudo sobre MySQL. · **Inicial** · A confirmar · A confirmar
