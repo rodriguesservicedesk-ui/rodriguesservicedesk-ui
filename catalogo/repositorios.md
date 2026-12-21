@@ -126,7 +126,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 
 ## 🔨 Hardware, eletrônica e IoT
 
-- [Arduino](https://www.arduino.cc) — Placas e ecossistema para prototipagem eletrônica. · **Intermediário** · A confirmar · A confirmar
+- [Arduino](https://www.arduino.cc) — Placas e ecossistema para prototipagem eletrônica. · **Intermediário** · Inglês (página consultada) · Variável (hardware, kits, software e serviços)
 - [Espressif ESP32](https://www.espressif.com/en/products/socs/esp32) — Microcontrolador para protótipos e estudos de IoT. · **Intermediário** · Inglês (indício) · A confirmar
 - [Raspberry Pi](https://www.raspberrypi.com) — Computadores compactos para projetos de infraestrutura e eletrônica. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 
