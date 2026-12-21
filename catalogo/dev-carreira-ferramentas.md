@@ -28,7 +28,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Awwwards](https://www.awwwards.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [Behance](https://www.behance.net) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Best Folios](https://www.bestfolios.com/home) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Best Web Site](https://bestwebsite.gallery) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Best Web Site](https://bestwebsite.gallery) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · Inglês (galeria consultada) · Acesso público (galeria de inspiração)
 - [Builders Club](https://builders-club.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Collect UI](https://collectui.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [CSS Nectar](https://cssnectar.com) — Recurso para sites para inspirar o seu desenvolvimento; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -167,7 +167,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 👨‍🏫 Sites para estudar programação
 
 - [4noobs](https://github.com/he4rt/4noobs) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
-- [Balta.io](https://balta.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [Balta.io](https://balta.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Português (site consultado) · Freemium (cursos gratuitos e formação premium paga)
 - [CodeAcademy](https://www.codecademy.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [Codementor](https://www.codementor.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [CodePen](https://codepen.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 403
@@ -203,7 +203,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 📁 Desafios
 
 - [Ace Front End](https://www.acefrontend.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [AdventoOfCode](https://adventofcode.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Advent of Code](https://adventofcode.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (desafios e página consultados) · Acesso público (desafios; login para participação)
 - [App Ideas](https://github.com/florinpop17/app-ideas) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [BinarySearch](https://binarysearch.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Capture The Flag - CTF](https://capturetheflag.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar
@@ -253,10 +253,10 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 📝 IDEs e editores de código
 
-- [Atom](https://atom.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [BBEdit](https://www.barebones.com/products/bbedit) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Beekeeper Studio](https://www.beekeeperstudio.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Brackets](http://brackets.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Atom](https://atom.io) — Editor descontinuado em 2022; referência histórica e aviso oficial. · **Todos os níveis** · Inglês (aviso oficial consultado) · Histórico (produto descontinuado; não recomendar como ativo)
+- [BBEdit](https://www.barebones.com/products/bbedit) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (30 dias de avaliação; modo gratuito e licença paga)
+- [Beekeeper Studio](https://www.beekeeperstudio.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (site e preços consultados) · Freemium (download gratuito e planos pagos)
+- [Brackets](https://brackets.io/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Código aberto (editor; verificar condições da migração)
 - [Code with Mu](https://codewith.mu) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (título) · A confirmar
 - [CodeBlocks](http://www.codeblocks.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Dev C++](https://sourceforge.net/projects/orwelldevcpp) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -333,7 +333,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Full Page Screen Capture](https://chrome.google.com/webstore/detail/full-page-screen-capture/fdpohaocaechififmbbbbbknoalclacl?hl=pt-BR) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Variável (plano/licença; confirmar)
 - [generatedata](http://www.generatedata.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [Git Command Explorer](https://gitexplorer.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
-- [GitHub Gist](https://gist.github.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
+- [GitHub Gist](https://gist.github.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · Inglês (interface e documentação consultadas) · Acesso público (gists públicos; conta para criar)
 - [Google Transparency Report](https://transparencyreport.google.com/safe-browsing/search) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [Grader](https://website.grader.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [Hidden Tools](https://hiddentools.dev) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar) · ⚠️ Auditoria: TIMEOUT
