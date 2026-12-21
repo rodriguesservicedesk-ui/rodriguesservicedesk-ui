@@ -1,6 +1,6 @@
 import csv, json, tempfile, unittest
 from pathlib import Path
-from build_portal import build, ROOT, safe_url
+from build_portal import build, ROOT, safe_url, review_flags
 from audit_urls import classify, public_url
 from curate_urls import metadata, target
 
@@ -22,6 +22,15 @@ class TestPortal(unittest.TestCase):
             self.assertEqual(len(export),len(expected))
             self.assertEqual({r["url"] for r in export},{r["URL"] for r in expected})
             self.assertEqual(len(json.loads((Path(tmp)/"cyber-hub-recursos.json").read_text(encoding="utf-8"))),len(expected))
+            with (Path(tmp)/"curadoria-pendente.csv").open(encoding="utf-8-sig",newline="") as f:
+                pending=list(csv.DictReader(f))
+            self.assertEqual({r["url"] for r in pending},{r["url"] for r in data["resources"] if review_flags(r)})
+            self.assertEqual(len(pending),len({r["url"] for r in pending}))
+    def test_review_flags(self):
+        r=dict(language="Inglês (título)",cost="A confirmar",status="Revisão necessária",audit={"status":"HTTP 404 — confirmar"})
+        self.assertEqual(set(review_flags(r)),{"idioma","custo","evidência editorial","HTTP inconclusivo","destino"})
+        r=dict(language="Inglês (documentação consultada)",cost="Consulta pública",status="Fonte consultada",audit={"status":"HTTP 2xx"},evidence={"source":"https://example.org"})
+        self.assertEqual(review_flags(r),[])
     def test_metadata(self):
         m=metadata('<html lang="en"><script type="application/ld+json">{"@type":"Course","inLanguage":"pt-BR","isAccessibleForFree":true}</script></html>')
         self.assertEqual(m["pageLanguage"],"Inglês")
