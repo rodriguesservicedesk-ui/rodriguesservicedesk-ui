@@ -22,7 +22,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## ✨ Templates HTML gratuitos
 
-- [Bootstrap Made](https://bootstrapmade.com) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Bootstrap Made](https://bootstrapmade.com) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (modelos gratuitos e pagos; verificar licença)
 - [HTML5 UP](https://html5up.net) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [One Page Love](https://onepagelove.com) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [ThemeWagon Freebies](https://themewagon.com/theme_tag/free) — Recurso para templates html gratuitos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -97,8 +97,8 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 🎯 Sites para aprender ou treinar CSS
 
 - [100 Dias de CSS](https://100dayscss.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
-- [CSS Battle](https://cssbattle.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
-- [CSS Grid Garden](http://cssgridgarden.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
+- [CSS Battle](https://cssbattle.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · A confirmar
+- [CSS Grid Garden](https://cssgridgarden.com/) — Material de estudo sobre ou treinar CSS. · **Inicial** · Inglês (página consultada) · Gratuito (exercícios públicos)
 - [CSS Hell](https://csshell.dev) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 429
 - [CSS Tricks](https://css-tricks.com/guides) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
 - [Flex Box Froggy](https://flexboxfroggy.com) — Material de estudo sobre ou treinar CSS. · **Inicial** · A confirmar · A confirmar
@@ -466,15 +466,15 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Adobe XD](https://www.adobe.com/br/products/xd.html) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Bootstrap](https://getbootstrap.com/) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (documentação consultada) · Código aberto (MIT; documentação CC BY 3.0)
 - [BuildBootstrap](https://buildbootstrap.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Bulma CSS](https://bulma.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Bulma CSS](https://bulma.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (código aberto)
 - [Canva](https://www.canva.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Chart.js](https://www.chartjs.org) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Chart.js](https://www.chartjs.org) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (biblioteca de código aberto)
 - [Colors and Fonts](https://www.colorsandfonts.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Colors lol](https://colors.lol) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Coolors](https://coolors.co) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Cruip](https://cruip.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [CSS Layout](https://csslayout.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [CSS Reference](https://cssreference.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [CSS Reference](https://cssreference.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (guia visual aberto à consulta)
 - [CSS Tricks](https://css-tricks.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [DevSamples](https://www.devsamples.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Excalidraw](https://excalidraw.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -637,7 +637,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Adobe Color](https://color.adobe.com/pt/create/color-wheel) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
 - [Color Hunt](https://colorhunt.co) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [ColorBox](https://colorbox.io) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [ColorSpace](https://mycolor.space) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [ColorSpace](https://mycolor.space) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (gerador de paletas consultado)
 - [Flat UI Colors](https://flatuicolors.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Grabient](https://www.grabient.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Gradient Hunt](https://gradienthunt.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
