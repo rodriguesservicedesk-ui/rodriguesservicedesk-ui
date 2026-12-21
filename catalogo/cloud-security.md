@@ -32,3 +32,5 @@ Plano de arquitetura fictícia com matriz de controles e custo estimado, sem pro
 - [ ] Resultado revisado e dados sensíveis excluídos.
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
+
+**Aprofundamento Hub 5.0:** [Cenários defensivos de Cloud](cloud-cenarios-defensivos.md).

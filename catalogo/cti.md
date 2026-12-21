@@ -33,3 +33,5 @@ Boletim fictício com PIR, fontes, nível de confiança, impacto, controles e va
 - [ ] Resultado revisado e dados sensíveis excluídos.
 
 > Níveis são recomendações educacionais. Preços, disponibilidade, licenças e condições devem ser conferidos nas fontes oficiais.
+
+**Aprofundamento Hub 5.0:** [CTI avançado](cti-avancado.md).
