@@ -120,7 +120,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 
 ## 🛠️ Frameworks e ferramentas de Hacking Web
 
-- [Nmap](https://nmap.org) — Inventário de rede e auditoria de serviços em redes próprias. · **Intermediário** · A confirmar · Variável (plano/licença; confirmar)
+- [Nmap](https://nmap.org) — Inventário de rede e auditoria de serviços em redes próprias. · **Intermediário** · Inglês (documentação oficial consultada) · Gratuito (uso final sob NPSL; redistribuição comercial sujeita a licença)
 - [WPscan](https://wpscan.com/wordpress-security-scanner) — Avaliação de segurança WordPress em domínios próprios. · **Intermediário** · A confirmar · Variável (plano/licença; confirmar)
 - [ZAP Proxy](https://www.zaproxy.org) — Avaliação de segurança de aplicações web em escopo autorizado. · **Intermediário** · A confirmar · Variável (plano/licença; confirmar)
 

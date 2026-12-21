@@ -113,7 +113,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Pipefy](https://www.pipefy.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Protectedtext](https://www.protectedtext.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Slack](https://slack.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Taiga](https://taiga.io) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Taiga](https://taiga.io) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês (página oficial consultada; interface não auditada) · Gratuito (software de código aberto; hospedagem e serviços à parte)
 - [Taskade](https://www.taskade.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Things](https://culturedcode.com/things) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Todoist](https://todoist.com/app?lang=pt_BR) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar

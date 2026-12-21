@@ -5,10 +5,10 @@
     "url": "https://www.isc2.org/Landing/1MCC",
     "type": "Código anteriormente emitido",
     "expires": "2026-12-31",
-    "eligibility": "Quem possui código válido; não são novas inscrições.",
-    "verified": "2026-12-20",
-    "status": "condicional",
-    "cost": "Conferir exame e condições do código"
+    "eligibility": "Código válido; realizar exame até 31/12/2026. Inscrições novas encerradas.",
+    "verified": "2026-12-21",
+    "status": "encerrado para novas inscrições; código anterior condicional",
+    "cost": "Exame gratuito somente com código válido anteriormente emitido"
   },
   {
     "title": "Fortinet Training",
@@ -17,7 +17,7 @@
     "type": "Aulas autoinstrucionais",
     "expires": null,
     "eligibility": "Consultar modalidade e requisitos",
-    "verified": "2026-12-20",
+    "verified": "2026-12-21",
     "status": "prazo não confirmado",
     "cost": "Aulas autoinstrucionais gratuitas; exame separado"
   },
@@ -28,8 +28,8 @@
     "type": "Portal de credenciais",
     "expires": null,
     "eligibility": "Conferir requisitos por credencial",
-    "verified": "2026-12-20",
+    "verified": "2026-12-21",
     "status": "prazo não confirmado",
-    "cost": "Variável; exame separado"
+    "cost": "Treinamento autoinstrucional gratuito; exames e serviços à parte"
   }
 ]

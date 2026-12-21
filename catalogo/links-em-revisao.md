@@ -101,3 +101,13 @@ URLs originais preservadas como texto para revisão; não são recomendações a
 | dev-backend-linguagens.md | Week 01 \| Lec 01 \| Mentor Muhammad Kashif \| WordPress full course \| Digiskills | `https://www.youtube.com/watch?v=7h_ETVuiSdY` | 404 | Desativado do catálogo ativo; destino não reconfirmado |
 | referencias.md | Weekly Threat Briefing | `https://cyware.com/weekly-threat-briefing` | 404 | Desativado do catálogo ativo; destino não reconfirmado |
 | dev-carreira-ferramentas.md | zer01ti | `https://www.youtube.com/c/zero1ti` | 404 | Desativado do catálogo ativo; destino não reconfirmado |
+
+
+## Revisão de 21/12/2026 — destinos consultados
+
+- https://ondras.zarovi.cz/sql/demo → https://sql.toad.cz/ — Repositório oficial aponta para sql.toad.cz; aplicativo acessado e licença BSD-3-Clause declarada.
+- https://taiga.io → mantido sinalizado — Página oficial declara ferramenta gratuita e de código aberto; interrupção anterior não reproduzida na consulta externa.
+- https://info.revenera.com/SCA-Legal-Certification-Program-Request → mantido sinalizado — Endereço original redireciona ao portal corporativo, sem página equivalente do programa; não confirma oferta ou elegibilidade.
+- https://www.practicepython.org → https://practicepython.org/ — Página contém catálogo e soluções acessíveis em inglês; domínio www redireciona ao canônico.
+- https://learn.microsoft.com/en-us/training/modules/intro-to-python → https://learn.microsoft.com/en-us/training/modules/write-first-python-code/ — URL antiga redireciona ao catálogo genérico; módulo introdutório oficial substitui o recurso descontinuado; FAQ oficial confirma gratuidade do treinamento.
+- https://owasp.org/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf → https://owasp.github.io/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf — Redirecionamento confirmado para PDF da edição v4; corrige rótulo anterior V10.
