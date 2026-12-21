@@ -168,11 +168,11 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 - [4noobs](https://github.com/he4rt/4noobs) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Balta.io](https://balta.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Português (site consultado) · Freemium (cursos gratuitos e formação premium paga)
-- [CodeAcademy](https://www.codecademy.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [CodeAcademy](https://www.codecademy.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Freemium (Basic gratuito e planos pagos)
 - [Codementor](https://www.codementor.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
-- [CodePen](https://codepen.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [CoderByte](https://coderbyte.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
-- [Coderchef](https://www.codechef.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
+- [CodePen](https://codepen.io) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · Freemium (plano gratuito e PRO)
+- [CoderByte](https://coderbyte.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · A confirmar
+- [Coderchef](https://www.codechef.com) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · Inglês (página consultada) · A confirmar
 - [Coding Ground](https://www.tutorialspoint.com/codingground.htm) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
 - [Complete Intro to Web Development](https://btholt.github.io/intro-to-web-dev-v2) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Coursera](https://www.coursera.org) — Recurso para sites para estudar programação; consulte as informações no destino. · **Inicial** · A confirmar · A confirmar
@@ -208,10 +208,10 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [BinarySearch](https://binarysearch.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Capture The Flag - CTF](https://capturetheflag.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar
 - [ChallengeRocket](https://challengerocket.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [Code Golf - StackExchange](https://codegolf.stackexchange.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [CodeAbbey](https://www.codeabbey.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Code Golf - StackExchange](https://codegolf.stackexchange.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (leitura pública; conta para participar)
+- [CodeAbbey](https://www.codeabbey.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (exercícios públicos; conta para participação)
 - [CodeForces](https://codeforces.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [CodePen Challenges](https://codepen.io/challenges) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [CodePen Challenges](https://codepen.io/challenges) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (consulta aos desafios; conta para participar)
 - [CodeSignal](https://app.codesignal.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Codility](https://app.codility.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [CSES](https://cses.fi/problemset) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
@@ -258,7 +258,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Beekeeper Studio](https://www.beekeeperstudio.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (site e preços consultados) · Freemium (download gratuito e planos pagos)
 - [Brackets](https://brackets.io/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Código aberto (editor; verificar condições da migração)
 - [Code with Mu](https://codewith.mu) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (título) · A confirmar
-- [CodeBlocks](http://www.codeblocks.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [CodeBlocks](https://www.codeblocks.org/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (software livre GPLv3)
 - [Dev C++](https://sourceforge.net/projects/orwelldevcpp) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Eclipse](https://www.eclipse.org/downloads) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Geany](https://geany.org) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
@@ -287,7 +287,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 🔎 Sites para buscar vagas remotas
 
-- [BairesDev](https://www.bairesdev.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar
+- [BairesDev](https://www.bairesdev.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · Inglês (página consultada) · Variável (serviços comerciais; orçamento)
 - [Bergamot](https://bergamot.io) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar
 - [Coodesh](https://coodesh.com) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · A confirmar · A confirmar
 - [Há Vagas](https://havagas.pt) — Referência para explorar competências, oportunidades e trajetórias em tecnologia. · **Todos os níveis** · Português (título) · A confirmar
