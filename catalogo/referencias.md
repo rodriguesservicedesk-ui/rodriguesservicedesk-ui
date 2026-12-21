@@ -14,7 +14,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 
 - [Ajax - MDN](https://developer.mozilla.org/pt-BR/docs/Web/Guide/AJAX) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [Carreira de analista de segurança](https://www.coursera.org/articles/cybersecurity-analyst-job-guide) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (título) · A confirmar
-- [Documentação da linguagem Python](https://docs.python.org/pt-br/3/tutorial) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
+- [Documentação da linguagem Python](https://docs.python.org/pt-br/3/tutorial) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Português (tutorial oficial consultado) · Consulta pública ao tutorial
 - [Documentação do AWS](https://docs.aws.amazon.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (título) · Acesso público ao material (indício; licença/preço a confirmar)
 - [FreeCodeCamp Python](https://www.freecodecamp.org/learn/scientific-computing-with-python) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
 - [Git](https://git-scm.com/downloads) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
@@ -23,7 +23,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 - [MDN - HTML](https://developer.mozilla.org/pt-BR/docs/Web/HTML) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [MDN - HTTP](https://developer.mozilla.org/pt-BR/docs/Web/HTTP) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [MDN — CSS](https://developer.mozilla.org/pt-BR/docs/Web/CSS) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
-- [Microsoft's Introduction to Python Course](https://learn.microsoft.com/en-us/training/modules/intro-to-python) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Inicial** · Inglês (indício) · Acesso público ao material (indício; licença/preço a confirmar)
+- [Microsoft Learn — Write your first Python code](https://learn.microsoft.com/en-us/training/modules/write-first-python-code/) — Módulo iniciante de Python com entrada, saída, manipulação de texto e exercícios. · **Inicial** · Inglês (módulo consultado) · Gratuito (treinamento Microsoft Learn; exames à parte)
 - [Modelo de Objeto de Documento (DOM)](https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Português (indício) · Acesso público ao material (indício; licença/preço a confirmar)
 - [Python for Everybody Specialization, Coursera](https://www.coursera.org/specializations/python) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · A confirmar · A confirmar
 - [SQL Basics Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Todos os níveis** · Inglês (título) · A confirmar
@@ -31,7 +31,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 
 ## 🧪 Laboratórios e AppSec
 
-- [Burp Suite](https://portswigger.net/burp) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
+- [Burp Suite](https://portswigger.net/burp) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Inglês (página oficial consultada) · Freemium (Community gratuita; edições comerciais separadas)
 - [HackTheBox](https://www.hackthebox.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
 - [OWASP Juice Shop](https://owasp.org/www-project-juice-shop) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
 - [PicoCTF](https://picoctf.org) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
