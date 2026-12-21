@@ -109,42 +109,19 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Life of a CISO](https://open.spotify.com/show/3rn3xiUMELnMtAPHMOebx2) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Malicious Life](https://malicious.life) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Naked Security Podcast](https://nakedsecurity.sophos.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [Open Source Security Podcast](https://opensourcesecurity.io/category/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · Gratuito/aberto (indício; ver ter…3205 tokens truncated…l de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [The Cyber Mentor](https://www.youtube.com/c/TheCyberMentor) — Formação de segurança e laboratórios autorizados. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [The Hated One](https://www.youtube.com/c/TheHatedOne) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [The PC Security Channel](https://www.youtube.com/c/thepcsecuritychannel) — Análises de proteção de endpoints e segurança no Windows. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [The XSS Rat](https://www.youtube.com/c/TheXSSrat) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Z-winK University](https://www.youtube.com/channel/UCDl4jpAVAezUdzsDBDDTGsQ) — Canal de vídeos para acompanhar aulas, demonstrações e conversas sobre tecnologia. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-
-## 🎬 Documentários
-
-- [21st Century Hackers](https://lnkd.in/dvdnZkg5) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [A Origem dos Hackers](https://lnkd.in/dUJgG-6J) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Cyber Defense: Military Training for Cyber Warfare](https://lnkd.in/dhA8c52h) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Cyber War - Dot of Documentary](https://lnkd.in/dhNTBbbx) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [CyberWar Threat - Inside Worlds Deadliest Cyberattack](https://lnkd.in/drmzKJDu) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Dark Web Fighting Cybercrime Full Hacking](https://lnkd.in/dByEzTE9) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Def Con: The Documentary](https://lnkd.in/dPE4jVVA) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [Guardians Of The New World (Hacking Documentary) | Real Stories](https://lnkd.in/dUPybtFd) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [Hacker Hunter: WannaCry The History Marcus Hutchin](https://lnkd.in/dnPcnvSv) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [Hacker The Realm and Electron - Hacker Group](https://lnkd.in/dx_uyTuT) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [Hackers Wanted](https://lnkd.in/du-pMY2R) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Risk (2016)](https://lnkd.in/dMgWT-TN) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Secret History Of Hacking](https://lnkd.in/dnCWU-hp) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [The Future of Cyberwarfare](https://lnkd.in/dE6_rD5x) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Great Hack](https://lnkd.in/dp-MsrQJ) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Internet’s Own Boy: The Story Of Aaron Swartz](https://lnkd.in/d3hQVxqp) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Life Hacker Documentary](https://lnkd.in/djAqBhbw) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Networks Dilemma](https://lnkd.in/dB6rC2RD) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [We Are Legion – The Story Of The Hacktivists](https://lnkd.in/dEihGfAg) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · Inglês (título) · A confirmar
-- [Web Warriors](https://lnkd.in/dip22djp) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-- [Zero Days (2016)](https://lnkd.in/dq_gZA8z) — Produção audiovisual sobre tecnologia, segurança e seus impactos. · **Todos os níveis** · A confirmar · A confirmar
-
-## 📃 Newsletters de cibersegurança
-
-- [AdvisoryWeek](https://advisoryweek.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
-- [API Security Newsletter](https://apisecurity.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página e artigos consultados) · Acesso público (artigos; cadastro para newsletter)
-- [AWS Security Digest](https://awssecuritydigest.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [Open Source Security Podcast](https://opensourcesecurity.io/category/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · Gratuito/aberto (indício; ver termos)
+- [Risky Business](https://open.spotify.com/show/0BdExoUZqbGsBYjt6QZl4Q) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [SANS Internet Stormcenter Daily Cyber Podcast](https://podcasts.apple.com/us/podcast/sans-internet-stormcenter-daily-cyber-security-podcast/id304863991) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Security Now](https://twit.tv/shows/security-now) — Notícias e explicações sobre privacidade e tecnologia. · **Todos os níveis** · A confirmar · A confirmar
+- [Security Weekly](https://securityweekly.com) — Entrevistas e análise de notícias de segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [Simply Cyber](https://www.simplycyber.io/podcast) — Carreira, defesa e discussão de notícias de segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [Smashing Security](https://www.smashingsecurity.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Task Force 7 Cyber Security Radio](https://www.tf7radio.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [The Cyber Ranch Podcast](https://hackervalley.com/cyberranch) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Cyberlaw Podcast](https://www.lawfareblog.com/topic/cyberlaw-podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar · ⚠️ Auditoria: 403
+- [The Hacker Chronicles Podcast](https://www.tenable.com/podcast/hacker-chronicles) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Hacker Mind](https://thehackermind.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
+- [The Shared Security Sho…4210 tokens truncated…· A confirmar
 - [Blockchain Threat Intelligence](https://blockthreat.com/) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Gratuito (arquivo público; condições de assinatura variam)
 - [CyberSecNewsWeekly](https://buttondown.email/CybersecNewsWeekly) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Gov Info Security](https://www.govinfosecurity.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Freemium (notícias públicas e associação Premium)
