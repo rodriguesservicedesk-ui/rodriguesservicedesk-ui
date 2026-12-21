@@ -1,0 +1,43 @@
+name: Relatar link ou recurso
+description: Informe um link desatualizado, indisponível ou com classificação incorreta.
+title: "[Link] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Não publique credenciais, dados pessoais ou detalhes sensíveis. Bloqueios, limites e timeouts não provam que um recurso foi removido.
+  - type: input
+    id: url
+    attributes:
+      label: URL do recurso
+      placeholder: https://exemplo.com/recurso
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Onde aparece no catálogo
+      description: Informe arquivo, módulo ou termo de busca.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Tipo de problema
+      options:
+        - Link redirecionado
+        - Link indisponível
+        - Conteúdo alterado
+        - Idioma, custo ou nível incorreto
+        - Duplicidade
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência
+      description: Descreva o que foi observado e, se houver, indique uma fonte oficial ou alternativa.
+    validations:
+      required: true
