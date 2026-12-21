@@ -102,9 +102,9 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 - [Data Structures and Algorithms in Python - Full Course for Beginners](https://www.youtube.com/watch?v=pkYVOmU3MgA) — Material de estudo sobre Python. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Dive Into Python 3](https://diveintopython3.net) — Material de estudo sobre Python. · **Inicial** · Inglês (página consultada) · Gratuito (livro online; licença Creative Commons BY-SA)
 - [Exercícios de Python 3 - Curso em vídeo](https://www.youtube.com/playlist?list=PLHz_AreHm4dm6wYOIW20Nyg12TAjmMGT-) — Material de estudo sobre Python. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
-- [Full Stack Python](https://www.fullstackpython.com) — Material de estudo sobre Python. · **Inicial** · A confirmar · A confirmar
+- [Full Stack Python](https://www.fullstackpython.com) — Material de estudo sobre Python. · **Inicial** · Inglês (página consultada) · Acesso público (guia online; outros produtos à parte)
 - [Google's Python Class](https://developers.google.com/edu/python) — Material de estudo sobre Python. · **Inicial** · A confirmar · A confirmar
-- [Harvard's CS50 Python Video](https://pll.harvard.edu/course/cs50s-introduction-programming-python?delta=0) — Material de estudo sobre Python. · **Inicial** · A confirmar · A confirmar
+- [Harvard's CS50 Python Video](https://pll.harvard.edu/course/cs50s-introduction-programming-python?delta=0) — Material de estudo sobre Python. · **Inicial** · Inglês (curso e transcrição declarados) · Gratuito (acesso ao curso; certificado verificado pode ser pago)
 - [Intermediate Python Programming Course - freeCodeCamp](https://www.youtube.com/watch?v=HGOBQPFzWKo) — Material de estudo sobre Python. · **Intermediário** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Introdução à Ciência da Computação com Python](https://www.youtube.com/playlist?list=PLcoJJSvnDgcKpOi_UeneTNTIVOigRQwcn) — Material de estudo sobre Python. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Learn Python - Full Course for Beginners - freeCodeCamp](https://www.youtube.com/watch?v=rfscVS0vtbw) — Material de estudo sobre Python. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
@@ -248,7 +248,7 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 - [Digital Ocean Getting Started With Linux](https://www.digitalocean.com/community/tutorial_series/getting-started-with-linux) — Material de estudo sobre Linux. · **Inicial** · Inglês (título) · A confirmar
 - [Eduonix Learn Linux From Scratch](https://www.eduonix.com/courses/system-programming/learn-linux-from-scratch) — Material de estudo sobre Linux. · **Inicial** · Inglês (título) · A confirmar
 - [FOSS Linux](https://www.fosslinux.com) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
-- [Guru99 Linux Tutorial Summary](https://www.guru99.com/unix-linux-tutorial.html) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
+- [Guru99 Linux Tutorial Summary](https://www.guru99.com/unix-linux-tutorial.html) — Material de estudo sobre Linux. · **Inicial** · Inglês (página consultada) · Gratuito (31 lições anunciadas; sem cadastro)
 - [It's FOSS](https://itsfoss.com) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
 - [Kali Linux: Ethical Hacking Getting Started Course](https://www.youtube.com/playlist?list=PLhfrWIlLOoKMe1Ue0IdeULQvEgCgQ3a1B) — Material de estudo sobre Linux. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [LabEx Linux For Noobs](https://labex.io/courses/linux-for-noobs) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
@@ -316,7 +316,7 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 - [Curso GO (Golang Español) - De 0 a 100](https://www.youtube.com/playlist?list=PLl_hIu4u7P64MEJpR3eVwQ1l_FtJq4a5g) — Material de estudo sobre Go. · **Inicial** · A confirmar · Acesso público (indício; conteúdo pode exigir conta) · ⚠️ Auditoria: ERROR
 - [Curso Programação Golang](https://www.youtube.com/playlist?list=PLpZslZJHL2Q2hZXShelGADqCR_fcOhF9K) — Material de estudo sobre Go. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Estudo em GoLang: from Zero to Hero com materiais gratuitos!](https://medium.com/hurb-labs/estudo-em-golang-from-zero-to-hero-com-materiais-gratuitos-6be72aeea30f) — Material de estudo sobre Go. · **Inicial** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Go Lang - School Of Net](https://www.schoolofnet.com/cursos/programacao/go-lang) — Material de estudo sobre Go. · **Inicial** · A confirmar · A confirmar
+- [Go Lang - School Of Net](https://www.schoolofnet.com/cursos/programacao/go-lang) — Material de estudo sobre Go. · **Inicial** · Português (destino de redirecionamento) · A confirmar
 - [Go Lang do Zero](https://www.youtube.com/playlist?list=PL5aY_NrL1rjucQqO21QH8KclsLDYu1BIg) — Material de estudo sobre Go. · **Inicial** · Português (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Go Programming Language Tutorial | Golang Tutorial For Beginners | Go Language Training](https://www.youtube.com/playlist?list=PLS1QulWo1RIaRoN4vQQCYHWDuubEU8Vij) — Material de estudo sobre Go. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta) · ⚠️ Auditoria: ERROR
 - [Golang course - Duomly](https://www.youtube.com/playlist?list=PLi21Ag9n6jJJ5bq77cLYpCgOaONcQNqm0) — Material de estudo sobre Go. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
