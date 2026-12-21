@@ -1,5 +1,13 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-20 — Cyber Knowledge Hub 4.0
+
+- 12 centrais temáticas, academia 30/60/90, laboratório e glossário; capas originais consistentes.
+- Portal estático com busca, filtros, exportação, tema e roadmaps; índice único como fonte.
+- Metadados de oportunidades e evidências; auditoria por URL e validação automatizada.
+- Classificação individual em andamento; não presumir que todos os recursos foram validados.
+
+
 ## 2026-12-20 — Cyber Knowledge Hub v2
 
 - Perfil público reorganizado com navegação direta e portal em português e inglês.

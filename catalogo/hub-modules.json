@@ -1,0 +1,389 @@
+[
+  {
+    "id": "appsec",
+    "icon": "🔐",
+    "title": "AppSec & DevSecOps",
+    "desc": "Software seguro do desenho à operação.",
+    "color": "#39d9f0",
+    "steps": [
+      "Fundamentos de HTTP, Git, programação e identidade",
+      "Modelar ameaças e requisitos ASVS",
+      "Revisar código, dependências e SBOM",
+      "Validar controles em aplicação própria e revisar riscos"
+    ],
+    "resources": [
+      {
+        "title": "OpenSSF Scorecard",
+        "url": "https://github.com/ossf/scorecard",
+        "description": "Indicadores de segurança de projetos abertos."
+      },
+      {
+        "title": "OWASP ASVS",
+        "url": "https://asvs.owasp.org/",
+        "description": "Requisitos verificáveis de segurança de aplicações."
+      },
+      {
+        "title": "OWASP Cheat Sheet Series",
+        "url": "https://cheatsheetseries.owasp.org/",
+        "description": "Orientações de controles de software."
+      },
+      {
+        "title": "OWASP SAMM",
+        "url": "https://owasp.org/projects/samm",
+        "description": "Modelo de maturidade para práticas de desenvolvimento seguro."
+      },
+      {
+        "title": "OWASP Threat Modeling",
+        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html",
+        "description": "Orientação para modelagem de ameaças e mitigação."
+      }
+    ],
+    "project": "Entregar modelo de ameaças com diagrama de confiança, requisitos e testes de controles, sem dados reais."
+  },
+  {
+    "id": "cti",
+    "icon": "🧠",
+    "title": "Cyber Threat Intelligence",
+    "desc": "Inteligência orientada a decisões e fontes confiáveis.",
+    "color": "#a68fff",
+    "steps": [
+      "Definir requisitos prioritários de inteligência (PIR)",
+      "Coletar fontes públicas autorizadas e avaliar confiabilidade",
+      "Organizar hipóteses, evidências e confiança analítica",
+      "Produzir boletim e recomendações defensivas; medir utilidade"
+    ],
+    "resources": [
+      {
+        "title": "MISP",
+        "url": "https://www.misp-project.org/documentation/",
+        "description": "Documentação de intercâmbio de inteligência."
+      },
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Base de conhecimento para mapear riscos e controles."
+      },
+      {
+        "title": "OASIS STIX/TAXII",
+        "url": "https://oasis-open.github.io/cti-documentation/",
+        "description": "Padrões de representação e intercâmbio de inteligência."
+      },
+      {
+        "title": "OpenCTI",
+        "url": "https://filigran.io/docs/opencti/",
+        "description": "Documentação de organização da inteligência."
+      }
+    ],
+    "project": "Boletim fictício com PIR, fontes, nível de confiança, impacto, controles e validade."
+  },
+  {
+    "id": "osint",
+    "icon": "🔎",
+    "title": "OSINT responsável",
+    "desc": "Dados abertos, verificação e pesquisa de interesse público.",
+    "color": "#4ce0ba",
+    "steps": [
+      "Definir finalidade legítima, escopo e limites de privacidade",
+      "Pesquisar dados públicos institucionais e registrar proveniência",
+      "Comparar fontes, datas, contexto e possíveis inconsistências",
+      "Documentar conclusões, incertezas e descarte de dados"
+    ],
+    "resources": [
+      {
+        "title": "ANPD",
+        "url": "https://www.gov.br/anpd/pt-br",
+        "description": "Orientações e normas de proteção de dados pessoais."
+      },
+      {
+        "title": "Dados Abertos do Brasil",
+        "url": "https://dados.gov.br/",
+        "description": "Pesquisa de dados públicos governamentais."
+      },
+      {
+        "title": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "description": "Dados geográficos abertos para análise de lugares e infraestrutura pública."
+      }
+    ],
+    "project": "Verificar a consistência de dois conjuntos de dados públicos agregados; não identificar pessoas, credenciais ou rotinas privadas."
+  },
+  {
+    "id": "cloud-security",
+    "icon": "☁️",
+    "title": "Cloud Security",
+    "desc": "Arquitetura, identidade e proteção de workloads.",
+    "color": "#55adff",
+    "steps": [
+      "Entender responsabilidade compartilhada, IAM e custos",
+      "Modelar redes, armazenamento, chaves e segmentação",
+      "Aplicar menor privilégio e logs em ambiente isolado",
+      "Validar requisitos e documentar remediação"
+    ],
+    "resources": [
+      {
+        "title": "AWS Well-Architected — Segurança",
+        "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/security.html",
+        "description": "Práticas de governança, identidade e proteção de workloads."
+      },
+      {
+        "title": "Google Cloud — Security pillar",
+        "url": "https://docs.cloud.google.com/architecture/framework/security",
+        "description": "Orientações de segurança, conformidade e privacidade."
+      },
+      {
+        "title": "Microsoft Security",
+        "url": "https://learn.microsoft.com/en-us/security/",
+        "description": "Guias e arquiteturas de segurança Microsoft."
+      }
+    ],
+    "project": "Plano de arquitetura fictícia com matriz de controles e custo estimado, sem provisionar recursos pagos."
+  },
+  {
+    "id": "biblioteca-livros",
+    "icon": "📚",
+    "title": "Biblioteca editorial",
+    "desc": "Leitura técnica legal, fichas e progressão.",
+    "color": "#ffbd69",
+    "steps": [
+      "Identificar lacunas de conhecimento",
+      "Escolher leitura por nível, idioma e objetivo",
+      "Resumir conceitos em notas originais",
+      "Produzir aplicação prática e registrar progresso"
+    ],
+    "resources": [
+      {
+        "title": "Open Data Structures",
+        "url": "https://opendatastructures.org/",
+        "description": "Pat Morin — estruturas de dados e algoritmos."
+      },
+      {
+        "title": "OpenStax",
+        "url": "https://openstax.org/",
+        "description": "Biblioteca educacional de livros digitais; confirmar licença e idioma por obra."
+      },
+      {
+        "title": "Pro Git",
+        "url": "https://git-scm.com/book/en/v2",
+        "description": "Livro de Scott Chacon e Ben Straub, segunda edição, sobre Git."
+      },
+      {
+        "title": "Python — Documentação oficial",
+        "url": "https://docs.python.org/3/",
+        "description": "Referência técnica e tutoriais para Python."
+      },
+      {
+        "title": "Security Engineering",
+        "url": "https://www.cl.cam.ac.uk/archive/rja14/book.html",
+        "description": "Ross Anderson — engenharia de segurança; conferir edição e condições por formato."
+      },
+      {
+        "title": "The Linux Command Line",
+        "url": "https://linuxcommand.org/tlcl.php",
+        "description": "William Shotts — linha de comando Linux."
+      },
+      {
+        "title": "Think Python (2ª edição)",
+        "url": "https://greenteapress.com/wp/think-python-2e",
+        "description": "Allen B. Downey — programação e pensamento computacional."
+      }
+    ],
+    "project": "Ficha de leitura com autor, edição, ISBN se comprovado, licença, objetivo e síntese própria."
+  },
+  {
+    "id": "purple-team",
+    "icon": "🟣",
+    "title": "Purple Team Lab",
+    "desc": "Validação defensiva, telemetria e mitigação.",
+    "color": "#cf7bff",
+    "steps": [
+      "Definir escopo e hipótese de controle",
+      "Criar telemetria fictícia e linha de base",
+      "Testar alertas e mitigação sem ações invasivas",
+      "Registrar evidências, lacunas e melhoria"
+    ],
+    "resources": [
+      {
+        "title": "MITRE ATT&CK",
+        "url": "https://attack.mitre.org/",
+        "description": "Taxonomia para alinhamento de controles defensivos."
+      },
+      {
+        "title": "NIST CSF",
+        "url": "https://www.nist.gov/cyberframework",
+        "description": "Organização de resultados de segurança."
+      },
+      {
+        "title": "Wireshark",
+        "url": "https://www.wireshark.org/docs/",
+        "description": "Análise de capturas de laboratório."
+      }
+    ],
+    "project": "Simular alertas sintéticos e avaliar falso positivo, cobertura e tempo de triagem."
+  },
+  {
+    "id": "prompts",
+    "icon": "🤖",
+    "title": "Prompt Engineering Library",
+    "desc": "Modelos originais para produtividade e revisão responsável.",
+    "color": "#36e4c8",
+    "steps": [
+      "Definir tarefa, dados permitidos e resultado",
+      "Especificar formato, critérios e fontes",
+      "Testar com dados sintéticos e revisão humana",
+      "Registrar falhas, limites e versão"
+    ],
+    "resources": [
+      {
+        "title": "NIST AI RMF",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "description": "Framework de gestão de riscos de IA."
+      }
+    ],
+    "project": "Criar prompt versionado com testes e critérios de aceitação."
+  },
+  {
+    "id": "academia",
+    "icon": "🎓",
+    "title": "Cyber Academy",
+    "desc": "Plano didático de 30, 60 e 90 dias.",
+    "color": "#f5b86c",
+    "steps": [
+      "Dias 1–30: fundamentos de computação, Linux, redes, Git e lógica",
+      "Dias 31–60: segurança, criptografia, logs, Python e aplicações",
+      "Dias 61–90: escolher especialização e produzir projeto didático",
+      "Avaliação: explicar decisões, demonstrar controles e registrar evidências"
+    ],
+    "resources": [
+      {
+        "title": "CS50x",
+        "url": "https://cs50.harvard.edu/x/",
+        "description": "Curso introdutório de computação; certificado e condições distintos."
+      },
+      {
+        "title": "NICE Framework",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+        "description": "Referência para competências e funções de cibersegurança."
+      },
+      {
+        "title": "Python — Documentação",
+        "url": "https://docs.python.org/3/",
+        "description": "Tutorial e referência de programação."
+      }
+    ],
+    "project": "Portfólio de três atividades: mapa de rede, relatório de logs sintéticos e projeto defensivo documentado."
+  },
+  {
+    "id": "dfir",
+    "icon": "🖥️",
+    "title": "DFIR & Resposta a Incidentes",
+    "desc": "Investigação, preservação e recuperação.",
+    "color": "#66b9ff",
+    "steps": [
+      "Definir escopo, autorização e cadeia de custódia",
+      "Preservar evidências fictícias e calcular integridade",
+      "Organizar linha do tempo e hipóteses",
+      "Relatar achados, incertezas, recuperação e recomendações"
+    ],
+    "resources": [
+      {
+        "title": "NIST CFTT",
+        "url": "https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt",
+        "description": "Programa de testes de ferramentas forenses."
+      },
+      {
+        "title": "Velociraptor",
+        "url": "https://docs.velociraptor.app/docs/overview/",
+        "description": "Visibilidade e resposta em endpoints autorizados."
+      },
+      {
+        "title": "Wireshark",
+        "url": "https://www.wireshark.org/docs/",
+        "description": "Documentação para análise de tráfego autorizado."
+      }
+    ],
+    "project": "Relatório de incidente fictício com linha do tempo e cadeia de custódia."
+  },
+  {
+    "id": "grc",
+    "icon": "🏛️",
+    "title": "GRC & Privacidade",
+    "desc": "Governança, riscos, conformidade e privacidade.",
+    "color": "#ffa967",
+    "steps": [
+      "Inventariar ativos, responsáveis e objetivos",
+      "Avaliar risco e definir critérios",
+      "Selecionar controles e evidências de conformidade",
+      "Reavaliar riscos residuais e elaborar plano"
+    ],
+    "resources": [
+      {
+        "title": "ANPD",
+        "url": "https://www.gov.br/anpd/pt-br",
+        "description": "Referências oficiais de proteção de dados no Brasil."
+      },
+      {
+        "title": "NIST CSF",
+        "url": "https://www.nist.gov/cyberframework",
+        "description": "Framework para governança e gestão de riscos de segurança."
+      }
+    ],
+    "project": "Matriz fictícia de riscos com tratamento, responsável, prazo e evidência; não constitui parecer legal."
+  },
+  {
+    "id": "networking",
+    "icon": "🌐",
+    "title": "Networking & Infrastructure",
+    "desc": "Protocolos, topologia e operação segura.",
+    "color": "#23b9f5",
+    "steps": [
+      "Modelo OSI/TCP-IP, endereçamento e DNS",
+      "Roteamento, segmentação e virtualização",
+      "Monitoramento de tráfego em rede própria",
+      "Documentar controles e disponibilidade"
+    ],
+    "resources": [
+      {
+        "title": "IANA",
+        "url": "https://www.iana.org/",
+        "description": "Registros oficiais de parâmetros e números da Internet."
+      },
+      {
+        "title": "RFC Editor",
+        "url": "https://www.rfc-editor.org/",
+        "description": "Especificações técnicas e padrões da Internet."
+      },
+      {
+        "title": "Wireshark",
+        "url": "https://www.wireshark.org/docs/",
+        "description": "Protocolos e inspeção de tráfego de laboratório."
+      }
+    ],
+    "project": "Diagrama de rede fictícia, tabela de endereçamento e checklist de isolamento."
+  },
+  {
+    "id": "criptografia",
+    "icon": "🔏",
+    "title": "Cryptography Hub",
+    "desc": "Conceitos, gestão de chaves e proteção de dados.",
+    "color": "#ab91ff",
+    "steps": [
+      "Identificar objetivos de confidencialidade, integridade e autenticidade",
+      "Diferenciar hash, criptografia, assinatura e certificados",
+      "Entender ciclo de vida de chaves e riscos de configuração",
+      "Validar uso de bibliotecas confiáveis com dados de teste"
+    ],
+    "resources": [
+      {
+        "title": "NIST Cryptography",
+        "url": "https://www.nist.gov/cryptography",
+        "description": "Pesquisa, padrões e orientação criptográfica."
+      },
+      {
+        "title": "RFC Editor",
+        "url": "https://www.rfc-editor.org/",
+        "description": "Especificações públicas de protocolos e formatos."
+      }
+    ],
+    "project": "Explicar integridade e cifragem em cenário didático usando bibliotecas padrão; não inventar algoritmos."
+  }
+]

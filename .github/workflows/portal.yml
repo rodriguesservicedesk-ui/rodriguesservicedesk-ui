@@ -1,0 +1,80 @@
+name: Cyber Hub portal
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      audit:
+        description: 'Run complete URL audit before deployment'
+        type: boolean
+        default: true
+  schedule:
+    - cron: '30 14 * * 1'
+
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cyber-hub-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Validate catalogue and portal
+        run: |
+          python3 scripts/test_portal.py
+          node --check portal/app.js
+      - name: Restore latest main audit if available
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          RUN=$(gh api "repos/$GH_REPO/actions/artifacts?name=portal-http-audit&per_page=100" --jq '[.artifacts[] | select(.expired == false and .workflow_run.head_branch == "main")] | sort_by(.created_at) | last | .workflow_run.id // empty')
+          if test -n "$RUN"; then
+            gh run download "$RUN" --repo "$GH_REPO" --name portal-http-audit --dir audit || echo 'Previous audit unavailable; use unverified status.'
+          fi
+      - name: Audit all indexed URLs (optional)
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
+        run: python3 scripts/audit_urls.py --out audit/results.json
+      - name: Build site
+        run: |
+          if test -f audit/results.json; then
+            python3 scripts/build_portal.py --out _site --audit audit/results.json
+          else
+            python3 scripts/build_portal.py --out _site
+          fi
+      - name: Save HTTP audit report
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portal-http-audit
+          path: audit/results.json
+          if-no-files-found: error
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
+        with:
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified static artifact
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e

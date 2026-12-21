@@ -1,0 +1,35 @@
+[
+  {
+    "title": "ISC2 One Million Certified in Cybersecurity",
+    "provider": "ISC2",
+    "url": "https://www.isc2.org/Landing/1MCC",
+    "type": "Código anteriormente emitido",
+    "expires": "2026-12-31",
+    "eligibility": "Quem possui código válido; não são novas inscrições.",
+    "verified": "2026-12-20",
+    "status": "condicional",
+    "cost": "Conferir exame e condições do código"
+  },
+  {
+    "title": "Fortinet Training",
+    "provider": "Fortinet",
+    "url": "https://www.fortinet.com/training/cybersecurity-professionals",
+    "type": "Aulas autoinstrucionais",
+    "expires": null,
+    "eligibility": "Consultar modalidade e requisitos",
+    "verified": "2026-12-20",
+    "status": "prazo não confirmado",
+    "cost": "Aulas autoinstrucionais gratuitas; exame separado"
+  },
+  {
+    "title": "Microsoft Learn",
+    "provider": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/credentials/",
+    "type": "Portal de credenciais",
+    "expires": null,
+    "eligibility": "Conferir requisitos por credencial",
+    "verified": "2026-12-20",
+    "status": "prazo não confirmado",
+    "cost": "Variável; exame separado"
+  }
+]

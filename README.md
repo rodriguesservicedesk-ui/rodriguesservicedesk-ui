@@ -10,6 +10,8 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 
 ## 🚀 Explore a central
 
+[🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [🎓 Academia 30/60/90](catalogo/academia.md) · [🔐 AppSec](catalogo/appsec.md) · [🧠 CTI](catalogo/cti.md) · [🔎 OSINT](catalogo/osint.md)
+
 | | |
 |---|---|
 | [![Blue Team](assets/blue-team.svg)](catalogo/blue-team.md) | [![AI Security](assets/ai-security.svg)](catalogo/ai-security.md) |
@@ -17,7 +19,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 
 [![Catálogo completo](assets/cyber-hub-cover.png)](catalogo/README.md)
 
-**3.151 endereços ativos distintos no índice · 12 módulos · 4 centrais especializadas**
+**3.176 URLs distintas no índice · 29 módulos e centrais**
 
 [🏷️ Índice por nível, idioma e custo](catalogo/indice-recursos.csv) · [📋 Qualidade dos links](catalogo/qualidade-links.md)
 

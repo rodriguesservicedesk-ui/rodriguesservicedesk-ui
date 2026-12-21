@@ -35,3 +35,24 @@ Escolha uma rota conforme seus objetivos. As sequências são recomendações pe
 - [roadmap.sh](https://roadmap.sh/) — mapas de estudo por tecnologia e função. · **Todos os níveis** · A confirmar · A confirmar
 
 Revisão editorial: 20/12/2026.
+
+## Trilhas especializadas
+
+| Carreira | Trilha | Evidência |
+|---|---|---|
+| 🔐 AppSec & DevSecOps | [Percurso](appsec.md) | Entregar modelo de ameaças com diagrama de confiança, requisitos e testes de controles, sem dados reais. |
+| 🧠 Cyber Threat Intelligence | [Percurso](cti.md) | Boletim fictício com PIR, fontes, nível de confiança, impacto, controles e validade. |
+| 🔎 OSINT responsável | [Percurso](osint.md) | Verificar a consistência de dois conjuntos de dados públicos agregados; não identificar pessoas, credenciais ou rotinas privadas. |
+| ☁️ Cloud Security | [Percurso](cloud-security.md) | Plano de arquitetura fictícia com matriz de controles e custo estimado, sem provisionar recursos pagos. |
+| 📚 Biblioteca editorial | [Percurso](biblioteca-livros.md) | Ficha de leitura com autor, edição, ISBN se comprovado, licença, objetivo e síntese própria. |
+| 🟣 Purple Team Lab | [Percurso](purple-team.md) | Simular alertas sintéticos e avaliar falso positivo, cobertura e tempo de triagem. |
+| 🤖 Prompt Engineering Library | [Percurso](prompts.md) | Criar prompt versionado com testes e critérios de aceitação. |
+| 🎓 Cyber Academy | [Percurso](academia.md) | Portfólio de três atividades: mapa de rede, relatório de logs sintéticos e projeto defensivo documentado. |
+| 🖥️ DFIR & Resposta a Incidentes | [Percurso](dfir.md) | Relatório de incidente fictício com linha do tempo e cadeia de custódia. |
+| 🏛️ GRC & Privacidade | [Percurso](grc.md) | Matriz fictícia de riscos com tratamento, responsável, prazo e evidência; não constitui parecer legal. |
+| 🌐 Networking & Infrastructure | [Percurso](networking.md) | Diagrama de rede fictícia, tabela de endereçamento e checklist de isolamento. |
+| 🔏 Cryptography Hub | [Percurso](criptografia.md) | Explicar integridade e cifragem em cenário didático usando bibliotecas padrão; não inventar algoritmos. |
+| QA e arquitetura | [Formação técnica](formacao-tecnica.md) · [AppSec](appsec.md) | Plano de testes e decisão arquitetural |
+| Suporte e infraestrutura | [Networking](networking.md) | Inventário, topologia, documentação de atendimento |
+| Dados e BI | [Dados e IA](dev-dados-ia.md) | Dashboard com dados abertos |
+| Docência | [Academia](academia.md) · [Prompts](prompts.md) | Aula, rubrica e avaliação |

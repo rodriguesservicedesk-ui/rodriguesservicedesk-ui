@@ -15,3 +15,10 @@
 [Execução original do verificador](https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/actions/runs/50688677646) registrou 3.392 ocorrências, 3.289 únicas, 3.051 sucessos, 302 erros, 19 timeouts e 20 exclusões; os contadores podem se sobrepor. Foram identificados 95 HTTP 404 e 1 HTTP 410. Os destinos que retornaram 404/410 foram reconsultados por ferramenta de pesquisa, com limitações; estão no histórico em vez de serem considerados definitivamente extintos. Seis destinos foram substituídos por páginas oficiais localizadas; uma página de vídeo apareceu na busca apesar do 404 e permanece sinalizada. 225 URLs ativas apresentam alertas ou resultados conflitantes da auditoria original; 403, 429, timeout e falhas de conexão não significam indisponibilidade definitiva. O estado "sem erro reportado" refere-se estritamente à auditoria-base e não é uma garantia de disponibilidade, especialmente para conteúdo dinâmico.
 
 A automação de verificação permanece semanal e somente gera relatórios. Uma nova execução após a atualização é necessária para validar o estado final dos links. Use o CSV para filtrar e priorizar revisões. Nenhum teste ou atividade fora de ambientes autorizados é recomendado.
+
+## Hub 4.0 — 20/12/2026
+
+- 3176 URLs distintas; 1532 idiomas e 939 custos literalmente a confirmar (existem ainda evidências provisórias). Não atribuir gratuidade/origem linguística automaticamente.
+- [Lote individual 02](validacao-individual-lote-02.md) e [evidências v4](evidencias-v4.json).
+- A auditoria nº 3 ocorreu antes da mesclagem nº 2. Resultados de erro foram marcados como inconclusivos ou sujeitos a confirmação; ausência de erro não comprova disponibilidade.
+- O portal gera resultados e filtros a partir do CSV; a rotina de auditoria HTTP registra data por URL. Respostas 2xx não comprovam conteúdo, licença, custo ou segurança; 403, 429 e timeout são inconclusivos.

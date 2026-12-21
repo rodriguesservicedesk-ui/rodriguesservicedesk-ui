@@ -43,3 +43,13 @@ Acompanhe ofertas de capacitação sem confundir **curso gratuito**, **exame gra
 - Nunca compartilhar senhas, códigos pessoais ou comprovantes sensíveis no catálogo público.
 
 [📚 Ver academia completa](formacao.md)
+
+## Controle editorial de oportunidades
+
+| Provedor | Tipo | Prazo | Elegibilidade | Verificação |
+|---|---|---|---|---|
+| ISC2 1MCC | Código anteriormente emitido; não é nova oferta | 31/12/2026 (prazo informado) | Apenas quem possui código válido; conferir condições oficiais | 20/12/2026 |
+| Fortinet Training | Conteúdo autoinstrucional | Sem prazo específico confirmado | Consultar a modalidade e eventual custo de exame | 20/12/2026 |
+| Microsoft Learn | Trilhas e credenciais | Não confirmado | Confirmar na página oficial de cada oferta | 20/12/2026 |
+
+[📅 Registro estruturado de oportunidades](oportunidades.json). Não anunciar códigos individuais nem ofertas expiradas como válidas.
