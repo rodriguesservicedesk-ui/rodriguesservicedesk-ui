@@ -483,5 +483,160 @@
     "date": "2026-12-21",
     "source": "https://www.adobe.com/br/products/xd.html",
     "scope": "Página oficial informa manutenção; não confirma aquisição, preço ou acesso atual ao produto."
+  },
+  "https://adventofcode.com": {
+    "date": "2026-12-21",
+    "source": "https://adventofcode.com/2026/about",
+    "scope": "Página oficial descreve desafios de vários níveis e suporte voluntário."
+  },
+  "https://www.beyondtrust.com/podcast": {
+    "date": "2026-12-21",
+    "source": "https://www.beyondtrust.com/podcast",
+    "scope": "Portal BeyondTrust apresenta episódios e player; não confundir com seus produtos comerciais."
+  },
+  "https://animate.style": {
+    "date": "2026-12-21",
+    "source": "https://animate.style/",
+    "scope": "Documentação declara licença Hippocratic 2.1."
+  },
+  "https://animista.net": {
+    "date": "2026-12-21",
+    "source": "https://animista.net/",
+    "scope": "Página declara licença FreeBSD para animações geradas, inclusive uso comercial."
+  },
+  "https://apexcharts.com": {
+    "date": "2026-12-21",
+    "source": "https://apexcharts.com/license/",
+    "scope": "Licenciamento oficial distingue elegibilidade Community, licença comercial e OEM; não é gratuito universalmente."
+  },
+  "https://apisecurity.io": {
+    "date": "2026-12-21",
+    "source": "https://apisecurity.io/",
+    "scope": "Página disponibiliza notícias de API e formulário de assinatura; ferramentas e condições separadas."
+  },
+  "https://www.apisec.ai/blog/what-is-owasp-api-security-top-10": {
+    "date": "2026-12-21",
+    "source": "https://www.apisec.ai/blog/what-is-owasp-api-security-top-10",
+    "scope": "Artigo de 2021; consultar edição atual OWASP para complementar."
+  },
+  "https://www.appsecengineer.com/blog/guide-to-becoming-an-application-security-engineer": {
+    "date": "2026-12-21",
+    "source": "https://www.appsecengineer.com/blog/guide-to-becoming-an-application-security-engineer",
+    "scope": "Guia de carreira AppSec publicado em 2022; página legível."
+  },
+  "https://archlinux.org": {
+    "date": "2026-12-21",
+    "source": "https://archlinux.org/download/",
+    "scope": "Página oficial de download disponibiliza ISO e espelhos."
+  },
+  "https://www.arduino.cc": {
+    "date": "2026-12-21",
+    "source": "https://www.arduino.cc/",
+    "scope": "Portal apresenta placas, kits e software; preço depende do produto."
+  },
+  "https://atom.io": {
+    "date": "2026-12-21",
+    "source": "https://blog.github.com/news-insights/product-news/sunsetting-atom/",
+    "scope": "Domínio atom.io redireciona a anúncio de encerramento em 15/12/2022; preservar referência histórica."
+  },
+  "https://attackdefense.com": {
+    "date": "2026-12-21",
+    "source": "https://ine.com/dive",
+    "scope": "Redirecionamento para INE Skill Dive, que informa sucessão da Pentester Academy; ofertas e custos do serviço legado não confirmados."
+  },
+  "https://balta.io": {
+    "date": "2026-12-21",
+    "source": "https://balta.io/",
+    "scope": "FAQ declara cursos gratuitos com certificado e oferta premium anual."
+  },
+  "https://baseline.is/tools/css-photo-filters": {
+    "date": "2026-12-21",
+    "source": "https://baseline.is/tools/css-photo-filters",
+    "scope": "Página apresenta filtros e CSS para cópia; não implica licença irrestrita."
+  },
+  "https://www.barebones.com/products/bbedit": {
+    "date": "2026-12-21",
+    "source": "https://www.barebones.com/products/bbedit/",
+    "scope": "Página oficial informa avaliação e permanência em modo gratuito com recursos exclusivos pagos."
+  },
+  "https://www.beekeeperstudio.io": {
+    "date": "2026-12-21",
+    "source": "https://www.beekeeperstudio.io/pricing/",
+    "scope": "Página de preços informa avaliação gratuita e recursos pagos."
+  },
+  "https://befonts.com": {
+    "date": "2026-12-21",
+    "source": "https://befonts.com/",
+    "scope": "Banco disponibiliza fontes, licenças variam por arquivo."
+  },
+  "https://www.bestcssbuttongenerator.com": {
+    "date": "2026-12-21",
+    "source": "https://www.bestcssbuttongenerator.com/",
+    "scope": "Página declara ferramenta gratuita de CSS."
+  },
+  "https://bestwebsite.gallery": {
+    "date": "2026-12-21",
+    "source": "https://bestwebsite.gallery/",
+    "scope": "Galeria e busca acessíveis; direitos das imagens e sites externos independentes."
+  },
+  "https://blackarch.org": {
+    "date": "2026-12-21",
+    "source": "https://www.blackarch.org/",
+    "scope": "Página oficial disponibiliza seção de downloads; uso exclusivamente autorizado."
+  },
+  "https://www.bleepingcomputer.com": {
+    "date": "2026-12-21",
+    "source": "https://www.bleepingcomputer.com/",
+    "scope": "Página de notícias consultada apesar de registro HTTP 403 anterior."
+  },
+  "https://getbootstrap.com/": {
+    "date": "2026-12-21",
+    "source": "https://getbootstrap.com/",
+    "scope": "Site canônico declara licenças de código e documentação; www redireciona ao endereço principal. URL anterior: https://www.getbootstrap.com"
+  },
+  "https://icons.getbootstrap.com": {
+    "date": "2026-12-21",
+    "source": "https://icons.getbootstrap.com/",
+    "scope": "Página oficial declara biblioteca gratuita e open source."
+  },
+  "https://brackets.io/": {
+    "date": "2026-12-21",
+    "source": "https://brackets.io/",
+    "scope": "Página oficial recomenda Phoenix Code; preservar Brackets como referência legada. URL anterior: http://brackets.io"
+  },
+  "https://www.cisa.gov/known-exploited-vulnerabilities-catalog": {
+    "date": "2026-12-21",
+    "source": "https://github.com/cisagov/kev-data/blob/develop/README.md",
+    "scope": "Repositório cisagov/kev-data confirma fonte canônica e sincronização; portal principal inacessível na consulta externa."
+  },
+  "https://gist.github.com": {
+    "date": "2026-12-21",
+    "source": "https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists",
+    "scope": "Documentação descreve Gists públicos e secretos; segredo não é privacidade."
+  },
+  "https://pages.github.com": {
+    "date": "2026-12-21",
+    "source": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+    "scope": "Documentação oficial confirma condições; verificar limites de uso."
+  },
+  "https://www.kali.org": {
+    "date": "2026-12-21",
+    "source": "https://www.kali.org/docs/introduction/what-is-kali-linux/",
+    "scope": "Documentação oficial declara distribuição livremente disponível."
+  },
+  "https://labex.io/linuxjourney": {
+    "date": "2026-12-21",
+    "source": "https://labex.io/linuxjourney",
+    "scope": "Página de destino confirma continuidade oficial e gratuita do projeto no LabEx. URL anterior: https://linuxjourney.com"
+  },
+  "https://www.parrotsec.org": {
+    "date": "2026-12-21",
+    "source": "https://www.parrotsec.org/",
+    "scope": "Página oficial de distribuição e descarga; versão de serviço/treinamento separada."
+  },
+  "https://www.sans.org": {
+    "date": "2026-12-21",
+    "source": "https://www.sans.org/",
+    "scope": "Portal apresenta área de recursos gratuitos e treinamentos; não inclui exames automaticamente."
   }
 }

@@ -12,9 +12,9 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## ⏰ Geradores de CSS
 
-- [Animista](https://animista.net) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · A confirmar · A confirmar
+- [Animista](https://animista.net) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · Inglês (interface consultada) · Gratuito (animações geradas; licença FreeBSD)
 - [BennettFeely](https://bennettfeely.com/clippy) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [Best CSS Button Generator](https://www.bestcssbuttongenerator.com) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · A confirmar · A confirmar
+- [Best CSS Button Generator](https://www.bestcssbuttongenerator.com) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · Inglês (interface consultada) · Gratuito (gerador online anunciado)
 - [Fancy Border-Radius](https://9elements.github.io/fancy-border-radius) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [HTML CSS JS Generator](https://html-css-js.com/css/generator) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · A confirmar · A confirmar
 - [Neumorphism](https://neumorphism.io) — Recurso para criar e aperfeiçoar estilos de interfaces web. · **Todos os níveis** · A confirmar · A confirmar
@@ -30,7 +30,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 🎆 Sites de icones
 
-- [Bootstrap icons](https://icons.getbootstrap.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Bootstrap icons](https://icons.getbootstrap.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (documentação consultada) · Gratuito (biblioteca aberta de ícones)
 - [Eva Icons](https://akveo.github.io/eva-icons) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · Acesso público ao material (indício; licença/preço a confirmar)
 - [Feather Icons](https://feathericons.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Flaticon](https://www.flaticon.com/br) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
@@ -67,7 +67,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [1001 fonts](https://www.1001fonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Abstract fonts](https://www.abstractfonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Adobe Fonts](https://fonts.adobe.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Befonts](https://befonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
+- [Befonts](https://befonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (catálogo consultado) · Gratuito (download anunciado; conferir licença individual)
 - [Dafont](https://www.dafont.com/pt) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
 - [Fontget](https://www.fontget.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Fonts space](https://www.fontspace.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
@@ -78,7 +78,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 🎨 Sites para desenvolvedor front-end
 
-- [Baseline CSS Filters](https://baseline.is/tools/css-photo-filters) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Baseline CSS Filters](https://baseline.is/tools/css-photo-filters) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (ferramenta consultada) · Acesso público (ferramenta e exemplos CSS)
 - [Couleur](https://couleur.io) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Meta Tags](https://metatags.io) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Naevner](https://naevner.com) — Recurso para sites para desenvolvedor front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
@@ -464,7 +464,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 🖌 Design Front-end
 
 - [Adobe XD](https://www.adobe.com/br/products/xd.html) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [Bootstrap](https://www.getbootstrap.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
+- [Bootstrap](https://getbootstrap.com/) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · Inglês (documentação consultada) · Código aberto (MIT; documentação CC BY 3.0)
 - [BuildBootstrap](https://buildbootstrap.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Bulma CSS](https://bulma.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Canva](https://www.canva.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403

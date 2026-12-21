@@ -263,7 +263,7 @@ Linguagens, sistemas, redes e infraestrutura: organize sua prática por competê
 - [Linux Handbook](https://linuxhandbook.com) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
 - [Linux Hint](https://linuxhint.com) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
 - [Linux internals](https://www.youtube.com/playlist?list=PLX1h5Ah4_XcfL2NCX9Tw4Hm9RcHhC14vs) — Material de estudo sobre Linux. · **Inicial** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Linux Journey](https://linuxjourney.com) — Material de estudo sobre Linux. · **Inicial** · A confirmar · A confirmar
+- [Linux Journey](https://labex.io/linuxjourney) — Material de estudo sobre Linux. · **Inicial** · Inglês (conteúdo consultado) · Gratuito (trilha Linux Journey; demais planos LabEx à parte)
 - [Linux Masterclass Course - A Complete Tutorial From Beginner To Advanced](https://www.youtube.com/playlist?list=PL2kSRH_DmWVZp_cu6MMPWkgYh7GZVFS6i) — Material de estudo sobre Linux. · **Avançado** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [Linux Online Training](https://www.youtube.com/playlist?list=PLWPirh4EWFpGsim4cuJrh9w6-yfuC9XqI) — Material de estudo sobre Linux. · **Inicial** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [Linux Operating System - Crash Course for Beginners](https://www.youtube.com/watch?v=ROjZy1WbCIA) — Material de estudo sobre Linux. · **Inicial** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)

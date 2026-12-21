@@ -84,7 +84,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [401 Access Denied](https://delinea.com/events/podcasts) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Absolute AppSec](https://absoluteappsec.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Adopting Zero Trust](https://open.spotify.com/show/5hrfiDWuthYUQwj7wyIMzI) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
-- [Adventures of Alice and Bob](https://www.beyondtrust.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
+- [Adventures of Alice and Bob](https://www.beyondtrust.com/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (episódios e página consultados) · Acesso público (listagem e player de episódios)
 - [BarCode Cybersecurity Podcast](https://thebarcodepodcast.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Breaking Down Security](https://www.brakeingsecurity.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Click Here](https://therecord.media/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
@@ -202,7 +202,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 ## 📃 Newsletters de cibersegurança
 
 - [AdvisoryWeek](https://advisoryweek.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
-- [API Security Newsletter](https://apisecurity.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
+- [API Security Newsletter](https://apisecurity.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página e artigos consultados) · Acesso público (artigos; cadastro para newsletter)
 - [AWS Security Digest](https://awssecuritydigest.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Blockchain Threat Intelligence](https://newsletter.blockthreat.io) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [CyberSecNewsWeekly](https://buttondown.email/CybersecNewsWeekly) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
@@ -227,7 +227,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 ## 📰 Sites de notícias de cibersegurança
 
 - [All InfoSec News](https://allinfosecnews.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [BleepingComputer](https://www.bleepingcomputer.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [BleepingComputer](https://www.bleepingcomputer.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · Inglês (notícias consultadas) · Acesso público (notícias; outras condições variáveis)
 - [Comodo News](https://blog.comodo.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [CSO Online](https://www.csoonline.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [CVE Trends](https://cvetrends.com) — Recurso para sites de notícias de cibersegurança; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar

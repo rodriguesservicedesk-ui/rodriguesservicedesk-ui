@@ -111,3 +111,13 @@ URLs originais preservadas como texto para revisão; não são recomendações a
 - https://www.practicepython.org → https://practicepython.org/ — Página contém catálogo e soluções acessíveis em inglês; domínio www redireciona ao canônico.
 - https://learn.microsoft.com/en-us/training/modules/intro-to-python → https://learn.microsoft.com/en-us/training/modules/write-first-python-code/ — URL antiga redireciona ao catálogo genérico; módulo introdutório oficial substitui o recurso descontinuado; FAQ oficial confirma gratuidade do treinamento.
 - https://owasp.org/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf → https://owasp.github.io/www-project-web-security-testing-guide/assets/archive/OWASP_Testing_Guide_v4.pdf — Redirecionamento confirmado para PDF da edição v4; corrige rótulo anterior V10.
+
+
+## 21/12/2026 — destinos e referências do lote 05
+
+- APIsec OWASP API Security Top 10: A Deep Dive: `https://www.apisec.ai/blog/what-is-owasp-api-security-top-10` → [fonte consultada](https://www.apisec.ai/blog/what-is-owasp-api-security-top-10). Artigo de 2021; consultar edição atual OWASP para complementar.
+- Atom: `https://atom.io` → [fonte consultada](https://blog.github.com/news-insights/product-news/sunsetting-atom/). Domínio atom.io redireciona a anúncio de encerramento em 15/12/2022; preservar referência histórica.
+- Attack-Defense: `https://attackdefense.com` → [fonte consultada](https://ine.com/dive). Redirecionamento para INE Skill Dive, que informa sucessão da Pentester Academy; ofertas e custos do serviço legado não confirmados.
+- Bootstrap: `https://www.getbootstrap.com` → [fonte consultada](https://getbootstrap.com/). Site canônico declara licenças de código e documentação; www redireciona ao endereço principal.
+- Brackets: `http://brackets.io` → [fonte consultada](https://brackets.io/). Página oficial recomenda Phoenix Code; preservar Brackets como referência legada.
+- Linux Journey: `https://linuxjourney.com` → [fonte consultada](https://labex.io/linuxjourney). Página de destino confirma continuidade oficial e gratuita do projeto no LabEx.
