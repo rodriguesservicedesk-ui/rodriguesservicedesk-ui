@@ -1,0 +1,11 @@
+# Default ownership
+* @rodriguesservicedesk-ui
+
+# Security-sensitive automation
+/.github/workflows/ @rodriguesservicedesk-ui
+/scripts/ @rodriguesservicedesk-ui
+/SECURITY.md @rodriguesservicedesk-ui
+
+# Published portal and curated catalogue
+/portal/ @rodriguesservicedesk-ui
+/catalogo/ @rodriguesservicedesk-ui

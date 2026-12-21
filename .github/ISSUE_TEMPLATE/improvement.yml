@@ -1,0 +1,33 @@
+name: Propor melhoria
+description: Sugira uma melhoria de conteúdo, portal, documentação ou automação.
+title: "[Melhoria] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propostas permanecem propostas até revisão e aprovação. Não inclua dados pessoais, credenciais ou material privado.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou oportunidade
+      description: Explique o contexto e quem seria beneficiado.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Descreva a mudança desejada de forma objetiva.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Fontes e evidências
+      description: Inclua documentação oficial ou referências verificáveis quando aplicável.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Riscos, privacidade e licenças
+      description: Informe limitações ou cuidados relevantes.

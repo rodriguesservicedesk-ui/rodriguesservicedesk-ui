@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Relatório de segurança
+    url: https://github.com/rodriguesservicedesk-ui/rodriguesservicedesk-ui/security/policy
+    about: Use a política de segurança. Não publique vulnerabilidades ou dados sensíveis em issues.
