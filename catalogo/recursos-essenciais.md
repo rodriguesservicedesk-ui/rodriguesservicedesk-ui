@@ -193,7 +193,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [Free Money CTF](https://bugbase.in) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · Gratuito/aberto (indício; ver termos)
 - [Google CTF](https://lnkd.in/e46drbz8) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Hackaflag BR](https://hackaflag.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar · ⚠️ Auditoria: 403
-- [Hacker 101](https://www.hackerone.com/hackers/hacker101) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [Hacker 101](https://www.hackerone.com/hackers/hacker101) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (página consultada) · Gratuito (treinamento e desafios em ambiente autorizado)
 - [Hacker Security](https://lnkd.in/ex7R-C-e) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Hacking-Lab](https://hacking-lab.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Hacksplaining](https://lnkd.in/eAB5CSTA) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
