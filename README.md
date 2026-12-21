@@ -8,7 +8,7 @@
 
 **Segurança da informação | Desenvolvimento | IA | Educação tecnológica**
 
-[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · [📚 Explorar catálogo](catalogo/README.md) · [🗺️ Certificações](catalogo/roadmap-certificacoes.md)
+[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · [📚 Explorar catálogo](catalogo/README.md) · [🗺️ Certificações](catalogo/roadmap-certificacoes.md) · [📘 Diretrizes](DIRETRIZES.md) · [🏗️ Arquitetura](ARQUITETURA.md)
 
 Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segurança da Informação e atuação em educação tecnológica. Conecto pesquisa, automação, desenvolvimento seguro e aprendizagem aplicada a problemas reais.
 
@@ -27,7 +27,7 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 
 ### Comece por aqui
 
-[🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [📚 Catálogo completo](catalogo/README.md) · [🎓 Academia 30/60/90](catalogo/academia.md) · [🧪 Laboratórios e modelos](catalogo/laboratorios.md) · [📋 Glossário](catalogo/glossario.md)
+[🌐 Portal pesquisável](https://rodriguesservicedesk-ui.github.io/rodriguesservicedesk-ui/) · [📚 Catálogo completo](catalogo/README.md) · [🎓 Academia 30/60/90](catalogo/academia.md) · [🧪 Laboratórios e modelos](catalogo/laboratorios.md) · [📘 Diretrizes](DIRETRIZES.md) · [🛡️ Segurança](SECURITY.md)
 
 | | |
 |---|---|

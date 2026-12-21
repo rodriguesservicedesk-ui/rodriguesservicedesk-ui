@@ -2,7 +2,7 @@
 
 # Felipe Rodrigues · Cyber Intelligence Hub
 
-[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md)
+[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · [📘 Project standards](DIRETRIZES.md) · [🏗️ Architecture](ARQUITETURA.md)
 
 Cybersecurity, software development, AI and technology education. I connect ongoing study, defensive security, automation and practical learning.
 

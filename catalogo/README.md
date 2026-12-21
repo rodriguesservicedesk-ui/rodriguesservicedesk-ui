@@ -4,7 +4,7 @@
 
 **Seu ponto de partida para aprender, pesquisar, construir e defender.**
 
-[🏠 Perfil](../README.md) · [🇺🇸 English](../README.en.md) · [🗺️ Certificações](roadmap-certificacoes.md) · [📋 Como contribuir](../CONTRIBUTING.md) · [📅 Atualizações](../CHANGELOG.md)
+[🏠 Perfil](../README.md) · [🇺🇸 English](../README.en.md) · [🗺️ Certificações](roadmap-certificacoes.md) · [📘 Diretrizes](../DIRETRIZES.md) · [🏗️ Arquitetura](../ARQUITETURA.md) · [📅 Atualizações](../CHANGELOG.md)
 
 ## 🌐 Explore o Hub 5.2
 
