@@ -6,6 +6,7 @@
 - Capa SVG original, mapa de capacidades, gates proporcionais e modelo de dossiê integrados ao perfil, catálogo, portal, roadmaps e laboratórios.
 - A pesquisa comparativa permaneceu somente na auditoria interna; nenhum perfil ou repositório externo foi promovido na central pública.
 - Inventário-base preservado em 3.176 URLs distintas; a central reorganiza referências oficiais já auditadas sem inflar a contagem.
+- Grade de capas corrigida no perfil e no catálogo: todas as linhas agora usam dois cartões visuais clicáveis, sem frases soltas ocupando células de capa.
 
 ## 2026-12-21 — Governança, arquitetura e organização canônica
 

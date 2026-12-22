@@ -49,9 +49,8 @@ Graduado em Análise e Desenvolvimento de Sistemas, com especialização em Segu
 | [![AppSec por progressão](assets/hub-appsec-progressao.svg)](catalogo/appsec-progressao.md) | [![Adversary Awareness](assets/hub-adversary-awareness.svg)](catalogo/adversary-awareness.md) |
 | [![Segurança de APIs](assets/hub-api-security.svg)](catalogo/api-security.md) | [![Mobile Security](assets/hub-mobile-security.svg)](catalogo/mobile-security.md) |
 | [![Palestras e Conferências](assets/hub-palestras-conferencias.svg)](catalogo/palestras-conferencias.md) | [![Mapa de Funções em Cyber](assets/hub-mapa-funcoes-cyber.svg)](catalogo/mapa-funcoes-cyber.md) |
-| [![Pesquisa Responsável](assets/hub-pesquisa-responsavel.svg)](catalogo/pesquisa-responsavel.md) | **5 novas centrais com modelos reutilizáveis** |
-| [![Estante Técnica Responsável](assets/hub-estante-tecnica.svg)](catalogo/estante-tecnica.md) | **11 áreas, progresso e fontes legais** |
-| [![Engenharia AppSec na Prática](assets/hub-engenharia-appsec.svg)](catalogo/engenharia-appsec.md) | **Código, ameaças, esteira, cultura e maturidade** |
+| [![Pesquisa Responsável](assets/hub-pesquisa-responsavel.svg)](catalogo/pesquisa-responsavel.md) | [![Estante Técnica Responsável](assets/hub-estante-tecnica.svg)](catalogo/estante-tecnica.md) |
+| [![AppSec & DevSecOps](assets/hub-appsec.svg)](catalogo/appsec.md) | [![Engenharia AppSec na Prática](assets/hub-engenharia-appsec.svg)](catalogo/engenharia-appsec.md) |
 
 [🏷️ Índice por nível, idioma e custo](catalogo/indice-recursos.csv) · [📋 Qualidade dos links](catalogo/qualidade-links.md) · [📅 Histórico de atualizações](CHANGELOG.md)
 

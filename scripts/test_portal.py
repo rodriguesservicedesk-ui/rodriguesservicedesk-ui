@@ -63,4 +63,13 @@ class TestPortal(unittest.TestCase):
             for href in re.findall(r"\[[^]]+\]\(([^)]+)\)",text):
                 if "://" not in href and not href.startswith("#"):
                     self.assertTrue((page.parent/href).resolve().exists(),f"Broken local link in {page.name}: {href}")
+    def test_cover_grids_use_two_visual_cards_per_row(self):
+        for path in (ROOT/"README.md",ROOT/"catalogo"/"README.md"):
+            text=path.read_text(encoding="utf-8")
+            rows=[line for line in text.splitlines() if line.startswith("|") and "hub-" in line]
+            self.assertTrue(rows,f"Cover grid not found in {path}")
+            self.assertTrue(all(row.count("![")==2 for row in rows),f"Text-only cell in cover grid: {path}")
+            self.assertNotIn("5 novas centrais com modelos reutilizáveis",text)
+            self.assertNotIn("11 áreas, progresso e fontes legais",text)
+            self.assertNotIn("Código, ameaças, esteira, cultura e maturidade**",text)
 if __name__=="__main__":unittest.main()

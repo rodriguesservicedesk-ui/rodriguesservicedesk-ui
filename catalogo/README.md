@@ -43,9 +43,8 @@ Cada central nova combina capa exclusiva, fluxo prático, referências seleciona
 | [![AppSec por progressão](../assets/hub-appsec-progressao.svg)](appsec-progressao.md) | [![Adversary Awareness](../assets/hub-adversary-awareness.svg)](adversary-awareness.md) |
 | [![Segurança de APIs](../assets/hub-api-security.svg)](api-security.md) | [![Mobile Security](../assets/hub-mobile-security.svg)](mobile-security.md) |
 | [![Palestras e Conferências](../assets/hub-palestras-conferencias.svg)](palestras-conferencias.md) | [![Mapa de Funções em Cyber](../assets/hub-mapa-funcoes-cyber.svg)](mapa-funcoes-cyber.md) |
-| [![Pesquisa Responsável](../assets/hub-pesquisa-responsavel.svg)](pesquisa-responsavel.md) | **Fluxos, evidências e modelos reutilizáveis** |
-| [![Estante Técnica Responsável](../assets/hub-estante-tecnica.svg)](estante-tecnica.md) | **11 áreas, estados de leitura e fontes legais** |
-| [![Engenharia AppSec na Prática](../assets/hub-engenharia-appsec.svg)](engenharia-appsec.md) | **Código, ameaças, esteira, cultura e maturidade** |
+| [![Pesquisa Responsável](../assets/hub-pesquisa-responsavel.svg)](pesquisa-responsavel.md) | [![Estante Técnica Responsável](../assets/hub-estante-tecnica.svg)](estante-tecnica.md) |
+| [![AppSec & DevSecOps](../assets/hub-appsec.svg)](appsec.md) | [![Engenharia AppSec na Prática](../assets/hub-engenharia-appsec.svg)](engenharia-appsec.md) |
 
 ## 📚 Biblioteca de recursos
 
