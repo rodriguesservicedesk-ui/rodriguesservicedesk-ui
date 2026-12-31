@@ -518,6 +518,12 @@
       "classification": "HTTP 403: acesso/limite de consulta; recurso preservado e inconclusivo",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Revisão necessária: produto em modo de manutenção; documentação acessível"
+    },
+    "editorialReview": {
+      "date": "2026-12-31",
+      "source": "https://helpx.adobe.com/br/xd/desktop/introduction/faq.html",
+      "scope": "Atualização editorial baseada na FAQ oficial; não confirma aquisição, preço ou acesso atual.",
+      "finding": "Adobe XD em modo de manutenção; sem desenvolvimento contínuo ou novos recursos, com suporte a clientes e correções de segurança/privacidade."
     }
   },
   "https://adventofcode.com": {
@@ -1578,6 +1584,12 @@
       "classification": "HTTP 403: acesso/limite de consulta; recurso preservado e inconclusivo",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: 403 (requer confirmação individual)"
+    },
+    "editorialReview": {
+      "date": "2026-12-31",
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+      "scope": "Atualização editorial baseada na página oficial; condições locais podem variar.",
+      "finding": "CCNA 200-301 v1.1 disponível até 02/02/2027 e v2.0 a partir de 03/02/2027; US$300; idiomas inglês para v1.1 e inglês/japonês para v2.0."
     }
   },
   "https://certiprof.com/pages/business-intelligence-foundation-professional-certification-bifpc": {
