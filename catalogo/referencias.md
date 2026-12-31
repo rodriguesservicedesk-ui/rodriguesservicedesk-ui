@@ -34,7 +34,7 @@ Recursos organizados para aprender, construir e defender. Consulte o destino par
 - [Burp Suite](https://portswigger.net/burp) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · Inglês (página oficial consultada) · Freemium (Community gratuita; edições comerciais separadas)
 - [HackTheBox](https://www.hackthebox.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
 - [OWASP Juice Shop](https://owasp.org/www-project-juice-shop) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
-- [PicoCTF](https://picoctf.org) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
+- [CyLab Security Academy — plataforma (legado picoCTF)](https://learn.cylabacademy.org/) — Acesso à plataforma educacional CyLab Security Academy, sucessora do picoCTF; usar somente atividades e ambientes autorizados. · **Intermediário** · Inglês (portal consultado) · Gratuito (plataforma anunciada pela CMU; conta pode ser necessária) · Revisão 30/12/2026 (lote 12).
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
 - [TryHackMe](https://tryhackme.com) — Portal ou material técnico para consultar conteúdo, requisitos e opções de aprendizagem. · **Intermediário** · A confirmar · A confirmar
 

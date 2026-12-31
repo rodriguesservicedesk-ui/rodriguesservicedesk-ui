@@ -116,7 +116,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Smashing Security](https://www.smashingsecurity.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Task Force 7 Cyber Security Radio](https://www.tf7radio.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [The Cyber Ranch Podcast](https://hackervalley.com/cyberranch) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
-- [The Cyberlaw Podcast](https://www.lawfareblog.com/topic/cyberlaw-podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar · ⚠️ Auditoria: 403
+- [The Cyberlaw Podcast — acervo na Lawfare](https://www.lawfaremedia.org/podcasts-multimedia/podcast/cyberlaw-podcast) — Acervo do Cyberlaw Podcast na Lawfare; acesso automatizado pode ser restrito e continuidade atual da série não foi confirmada. · **Todos os níveis** · Inglês (título) · A confirmar · Revisão 30/12/2026 (lote 12).
 - [The Hacker Chronicles Podcast](https://www.tenable.com/podcast/hacker-chronicles) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
 - [The Hacker Mind](https://thehackermind.com) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar
 - [The Shared Security Show](https://sharedsecurity.net) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Inglês (título) · A confirmar

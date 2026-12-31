@@ -1,13 +1,41 @@
-import csv, json, re, ssl, tempfile, unittest
+import csv, datetime, json, re, ssl, tempfile, unittest
 from unittest.mock import Mock, patch
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 from pathlib import Path
 from build_portal import build, ROOT, safe_url, review_flags
 from audit_urls import classify, public_url
-from curate_urls import metadata, target, PinnedHTTP, HostGate, observe
+from curate_urls import metadata, target, PinnedHTTP, HostGate, observe, audit_order, retry_deadline, restore_limits
 
 class TestPortal(unittest.TestCase):
+    def test_cooldown_survives_audit_runs_and_expires(self):
+        observed=datetime.datetime(2026,1,1,tzinfo=datetime.timezone.utc)
+        url="https://example.com/limited"
+        previous={"results":{url:{"code":429,"date":observed.isoformat(),"retryAfter":"120"}}}
+        gate=HostGate(min_interval=0)
+        restore_limits(gate,previous,[url],observed+datetime.timedelta(seconds=30))
+        with patch("curate_urls.target") as dns:
+            result=observe(url,gate)
+        dns.assert_not_called()
+        self.assertTrue(result["deferred"])
+        deadline=observed+datetime.timedelta(seconds=120)
+        self.assertEqual(datetime.datetime.fromisoformat(result["resumeAfter"]),deadline)
+        carried={"results":{url:result}}
+        fresh=HostGate(min_interval=0)
+        restore_limits(fresh,carried,[url],observed+datetime.timedelta(seconds=121))
+        self.assertNotIn("example.com",fresh.blocked)
+        self.assertEqual(retry_deadline("Thu, 01 Jan 2026 00:02:00 GMT",observed),deadline)
+        self.assertEqual(retry_deadline(None,observed),observed+datetime.timedelta(minutes=15))
+    def test_resume_rotates_deferred_without_dropping_or_reusing_other_urls(self):
+        urls=["https://a.example/checked","https://a.example/deferred","https://b.example/new"]
+        previous={"results":{urls[1]:{"deferred":True},"https://removed.example/":{"deferred":True}}}
+        order=audit_order(urls,previous)
+        self.assertEqual(set(order),set(urls))
+        self.assertEqual(len(order),len(urls))
+        self.assertLess(order.index(urls[1]),order.index(urls[0]))
+        self.assertEqual(order[:2],[urls[1],urls[2]])
+        self.assertEqual(set(audit_order(urls,{"results":[]})),set(urls))
+        self.assertEqual(set(audit_order(urls,{"results":{urls[0]:None}})),set(urls))
     def test_certificate_failure_is_not_a_resource_exclusion(self):
         with patch("curate_urls.target",return_value=(urlsplit("https://example.com/"),443,"93.184.216.34")),patch("curate_urls.PinnedHTTP",side_effect=ssl.SSLCertVerificationError("invalid certificate")):
             result=observe("https://example.com/")

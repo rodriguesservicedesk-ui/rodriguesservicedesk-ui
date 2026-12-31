@@ -1,5 +1,11 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-30 — Retomada de 169 consultas e 383 adiadas, lote 12
+
+- Reconsultadas as 552 URLs: 383 antes adiadas e 30 das demais responderam HTTP 200; 139 permanecem inconclusivas.
+- Quatro destinos corrigidos e duas fichas associadas esclarecidas, preservando inventário e evidências.
+- Auditoria passa a priorizar adiados do relatório anterior e preservar prazos de Retry-After entre execuções, sem ampliar permissões nem reaproveitar sucesso antigo como atual.
+
 ## 2026-12-30 — Revisão de 621 consultas inconclusivas, lote 11
 
 - Corrigida a autoridade Host do cliente HTTPS e a classificação de falhas TLS; validações e proteção de rede preservadas.
