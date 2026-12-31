@@ -101,7 +101,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 ## 🗂 Gerenciamento de projetos
 
 - [Asana](https://asana.com/pt) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
-- [Azure DevOps](https://azure.microsoft.com/services/devops) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
+- [Azure DevOps](https://azure.microsoft.com/en-us/products/devops/) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês e português (páginas oficiais) · Freemium (plano básico limitado; planos e extras pagos) · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [Dontpad](http://dontpad.com) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Draw.io](https://app.diagrams.net/) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Gratuito (editor de diagramas online)
 - [Evernote](https://evernote.com/intl/pt-br) — Recurso para gerenciamento de projetos; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar

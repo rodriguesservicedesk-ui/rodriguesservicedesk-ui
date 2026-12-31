@@ -209,7 +209,7 @@ Canais, publicações, podcasts e comunidades para aprender e acompanhar a evolu
 - [Gov Info Security](https://www.govinfosecurity.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Freemium (notícias públicas e associação Premium)
 - [Smashing Security Weekly](https://www.smashingsecurity.com/newsletter/) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · Inglês (página consultada) · Gratuito (newsletter semanal)
 - [Krebs On Security](https://krebsonsecurity.com/subscribe) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
-- [Naked Security](https://nakedsecurity.sophos.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
+- [Sophos Blog (destino do legado Naked Security)](https://www.sophos.com/en-us/blog) — Blog institucional atual da Sophos; continuidade da newsletter Naked Security não confirmada. · **Todos os níveis** · A confirmar · A confirmar · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [Risky Biz](https://risky.biz/subscribe) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [RTCSec](https://www.rtcsec.com/newsletter) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar
 - [Schneier on Security](https://www.schneier.com) — Boletim para acompanhar notícias, análises e tendências em segurança. · **Todos os níveis** · A confirmar · A confirmar

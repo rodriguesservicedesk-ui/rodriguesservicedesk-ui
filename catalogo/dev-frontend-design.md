@@ -43,7 +43,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Iconsvg](https://iconsvg.xyz) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Noun Project](https://thenounproject.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Phosphor Icon](https://phosphoricons.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [Reshot](https://www.reshot.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [Reshot — encerrado (aviso oficial da Envato)](https://elements.envato.com/learn/reshot-retiring) — Aviso oficial de encerramento; referência histórica preservada. · **Todos os níveis** · A confirmar · Histórico: serviço encerrado; não recomendar como banco ativo · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [Shape](https://shape.so) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 
 ## 🎇 Lista de ilustrações
@@ -498,7 +498,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Pixlr](https://pixlr.com/br) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [PSD-To-CSS-Shadow](http://psd-to-css-shadows.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [Pure.css](https://purecss.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
-- [Remove.bg](https://www.remove.bg) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [Remove.bg — migrado para Canva Background Remover](https://www.canva.com/features/background-remover/) — Funcionalidade migrada do remove.bg para o Canva; conferir conta, compatibilidade e limites do plano. · **Todos os níveis** · A confirmar · Uso gratuito limitado e opções pagas (condições do Canva; créditos legados não transferidos) · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [Sketch](https://www.sketch.com) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [Squoosh.app](https://squoosh.app) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
 - [SweetAlert2](https://sweetalert2.github.io) — Recurso para design front-end; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar

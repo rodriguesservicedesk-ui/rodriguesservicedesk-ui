@@ -1,5 +1,14 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-30 — Revisão de erros e timeouts, lote 10
+
+- Reconsulta de 278 URLs correspondentes a 290 ocorrências, com limites por domínio e TLS preservado.
+- 13 destinos corrigidos com evidência, incluindo trilha Kubernetes da Datadog, páginas CertiProf, HTTPS da UFRGS, Azure DevOps e migração remove.bg/Canva.
+- Situações técnicas atualizadas, evidências anteriores preservadas e casos inconclusivos mantidos sem exclusão.
+- CertiProf: exame/material gratuitos distinguidos de certificado, registro e badge pagos; Reshot e arena Topcoder identificados como históricos.
+- Inventário preservado em 3.176 URLs distintas; nenhuma permissão, segredo, workflow, capa ou dependência foi alterada.
+
+
 ## 2026-12-30 — Curadoria editorial incremental, lote 09
 
 - Atualizada a referência histórica da APIsec para a documentação oficial OWASP API Security Top 10 2023, preservando a evidência anterior como contexto.
