@@ -68,12 +68,12 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Abstract fonts](https://www.abstractfonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Adobe Fonts](https://fonts.adobe.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Befonts](https://befonts.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (catálogo consultado) · Gratuito (download anunciado; conferir licença individual)
-- [Dafont](https://www.dafont.com/pt) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
+- [Dafont](https://www.dafont.com/pt/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar · Destino revisado em 30/12/2026 (lote 11).
 - [Fontget](https://www.fontget.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (fontes anunciadas; licenças por fonte)
 - [Fonts space](https://www.fontspace.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (downloads; licença por fonte)
 - [Google fonts](https://fonts.google.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Material Design Icons](https://materialdesignicons.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
-- [NetFontes](https://www.netfontes.com.br) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
+- [NetFontes](https://www.netfontes.com/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · Variável por fonte/licença; conferir autor e uso comercial · Destino revisado em 30/12/2026 (lote 11).
 - [Urbanfonts](https://www.urbanfonts.com/pt) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Português (indício) · A confirmar
 
 ## 🎨 Sites para desenvolvedor front-end

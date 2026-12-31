@@ -1,5 +1,12 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-30 — Revisão de 621 consultas inconclusivas, lote 11
+
+- Corrigida a autoridade Host do cliente HTTPS e a classificação de falhas TLS; validações e proteção de rede preservadas.
+- Adicionado limite por domínio e adiamento após HTTP 429, com resumo que distingue registros, adiamentos e páginas lidas.
+- Onze destinos corrigidos com fonte verificável, incluindo KDE neon, Tails, pwn.college, Cmder e aviso histórico do Atom.
+- Situações técnicas do lote atualizadas sem remoções; inventário e evidências históricas preservados.
+
 ## 2026-12-30 — Revisão de erros e timeouts, lote 10
 
 - Reconsulta de 278 URLs correspondentes a 290 ocorrências, com limites por domínio e TLS preservado.

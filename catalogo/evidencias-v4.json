@@ -561,7 +561,9 @@
   "https://atom.io": {
     "date": "2026-12-21",
     "source": "https://blog.github.com/news-insights/product-news/sunsetting-atom/",
-    "scope": "Domínio atom.io redireciona a anúncio de encerramento em 15/12/2022; preservar referência histórica."
+    "scope": "Domínio atom.io redireciona a anúncio de encerramento em 15/12/2022; preservar referência histórica.",
+    "supersededBy": "https://blog.github.com/news-insights/product-news/sunsetting-atom/",
+    "previousCatalogueStatus": "Revisão necessária: editor descontinuado em 2022; destino é aviso oficial"
   },
   "https://balta.io": {
     "date": "2026-12-21",
@@ -3258,7 +3260,9 @@
       "classification": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: ERROR (requer confirmação individual)"
-    }
+    },
+    "supersededBy": "https://neon.kde.org/",
+    "previousCatalogueStatus": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado"
   },
   "https://info.lakesidesoftware.com/acton/fs/blocks/showLandingPage/a/31052/p/p-0081/t/page/fm/0": {
     "date": "2026-12-30",
@@ -4074,7 +4078,9 @@
       "classification": "Timeout na reconsulta; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: TIMEOUT (requer confirmação individual)"
-    }
+    },
+    "supersededBy": "https://pwn.college/",
+    "previousCatalogueStatus": "Timeout na reconsulta; inconclusivo, recurso preservado"
   },
   "https://pythonprinciples.com": {
     "date": "2026-12-30",
@@ -4654,7 +4660,9 @@
       "classification": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: ERROR (requer confirmação individual)"
-    }
+    },
+    "supersededBy": "https://tails.net/",
+    "previousCatalogueStatus": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado"
   },
   "https://www.youtube.com/channel/UCB12jjYsYv-eipCvBDcMbXw": {
     "date": "2026-12-30",
@@ -5029,5 +5037,120 @@
       "previousCatalogueStatus": "Auditoria nº 3: 403 (requer confirmação individual)",
       "redirectObserved": true
     }
+  },
+  "https://brightsec.com/blog/api-security": {
+    "date": "2026-12-20",
+    "source": "https://brightsec.com/blog/api-security",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://brightsec.com/blog/api-security/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://brightsec.com/blog/api-security/": {
+    "date": "2026-12-30",
+    "source": "https://brightsec.com/blog/api-security/",
+    "scope": "Redirecionamento canônico e artigo de segurança de APIs confirmados no mesmo site Bright Security.",
+    "previousUrl": "https://brightsec.com/blog/api-security"
+  },
+  "https://blog.github.com/news-insights/product-news/sunsetting-atom/": {
+    "date": "2026-12-30",
+    "source": "https://blog.github.com/news-insights/product-news/sunsetting-atom/",
+    "scope": "Redirecionamento ao aviso oficial de encerramento do Atom confirmado. Encerrado em 15/12/2022, sem novas atualizações de segurança; mantido como referência histórica.",
+    "previousUrl": "https://atom.io"
+  },
+  "https://cmder.net": {
+    "date": "2026-12-20",
+    "source": "https://cmder.net",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://cmder.app/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://cmder.app/": {
+    "date": "2026-12-30",
+    "source": "https://cmder.app/",
+    "scope": "Site atual do projeto Cmder confirmado. O domínio legado respondeu com conteúdo financeiro de outra finalidade; não foi apresentado como fonte atual do emulador.",
+    "previousUrl": "https://cmder.net"
+  },
+  "https://www.dafont.com/pt": {
+    "date": "2026-12-20",
+    "source": "https://www.dafont.com/pt",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://www.dafont.com/pt/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://www.dafont.com/pt/": {
+    "date": "2026-12-30",
+    "source": "https://www.dafont.com/pt/",
+    "scope": "Redirecionamento canônico para a mesma página DaFont em português confirmado; licenças continuam dependentes de cada fonte.",
+    "previousUrl": "https://www.dafont.com/pt"
+  },
+  "https://neon.kde.org/": {
+    "date": "2026-12-30",
+    "source": "https://neon.kde.org/",
+    "scope": "Página oficial KDE neon confirmada; removido www inexistente no endereço anterior.",
+    "previousUrl": "https://www.neon.kde.org"
+  },
+  "https://www.netfontes.com.br": {
+    "date": "2026-12-20",
+    "source": "https://www.netfontes.com.br",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://www.netfontes.com/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://www.netfontes.com/": {
+    "date": "2026-12-30",
+    "source": "https://www.netfontes.com/",
+    "scope": "Domínio legado redireciona ao catálogo Netfontes atual. Página oficial confirma licenças diferentes por fonte; não presumir uso comercial livre.",
+    "previousUrl": "https://www.netfontes.com.br"
+  },
+  "https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api": {
+    "date": "2026-12-20",
+    "source": "https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api/": {
+    "date": "2026-12-30",
+    "source": "https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api/",
+    "scope": "Redirecionamento canônico para o mesmo artigo O que é Segurança de API confirmado.",
+    "previousUrl": "https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api"
+  },
+  "https://pwn.college/": {
+    "date": "2026-12-30",
+    "source": "https://pwn.college/",
+    "scope": "Portal institucional atual pwn.college confirmado; acesso público gratuito anunciado pela plataforma mantida na Arizona State University.",
+    "previousUrl": "https://dojo.pwn.college"
+  },
+  "https://tails.net/": {
+    "date": "2026-12-30",
+    "source": "https://tails.net/",
+    "scope": "Site oficial atual do sistema Tails confirmado; domínio legado com www não resolveu nesta consulta.",
+    "previousUrl": "https://www.tails.boum.org"
+  },
+  "http://www.wechall.net": {
+    "date": "2026-12-20",
+    "source": "http://www.wechall.net",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://www.wechall.net/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://www.wechall.net/": {
+    "date": "2026-12-30",
+    "source": "https://www.wechall.net/",
+    "scope": "Redirecionamento HTTPS e página institucional About WeChall confirmados; nenhuma atividade em desafios foi executada.",
+    "previousUrl": "http://www.wechall.net"
+  },
+  "https://www.zerto.com/myzerto/training": {
+    "date": "2026-12-20",
+    "source": "https://www.zerto.com/myzerto/training",
+    "scope": "Registro histórico anterior à correção do destino; não comprova disponibilidade atual.",
+    "supersededBy": "https://www.zerto.com/myzerto/training/",
+    "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
+  },
+  "https://www.zerto.com/myzerto/training/": {
+    "date": "2026-12-30",
+    "source": "https://www.zerto.com/myzerto/training/",
+    "scope": "Página oficial Zerto Training confirmada. Treinamentos e certificações anunciados sem custo para parceiros e clientes cadastrados; não é gratuidade irrestrita.",
+    "previousUrl": "https://www.zerto.com/myzerto/training"
   }
 }

@@ -31,14 +31,14 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [Debian](https://www.debian.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Multilíngue (página oferece traduções) · Gratuito (sistema operacional livre)
 - [Fedora Linux](https://www.fedoraproject.org/pt-br/) — Distribuição Linux de código aberto; página oficial em português. · **Inicial** · Português (confirmado) · Gratuito (confirmado)
 - [Kali Linux](https://www.kali.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (documentação consultada) · Código aberto (distribuição gratuita; cursos à parte)
-- [KDE Neon](https://www.neon.kde.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
+- [KDE Neon](https://neon.kde.org/) — Distribuição KDE neon; consultar as edições e requisitos no site oficial da comunidade KDE. · **Todos os níveis** · A confirmar · A confirmar · Destino revisado em 30/12/2026 (lote 11).
 - [Kubuntu](https://kubuntu.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Linux Mint](https://linuxmint.com) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [openSUSE](https://www.opensuse.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Parrot Security](https://www.parrotsec.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · Inglês (página consultada) · Acesso público (downloads; serviços à parte)
 - [Pop!_OS](https://pop.system76.com) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Solus](https://www.getsol.us) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
-- [Tails](https://www.tails.boum.org) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
+- [Tails](https://tails.net/) — Sistema operacional portátil Tails; informações e documentação no site oficial atual. · **Todos os níveis** · A confirmar · Gratuito (download do sistema anunciado na página oficial) · Destino revisado em 30/12/2026 (lote 11).
 - [Ubuntu](https://ubuntu.com) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 - [Zorin OS](https://zorin.com/os) — Distribuição Linux para estudo, desenvolvimento ou laboratórios. · **Todos os níveis** · A confirmar · A confirmar
 
@@ -130,7 +130,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [Analyzing The OWASP API Security Top 10 For Pen Testers](https://www.youtube.com/watch?v=5UTHUZ3NGfw) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (título) · Acesso público (indício; conteúdo pode exigir conta)
 - [API Security Best Practices MegaGuide](https://expeditedsecurity.com/api-security-best-practices-megaguide) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · A confirmar
 - [API Security Testing Workshop - Grant Ongers](https://www.youtube.com/watch?v=l0ISDMUpm68) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [API Security: The Complete Guide to Threats, Methods & Tools](https://brightsec.com/blog/api-security) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (título) · A confirmar
+- [API Security: The Complete Guide to Threats, Methods & Tools](https://brightsec.com/blog/api-security/) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (título) · A confirmar · Destino revisado em 30/12/2026 (lote 11).
 - [APIsec OWASP API Security Top 10: A Deep Dive](https://www.apisec.ai/blog/what-is-owasp-api-security-top-10) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (artigo consultado) · Acesso público (artigo)
 - [Bad API, hAPI Hackers! by jr0ch17](https://www.youtube.com/watch?v=UT7-ZVawdzA) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [Bugcrowd, API Security 101 - Sadako](https://www.youtube.com/watch?v=ijalD2NkRFg) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
@@ -140,7 +140,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [How to Hack APIs in 2021](https://labs.detectify.com/2021/08/10/how-to-hack-apis-in-2021) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (título) · A confirmar
 - [Kontra Application Security, Owasp Top 10 for API](https://application.security/free/owasp-top-10-API) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Let's build an API to hack](https://hackxpert.com/blog/API-Hacking-Excercises/Excercises%207e5f4779cfe34295a0d477a12c05ecbd/Let's%20build%20an%20API%20to%20hack%20-%20Part%201%20The%20basics%2007599097837a4f539104b20376346b7e.html) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
-- [O que é Segurança de API](https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Português (título) · A confirmar
+- [O que é Segurança de API](https://minutodaseguranca.blog.br/o-que-e-seguranca-de-api/) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Português (título) · A confirmar · Destino revisado em 30/12/2026 (lote 11).
 - [OWASP API Security Top 10 Webinar](https://www.youtube.com/watch?v=zTkv_9ChVPY) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
 - [OWASP API Top 10 CTF Walk-through](https://securedelivery.io/articles/api-top-ten-walkthrough) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Ping Identity, API Security: The Complete Guide 2022](https://www.pingidentity.com/en/resources/blog/post/complete-guide-to-api-security.html) — Recurso para aprender e avaliar a segurança de APIs em sistemas autorizados. · **Intermediário** · Inglês (indício) · A confirmar
@@ -205,7 +205,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [OverTheWire](http://overthewire.org) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Penetration Testing Practice Labs](https://lnkd.in/e6wVANYd) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Practical Pentest Labs](https://lnkd.in/esq9Yuv5) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [Pwn college](https://dojo.pwn.college) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
+- [Pwn college](https://pwn.college/) — Plataforma educacional de cibersegurança da Arizona State University; praticar somente nos desafios e ambientes autorizados. · **Intermediário** · A confirmar · Participação gratuita anunciada pela plataforma (usar apenas desafios autorizados) · Destino revisado em 30/12/2026 (lote 11).
 - [PWNABLE](https://lnkd.in/eMEwBJzn) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Root in Jail](http://rootinjail.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [SANS Challenger](https://lnkd.in/e5TAMawK) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
@@ -213,7 +213,7 @@ Formação inicial, estudos, bibliografia, laboratórios e ferramentas de apoio.
 - [The Cryptopals Crypto Challenges](https://cryptopals.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Inglês (título) · A confirmar
 - [Vulnmachines](https://vulnmachines.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
 - [W3Challs](https://w3challs.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
-- [WeChall](http://www.wechall.net) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
+- [WeChall](https://www.wechall.net/) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · Destino revisado em 30/12/2026 (lote 11).
 - [XSSGame](https://xss-game.appspot.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Zenk-Security](https://lnkd.in/ewJ5rNx2) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 

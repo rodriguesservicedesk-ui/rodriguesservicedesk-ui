@@ -45,7 +45,7 @@ def review_flags(r):
         flags.append("evidência editorial")
     if status != "HTTP 2xx":
         flags.append("HTTP inconclusivo" if status else "HTTP não observado")
-    if "revisão necessária" in r["status"].casefold():
+    if any(marker in r["status"].casefold() for marker in ("revisão necessária","em revisão")):
         flags.append("destino")
     return flags
 
@@ -95,7 +95,9 @@ def build(output, audit_path=None):
             if r["url"] not in seen:raise ValueError("Unindexed module resource: "+r["url"])
     checked=sum(1 for x in result if "audit" in x)
     result.sort(key=lambda r:r["title"].casefold())
-    message=f"Auditoria HTTP desta compilação: {checked} de {len(result)} recursos. Curadoria técnica de metadados: {sum(bool(r.get('metadata')) for r in result)} de {len(result)}. Dados declarados, quando disponíveis, não equivalem à validação editorial do conteúdo, idioma ou preço."
+    deferred=sum(bool(r.get("audit",{}).get("deferred")) for r in result)
+    pages_read=sum(r.get("metadata",{}).get("state")=="Página lida; declarações estruturadas quando disponíveis" for r in result)
+    message=f"Registros de auditoria HTTP desta compilação: {checked} de {len(result)} recursos, incluindo {deferred} consultas adiadas após limite de domínio. Páginas lidas para metadados: {pages_read} de {len(result)}. Dados declarados, quando disponíveis, não equivalem à validação editorial do conteúdo, idioma ou preço."
     data=dict(resources=result,modules=modules,opportunities=opportunities,auditMessage=message)
     (output/"data.json").write_text(json.dumps(data,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
     # Downloads completos estáticos, mesmo quando Blob é bloqueado pelo navegador.
