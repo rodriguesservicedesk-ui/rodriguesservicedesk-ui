@@ -61,7 +61,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [É tudo nuve](https://www.etudonuve.com.br/i) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: ERROR
 - [FalaDev](https://open.spotify.com/show/3TNsKUGlP9YbV1pgy3ACrW) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
 - [Fora da Norma](https://www.youtube.com/channel/UCPA5AzEp_MGEVTDSVCkgShg) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · Acesso público (indício; conteúdo pode exigir conta)
-- [Fronteiras da Ciência](http://www.ufrgs.br/frontdaciencia) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (título) · A confirmar
+- [Fronteiras da Ciência](https://www.ufrgs.br/frontdaciencia/) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (título) · A confirmar · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [Hipsters.tech](https://www.hipsters.tech/) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (página e descrições consultadas) · Acesso público (episódios e notas)
 - [Lambda3](https://www.lambda3.com.br/tag/podcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: ERROR
 - [NerdCast](https://jovemnerd.com.br/nerdcast) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar
@@ -72,7 +72,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [PodTag](https://podtag.com.br) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar
 - [QuebraDev](https://quebradev.com.br) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar
 - [Torne-se um Programador Podcast](https://open.spotify.com/show/50tgLD0cGqINLLLKNDULRl) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · A confirmar · A confirmar
-- [Zup](https://www.zup.com.br/blog) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: 403
+- [Zup](https://zup.com.br/blog/) — Programa de áudio ou blog com conversas e conteúdo técnico. · **Todos os níveis** · Português (indício) · A confirmar · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 
 ## 🎥 Canais do youtube com conteúdo gratuito
 
@@ -228,7 +228,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [OsProgramadores](https://osprogramadores.com/desafios) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [ProjectEuler](https://projecteuler.net) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar
 - [Sphere Onlune Judge (SPOJ)](https://www.spoj.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
-- [TopCoder](https://arena.topcoder.com) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · A confirmar · A confirmar · ⚠️ Auditoria: 403
+- [Topcoder — arquivo de desafios (arena histórica)](https://archive.topcoder.com/) — Acervo histórico de desafios da antiga arena; competições atuais não confirmadas. · **Intermediário** · A confirmar · A confirmar · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [URI/Beecrowd](https://www.beecrowd.com.br) — Desafios de aprendizagem prática em ambientes autorizados. · **Intermediário** · Português (indício) · A confirmar · ⚠️ Auditoria: TIMEOUT
 
 ## 📕 Guia de Estilo
@@ -280,7 +280,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 - [Codecademy Android](https://play.google.com/store/apps/details?id=com.ryzac.codecademygo&hl=pt_BR&gl=US) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [Codecademy iOS](https://apps.apple.com/us/app/codecademy-go/id1376029326) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Inglês (idioma do aplicativo declarado na App Store) · Freemium (download gratuito e compras no aplicativo)
-- [GrassHopper Android](https://play.google.com/store/apps/details?id=com.area120.grasshopper&hl=pt_BR&gl=US6) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar · ⚠️ Auditoria: 400
+- [GrassHopper Android](https://play.google.com/store/apps/details?id=com.area120.grasshopper&hl=pt_BR) — Mesmo ID do aplicativo, com parâmetro regional corrigido; página respondeu 404 e disponibilidade permanece em revisão. · **Todos os níveis** · Português (indício) · A confirmar · Revisão 30/12/2026: destino corrigido; veja o lote 10.
 - [Mimo Android](https://play.google.com/store/apps/details?id=com.getmimo&hl=pt_BR&gl=US) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Português (indício) · A confirmar
 - [Pydriod3 Android](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3&hl=en_US&gl=US) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · Inglês (indício) · A confirmar
 - [SoloLearn](https://www.sololearn.com/home) — Recurso para apps para praticar programação; consulte as informações no destino. · **Todos os níveis** · A confirmar · A confirmar
