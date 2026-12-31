@@ -196,12 +196,19 @@
       "classification": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Sem erro reportado na auditoria-base (não confirma conteúdo)"
-    }
+    },
+    "supersededBy": "https://learn.cylabacademy.org/",
+    "previousCatalogueStatus": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado"
   },
   "https://cylabacademy.org/": {
     "date": "2026-12-20",
     "source": "https://cylabacademy.org/",
-    "scope": "Portal oficial declara gratuidade; anteriormente picoCTF."
+    "scope": "Portal oficial declara gratuidade; anteriormente picoCTF.",
+    "editorialReview": {
+      "date": "2026-12-30",
+      "source": "https://cylabacademy.org/",
+      "scope": "Página institucional e comunicado oficial da migração consultados; portal institucional e acesso à plataforma têm funções distintas."
+    }
   },
   "https://www.python.org": {
     "date": "2026-12-20",
@@ -1352,6 +1359,11 @@
       "classification": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: ERROR (requer confirmação individual)"
+    },
+    "editorialReview": {
+      "date": "2026-12-30",
+      "source": "https://community.broadcom.com/blogs/oakbi01/2020/05/19/api-academy-certification-program",
+      "scope": "Registro institucional de 2020 sobre a certificação; não confirma disponibilidade, custo ou emissão atual."
     }
   },
   "https://www.reddit.com/r/AskNetsec": {
@@ -2490,7 +2502,9 @@
       "classification": "Timeout na reconsulta; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: TIMEOUT (requer confirmação individual)"
-    }
+    },
+    "supersededBy": "https://www.drawkit.com/",
+    "previousCatalogueStatus": "Timeout na reconsulta; inconclusivo, recurso preservado"
   },
   "https://dvwa.co.uk": {
     "date": "2026-12-30",
@@ -2726,7 +2740,9 @@
       "classification": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: ERROR (requer confirmação individual)"
-    }
+    },
+    "supersededBy": "https://community.gatling.io/t/gatling-academy-modules-now-available-in-java-and-scala/6714/5",
+    "previousCatalogueStatus": "DNS não resolvido neste ambiente; inconclusivo, recurso preservado"
   },
   "https://gemini.google.com": {
     "date": "2026-12-30",
@@ -4747,7 +4763,9 @@
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: 403 (requer confirmação individual)",
       "redirectObserved": true
-    }
+    },
+    "supersededBy": "https://www.lawfaremedia.org/podcasts-multimedia/podcast/cyberlaw-podcast",
+    "previousCatalogueStatus": "HTTP 403: acesso/limite de consulta; inconclusivo, recurso preservado"
   },
   "https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK": {
     "date": "2026-12-30",
@@ -5152,5 +5170,30 @@
     "source": "https://www.zerto.com/myzerto/training/",
     "scope": "Página oficial Zerto Training confirmada. Treinamentos e certificações anunciados sem custo para parceiros e clientes cadastrados; não é gratuidade irrestrita.",
     "previousUrl": "https://www.zerto.com/myzerto/training"
+  },
+  "https://www.drawkit.com/": {
+    "date": "2026-12-30",
+    "source": "https://www.drawkit.com/",
+    "scope": "Site atual DrawKit confirmado. Há coleções gratuitas e Pro; conferir condições e licença de cada coleção.",
+    "previousUrl": "https://www.drawkit.io"
+  },
+  "https://community.gatling.io/t/gatling-academy-modules-now-available-in-java-and-scala/6714/5": {
+    "date": "2026-12-30",
+    "source": "https://community.gatling.io/t/gatling-academy-modules-now-available-in-java-and-scala/6714/5",
+    "scope": "Administrador da comunidade oficial informa encerramento da Academy em abril de 2025; novas certificações não confirmadas.",
+    "previousUrl": "https://academy.gatling.io"
+  },
+  "https://learn.cylabacademy.org/": {
+    "date": "2026-12-30",
+    "source": "https://learn.cylabacademy.org/",
+    "scope": "Comunicado oficial de 08/05/2026 confirma migração do picoCTF para CyLab Security Academy e indica learn.cylabacademy.org. Portal institucional já consta separadamente; não foi criada duplicata.",
+    "previousUrl": "https://picoctf.org",
+    "migrationSource": "https://status.cylabacademy.org/issues/2026-05-08-academy/"
+  },
+  "https://www.lawfaremedia.org/podcasts-multimedia/podcast/cyberlaw-podcast": {
+    "date": "2026-12-30",
+    "source": "https://www.lawfaremedia.org/podcasts-multimedia/podcast/cyberlaw-podcast",
+    "scope": "Página editorial da Lawfare com acervo Cyberlaw Podcast consultada. GET automatizado respondeu 403; continuidade de episódios atuais não confirmada.",
+    "previousUrl": "https://www.lawfareblog.com/topic/cyberlaw-podcast"
   }
 }

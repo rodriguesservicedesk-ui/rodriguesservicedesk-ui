@@ -7,6 +7,7 @@ permitem propor idioma/custo do conteúdo; não substituem revisão editorial.
 import csv, datetime, http.client, ipaddress, json, re, socket, ssl, threading, time, urllib.parse
 from collections import defaultdict, deque
 from contextlib import contextmanager, nullcontext
+from email.utils import parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 from pathlib import Path
@@ -90,7 +91,7 @@ class PinnedHTTP(http.client.HTTPConnection):
 class HostGate:
     """Serialize each host and defer its remaining requests after a rate limit."""
     def __init__(self,min_interval=0.25):
-        self.locks=defaultdict(threading.Lock);self.blocked=set();self.last={}
+        self.locks=defaultdict(threading.Lock);self.blocked=set();self.last={};self.resume_after={}
         self.min_interval=min_interval
     @contextmanager
     def slot(self,host):
@@ -103,6 +104,37 @@ class HostGate:
             self.last[host]=time.monotonic()
             yield True
 
+def retry_deadline(value,observed):
+    try:
+        if value and str(value).strip().isdigit():return observed+datetime.timedelta(seconds=int(value))
+        if value:
+            parsed=parsedate_to_datetime(str(value))
+            return parsed.replace(tzinfo=datetime.timezone.utc) if parsed.tzinfo is None else parsed
+    except (ValueError,TypeError,OverflowError):pass
+    return observed+datetime.timedelta(minutes=15)
+
+def restore_limits(gate,previous,urls,now=None):
+    now=now or datetime.datetime.now(datetime.timezone.utc)
+    records=previous.get("results",{}) if isinstance(previous,dict) else {}
+    if not isinstance(records,dict):return
+    current_hosts={urllib.parse.urlsplit(url).hostname for url in urls}
+    for url,record in records.items():
+        if not isinstance(record,dict) or not isinstance(url,str):continue
+        try:
+            host=urllib.parse.urlsplit(url).hostname
+            if host not in current_hosts:continue
+            if record.get("resumeAfter"):
+                deadline=datetime.datetime.fromisoformat(record["resumeAfter"])
+            elif record.get("code")==429:
+                observed=datetime.datetime.fromisoformat(record["date"])
+                deadline=retry_deadline(record.get("retryAfter"),observed)
+            else:continue
+            if deadline.tzinfo is None:deadline=deadline.replace(tzinfo=datetime.timezone.utc)
+            if deadline>now:
+                gate.blocked.add(host)
+                gate.resume_after[host]=max(deadline,gate.resume_after.get(host,deadline))
+        except (ValueError,TypeError,KeyError,OverflowError):continue
+
 def observe(url,gate=None):
     ts=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     out={"date":ts,"status":"Inconclusivo","metadata":{"date":ts,"source":url,"state":"Não foi possível ler a página","pageLanguage":None,"contentLanguage":None,"declaredCost":None}}
@@ -111,8 +143,11 @@ def observe(url,gate=None):
         for _ in range(6):
             host=(urllib.parse.urlsplit(current).hostname or "").lower()
             with gate.slot(host) if gate else nullcontext(True) as allowed:
+                ts=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+                out["date"]=ts;out["metadata"]["date"]=ts
                 if not allowed:
                     out.update(status="Consulta adiada após HTTP 429 no domínio — inconclusivo",deferred=True)
+                    if host in gate.resume_after:out["resumeAfter"]=gate.resume_after[host].isoformat(timespec="seconds")
                     out["metadata"]["state"]="Domínio limitado; nenhuma nova requisição enviada"
                     return out
                 p,port,ip=target(current)
@@ -124,6 +159,8 @@ def observe(url,gate=None):
                     if code==429 and gate:
                         gate.blocked.add(host)
                         if response.getheader("Retry-After"):out["retryAfter"]=response.getheader("Retry-After")
+                        gate.resume_after[host]=retry_deadline(response.getheader("Retry-After"),datetime.datetime.now(datetime.timezone.utc))
+                        out["resumeAfter"]=gate.resume_after[host].isoformat(timespec="seconds")
                     if code in (301,302,303,307,308) and response.getheader("Location"):
                         current=urllib.parse.urljoin(current,response.getheader("Location"));continue
                     out.update(status=classify(code),code=code,redirected=current!=url)
@@ -149,17 +186,35 @@ def observe(url,gate=None):
     except (OSError,http.client.HTTPException,UnicodeError):out["status"]="Falha de conexão — inconclusivo"
     return out
 
-def audit(output,workers=12):
-    with (ROOT/"catalogo"/"indice-recursos.csv").open(encoding="utf-8-sig",newline="") as f:
-        urls=list(dict.fromkeys(row["URL"] for row in csv.DictReader(f)))
-    # Interleave hosts so one large platform does not occupy every worker.
+def audit_order(urls,previous=None):
+    """Rotate previously deferred URLs to the front of each host's queue."""
+    records=previous.get("results",{}) if isinstance(previous,dict) else {}
+    if not isinstance(records,dict):records={}
+    def deferred(url):
+        record=records.get(url)
+        return isinstance(record,dict) and record.get("deferred") is True
+    urls=sorted(dict.fromkeys(urls),key=lambda url:not deferred(url))
     buckets=defaultdict(deque)
     for url in urls:buckets[urllib.parse.urlsplit(url).hostname].append(url)
     order=[]
     while any(buckets.values()):
         for bucket in buckets.values():
             if bucket:order.append(bucket.popleft())
-    results={};gate=HostGate()
+    return order
+
+def audit(output,workers=12,previous_path=None):
+    with (ROOT/"catalogo"/"indice-recursos.csv").open(encoding="utf-8-sig",newline="") as f:
+        urls=list(dict.fromkeys(row["URL"] for row in csv.DictReader(f)))
+    previous={}
+    if previous_path and Path(previous_path).is_file():
+        try:previous=json.loads(Path(previous_path).read_text(encoding="utf-8"))
+        except (OSError,ValueError):print("Previous audit unreadable; use the complete current inventory.",flush=True)
+    order=audit_order(urls,previous)
+    previous_records=previous.get("results",{}) if isinstance(previous,dict) else {}
+    if not isinstance(previous_records,dict):previous_records={}
+    prioritized=sum(isinstance(previous_records.get(url),dict) and previous_records[url].get("deferred") is True for url in urls)
+    print(f"Retomada: {prioritized} URLs anteriormente adiadas priorizadas; {len(urls)} URLs atuais preservadas.",flush=True)
+    results={};gate=HostGate();restore_limits(gate,previous,urls)
     with ThreadPoolExecutor(max_workers=max(1,min(workers,12))) as pool:
         first={pool.submit(observe,u,gate):u for u in order}
         for i,f in enumerate(as_completed(first),1):
@@ -171,9 +226,9 @@ def audit(output,workers=12):
             new["previousAttempt"]={k:old[k] for k in ("date","status","code") if k in old}
             results[u]=new
     out=Path(output);out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(json.dumps({"results":results},ensure_ascii=False),encoding="utf-8")
+    out.write_text(json.dumps({"results":results,"resume":{"prioritizedDeferred":prioritized,"inventorySize":len(urls)}},ensure_ascii=False),encoding="utf-8")
     print(f"Curadoria: {len(results)}/{len(urls)} registros; {len(retry)} retentativas; {sum(r['status']=='HTTP 2xx' for r in results.values())} respostas 2xx; {sum(bool(r.get('deferred')) for r in results.values())} consultas adiadas após 429; {sum(bool(r['metadata']['contentLanguage']) for r in results.values())} idiomas estruturados; {sum(bool(r['metadata']['declaredCost']) for r in results.values())} declarações de custo.",flush=True)
 
 if __name__=="__main__":
     import argparse
-    p=argparse.ArgumentParser();p.add_argument("--out",default="audit/results.json");p.add_argument("--workers",type=int,default=12);a=p.parse_args();audit(a.out,a.workers)
+    p=argparse.ArgumentParser();p.add_argument("--out",default="audit/results.json");p.add_argument("--workers",type=int,default=12);p.add_argument("--previous");a=p.parse_args();audit(a.out,a.workers,a.previous)

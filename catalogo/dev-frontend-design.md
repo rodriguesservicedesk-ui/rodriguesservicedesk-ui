@@ -51,7 +51,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [404 Illustrations](https://error404.fun) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: ERROR
 - [404 Illustrations (by kapwing)](https://www.kapwing.com/404-illustrations) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
 - [Delesing](https://free-designs.delesign.com/free-designs/graphics/) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (recursos visuais anunciados; verificar licença e cadastro)
-- [DrawKIT](https://www.drawkit.io) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: TIMEOUT
+- [DrawKit](https://www.drawkit.com/) — Coleções de ilustrações e ícones no site atual DrawKit; conferir licença e condições de cada coleção. · **Todos os níveis** · A confirmar · Freemium (coleções gratuitas e Pro; conferir licença e condições) · Revisão 30/12/2026 (lote 12).
 - [Humaaans](https://www.humaaans.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · Inglês (página consultada) · Gratuito (ilustrações CC0; serviços de edição à parte)
 - [Iconscout](https://iconscout.com) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar · ⚠️ Auditoria: 403
 - [Onfire Craftwork Design](https://onfire.craftwork.design) — Recurso visual para projetos digitais; confira a licença de uso. · **Todos os níveis** · A confirmar · A confirmar
