@@ -253,7 +253,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 
 ## 📝 IDEs e editores de código
 
-- [Atom](https://atom.io) — Editor descontinuado em 2022; referência histórica e aviso oficial. · **Todos os níveis** · Inglês (aviso oficial consultado) · Histórico (produto descontinuado; não recomendar como ativo)
+- [Atom — descontinuado (aviso oficial)](https://blog.github.com/news-insights/product-news/sunsetting-atom/) — Aviso oficial de descontinuação do Atom em 15/12/2022; referência histórica preservada, sem atualizações de segurança. · **Todos os níveis** · Inglês (aviso oficial consultado) · Histórico: editor descontinuado; não recomendar como ferramenta mantida · Destino revisado em 30/12/2026 (lote 11).
 - [BBEdit](https://www.barebones.com/products/bbedit) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Freemium (30 dias de avaliação; modo gratuito e licença paga)
 - [Beekeeper Studio](https://www.beekeeperstudio.io) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (site e preços consultados) · Freemium (download gratuito e planos pagos)
 - [Brackets](https://brackets.io/) — Recurso para ides e editores de código; consulte as informações no destino. · **Todos os níveis** · Inglês (página consultada) · Código aberto (editor; verificar condições da migração)
@@ -313,7 +313,7 @@ Recursos diretos para desenvolver competências, consultar materiais e construir
 - [Can I use...](https://caniuse.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [Carbon](https://carbon.now.sh) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [CloudFlare](https://www.cloudflare.com/pt-br) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · Português (indício) · Variável (plano/licença; confirmar)
-- [CMDER](https://cmder.net) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
+- [CMDER](https://cmder.app/) — Site oficial atual do emulador de console portátil Cmder para Windows; conferir documentação e versões antes do uso. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar) · Destino revisado em 30/12/2026 (lote 11).
 - [CodeSandbox](https://codesandbox.io) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [Connection Strings](https://www.connectionstrings.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)
 - [Creately](https://creately.com) — Recurso para ferramentas de desenvolvimento:; consulte as informações no destino. · **Todos os níveis** · A confirmar · Variável (plano/licença; confirmar)

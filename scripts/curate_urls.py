@@ -4,7 +4,9 @@ Idioma declarado em HTML é idioma da página, não necessariamente do recurso.
 Somente metadados estruturados de uma entidade inequivocamente identificada
 permitem propor idioma/custo do conteúdo; não substituem revisão editorial.
 """
-import csv, datetime, http.client, ipaddress, json, re, socket, ssl, urllib.parse
+import csv, datetime, http.client, ipaddress, json, re, socket, ssl, threading, time, urllib.parse
+from collections import defaultdict, deque
+from contextlib import contextmanager, nullcontext
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from html.parser import HTMLParser
 from pathlib import Path
@@ -72,6 +74,9 @@ def target(url):
 
 class PinnedHTTP(http.client.HTTPConnection):
     def __init__(self,host,port,ip,secure):
+        # HTTPConnection otherwise serializes HTTPS authority as host:443.
+        # Match the URL scheme so canonical-host redirects do not loop.
+        self.default_port=443 if secure else 80
         super().__init__(host,port,timeout=8);self.ip=ip;self.secure=secure
     def connect(self):
         self.sock=socket.create_connection((self.ip,self.port),timeout=self.timeout)
@@ -82,38 +87,64 @@ class PinnedHTTP(http.client.HTTPConnection):
                 self.sock=context.wrap_socket(self.sock,server_hostname=self.host)
             except BaseException:self.sock.close();raise
 
-def observe(url):
+class HostGate:
+    """Serialize each host and defer its remaining requests after a rate limit."""
+    def __init__(self,min_interval=0.25):
+        self.locks=defaultdict(threading.Lock);self.blocked=set();self.last={}
+        self.min_interval=min_interval
+    @contextmanager
+    def slot(self,host):
+        with self.locks[host]:
+            if host in self.blocked:
+                yield False
+                return
+            delay=self.min_interval-(time.monotonic()-self.last.get(host,0))
+            if delay>0:time.sleep(delay)
+            self.last[host]=time.monotonic()
+            yield True
+
+def observe(url,gate=None):
     ts=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     out={"date":ts,"status":"Inconclusivo","metadata":{"date":ts,"source":url,"state":"Não foi possível ler a página","pageLanguage":None,"contentLanguage":None,"declaredCost":None}}
     current=url
     try:
         for _ in range(6):
-            p,port,ip=target(current)
-            conn=PinnedHTTP(p.hostname,port,ip,p.scheme=="https")
-            try:
-                path=urllib.parse.urlunsplit(("","",p.path or "/",p.query,""))
-                conn.request("GET",path,headers={"User-Agent":"CyberKnowledgeHub-Curation/4.1","Accept":"text/html,application/xhtml+xml,*/*;q=0.1","Accept-Encoding":"identity"})
-                response=conn.getresponse();code=response.status
-                if code in (301,302,303,307,308) and response.getheader("Location"):
-                    current=urllib.parse.urljoin(current,response.getheader("Location"));continue
-                out.update(status=classify(code),code=code,redirected=current!=url)
-                if not 200<=code<300:return out
-                mime=(response.getheader("Content-Type") or "").lower()
-                if "text/html" not in mime and "application/xhtml+xml" not in mime:
-                    out["metadata"]["state"]="Recurso não HTML; metadados não verificados";return out
-                if response.getheader("Content-Encoding","identity").lower() not in ("","identity"):
-                    out["metadata"]["state"]="Conteúdo comprimido não analisado";return out
+            host=(urllib.parse.urlsplit(current).hostname or "").lower()
+            with gate.slot(host) if gate else nullcontext(True) as allowed:
+                if not allowed:
+                    out.update(status="Consulta adiada após HTTP 429 no domínio — inconclusivo",deferred=True)
+                    out["metadata"]["state"]="Domínio limitado; nenhuma nova requisição enviada"
+                    return out
+                p,port,ip=target(current)
+                conn=PinnedHTTP(p.hostname,port,ip,p.scheme=="https")
                 try:
-                    raw=response.read(LIMIT)
-                    charset=re.search(r"charset\s*=\s*([a-z0-9_-]+)",mime)
-                    html=raw.decode(charset.group(1) if charset else "utf-8",errors="replace")
-                    out["metadata"].update(metadata(html,response.getheader("Content-Language","")),state="Página lida; declarações estruturadas quando disponíveis")
-                except (ValueError,LookupError,UnicodeError,RecursionError,OSError,http.client.HTTPException):
-                    out["metadata"]["state"]="Conteúdo não analisável dentro dos limites"
-                return out
-            finally:conn.close()
+                    path=urllib.parse.urlunsplit(("","",p.path or "/",p.query,""))
+                    conn.request("GET",path,headers={"User-Agent":"CyberKnowledgeHub-Curation/4.1","Accept":"text/html,application/xhtml+xml,*/*;q=0.1","Accept-Encoding":"identity"})
+                    response=conn.getresponse();code=response.status
+                    if code==429 and gate:
+                        gate.blocked.add(host)
+                        if response.getheader("Retry-After"):out["retryAfter"]=response.getheader("Retry-After")
+                    if code in (301,302,303,307,308) and response.getheader("Location"):
+                        current=urllib.parse.urljoin(current,response.getheader("Location"));continue
+                    out.update(status=classify(code),code=code,redirected=current!=url)
+                    if not 200<=code<300:return out
+                    mime=(response.getheader("Content-Type") or "").lower()
+                    if "text/html" not in mime and "application/xhtml+xml" not in mime:
+                        out["metadata"]["state"]="Recurso não HTML; metadados não verificados";return out
+                    if response.getheader("Content-Encoding","identity").lower() not in ("","identity"):
+                        out["metadata"]["state"]="Conteúdo comprimido não analisado";return out
+                    try:
+                        raw=response.read(LIMIT)
+                        charset=re.search(r"charset\s*=\s*([a-z0-9_-]+)",mime)
+                        html=raw.decode(charset.group(1) if charset else "utf-8",errors="replace")
+                        out["metadata"].update(metadata(html,response.getheader("Content-Language","")),state="Página lida; declarações estruturadas quando disponíveis")
+                    except (ValueError,LookupError,UnicodeError,RecursionError,OSError,http.client.HTTPException):
+                        out["metadata"]["state"]="Conteúdo não analisável dentro dos limites"
+                    return out
+                finally:conn.close()
         out["status"]="Limite de redirecionamentos — inconclusivo"
-    except (ValueError,OverflowError):out["status"]="Excluído por política de segurança"
+    except ssl.SSLError:out["status"]="Falha TLS — inconclusivo"
+    except (ValueError,OverflowError):out["status"]="Consulta bloqueada pela política de rede — inconclusivo"
     except (TimeoutError,socket.timeout):out["status"]="Timeout — inconclusivo"
     except (OSError,http.client.HTTPException,UnicodeError):out["status"]="Falha de conexão — inconclusivo"
     return out
@@ -121,20 +152,27 @@ def observe(url):
 def audit(output,workers=12):
     with (ROOT/"catalogo"/"indice-recursos.csv").open(encoding="utf-8-sig",newline="") as f:
         urls=list(dict.fromkeys(row["URL"] for row in csv.DictReader(f)))
-    results={}
+    # Interleave hosts so one large platform does not occupy every worker.
+    buckets=defaultdict(deque)
+    for url in urls:buckets[urllib.parse.urlsplit(url).hostname].append(url)
+    order=[]
+    while any(buckets.values()):
+        for bucket in buckets.values():
+            if bucket:order.append(bucket.popleft())
+    results={};gate=HostGate()
     with ThreadPoolExecutor(max_workers=max(1,min(workers,12))) as pool:
-        first={pool.submit(observe,u):u for u in urls}
+        first={pool.submit(observe,u,gate):u for u in order}
         for i,f in enumerate(as_completed(first),1):
             results[first[f]]=f.result()
             if i%100==0:print(f"Curadoria: {i}/{len(urls)}",flush=True)
-        retry={pool.submit(observe,u):u for u,r in results.items() if r.get("code") in RETRY_CODES or r["status"].startswith(("Timeout","Falha de conexão","Limite de redirecionamentos"))}
+        retry={pool.submit(observe,u,gate):u for u,r in results.items() if r.get("code") in RETRY_CODES or r["status"].startswith(("Timeout","Falha de conexão","Limite de redirecionamentos"))}
         for f in as_completed(retry):
             u=retry[f];old=results[u];new=f.result()
             new["previousAttempt"]={k:old[k] for k in ("date","status","code") if k in old}
             results[u]=new
     out=Path(output);out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps({"results":results},ensure_ascii=False),encoding="utf-8")
-    print(f"Curadoria: {len(results)}/{len(urls)} URLs; {len(retry)} retentativas; {sum(r['status']=='HTTP 2xx' for r in results.values())} respostas 2xx; {sum(bool(r['metadata']['contentLanguage']) for r in results.values())} idiomas estruturados; {sum(bool(r['metadata']['declaredCost']) for r in results.values())} declarações de custo.",flush=True)
+    print(f"Curadoria: {len(results)}/{len(urls)} registros; {len(retry)} retentativas; {sum(r['status']=='HTTP 2xx' for r in results.values())} respostas 2xx; {sum(bool(r.get('deferred')) for r in results.values())} consultas adiadas após 429; {sum(bool(r['metadata']['contentLanguage']) for r in results.values())} idiomas estruturados; {sum(bool(r['metadata']['declaredCost']) for r in results.values())} declarações de custo.",flush=True)
 
 if __name__=="__main__":
     import argparse
