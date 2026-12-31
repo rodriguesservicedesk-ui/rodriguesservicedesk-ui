@@ -8,6 +8,26 @@ from audit_urls import classify, public_url
 from curate_urls import metadata, target, PinnedHTTP, HostGate, observe, audit_order, retry_deadline, restore_limits
 
 class TestPortal(unittest.TestCase):
+    def test_redirected_rate_limit_restores_the_responding_host(self):
+        origin="https://origin.example/resource"
+        redirect=Mock(status=302)
+        redirect.getheader.side_effect=lambda name,default=None:"https://limited.example/check" if name=="Location" else default
+        limited=Mock(status=429)
+        limited.getheader.side_effect=lambda name,default=None:"120" if name=="Retry-After" else default
+        connection=Mock();connection.getresponse.side_effect=[redirect,limited]
+        with patch("curate_urls.target",side_effect=lambda url:(urlsplit(url),443,"93.184.216.34")),patch("curate_urls.PinnedHTTP",return_value=connection):
+            result=observe(origin,HostGate(min_interval=0))
+        self.assertEqual(result["rateLimitHost"],"limited.example")
+        restored=HostGate(min_interval=0)
+        deadline=datetime.datetime.fromisoformat(result["resumeAfter"])
+        restore_limits(restored,{"results":{origin:result}},[origin],deadline-datetime.timedelta(seconds=30))
+        self.assertIn("limited.example",restored.blocked)
+        self.assertNotIn("origin.example",restored.blocked)
+        with patch("curate_urls.target") as dns:
+            deferred=observe("https://limited.example/another",restored)
+        dns.assert_not_called()
+        self.assertEqual(deferred["rateLimitHost"],"limited.example")
+        self.assertTrue(deferred["deferred"])
     def test_cooldown_survives_audit_runs_and_expires(self):
         observed=datetime.datetime(2026,1,1,tzinfo=datetime.timezone.utc)
         url="https://example.com/limited"

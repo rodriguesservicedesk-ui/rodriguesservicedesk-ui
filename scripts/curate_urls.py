@@ -117,12 +117,13 @@ def restore_limits(gate,previous,urls,now=None):
     now=now or datetime.datetime.now(datetime.timezone.utc)
     records=previous.get("results",{}) if isinstance(previous,dict) else {}
     if not isinstance(records,dict):return
-    current_hosts={urllib.parse.urlsplit(url).hostname for url in urls}
+    current_urls=set(urls)
     for url,record in records.items():
         if not isinstance(record,dict) or not isinstance(url,str):continue
         try:
-            host=urllib.parse.urlsplit(url).hostname
-            if host not in current_hosts:continue
+            if url not in current_urls:continue
+            host=record.get("rateLimitHost") or urllib.parse.urlsplit(url).hostname
+            if not isinstance(host,str) or not host:continue
             if record.get("resumeAfter"):
                 deadline=datetime.datetime.fromisoformat(record["resumeAfter"])
             elif record.get("code")==429:
@@ -146,7 +147,7 @@ def observe(url,gate=None):
                 ts=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
                 out["date"]=ts;out["metadata"]["date"]=ts
                 if not allowed:
-                    out.update(status="Consulta adiada após HTTP 429 no domínio — inconclusivo",deferred=True)
+                    out.update(status="Consulta adiada após HTTP 429 no domínio — inconclusivo",deferred=True,rateLimitHost=host)
                     if host in gate.resume_after:out["resumeAfter"]=gate.resume_after[host].isoformat(timespec="seconds")
                     out["metadata"]["state"]="Domínio limitado; nenhuma nova requisição enviada"
                     return out
@@ -158,6 +159,7 @@ def observe(url,gate=None):
                     response=conn.getresponse();code=response.status
                     if code==429 and gate:
                         gate.blocked.add(host)
+                        out["rateLimitHost"]=host
                         if response.getheader("Retry-After"):out["retryAfter"]=response.getheader("Retry-After")
                         gate.resume_after[host]=retry_deadline(response.getheader("Retry-After"),datetime.datetime.now(datetime.timezone.utc))
                         out["resumeAfter"]=gate.resume_after[host].isoformat(timespec="seconds")
