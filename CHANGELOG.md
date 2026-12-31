@@ -1,12 +1,17 @@
 # 📅 Histórico de atualizações | Changelog
 
-## 2026-12-31 — Curadoria editorial incremental, lote 09
+## 2026-12-30 — Curadoria editorial incremental, lote 09
 
 - Atualizada a referência histórica da APIsec para a documentação oficial OWASP API Security Top 10 2023, preservando a evidência anterior como contexto.
 - Atualizado Attack-Defense para o destino oficial Skill Dive/INE, sucessor informado da Pentester Academy; acesso e planos permanecem a confirmar.
 - Reconciliado crt.sh com o projeto oficial localizado; o resultado HTTP 404 continua inconclusivo e não causou remoção.
 - Inventário-base preservado; nenhuma capa, permissão, configuração, workflow ou dependência foi alterada.
 
+
+## 2026-12-30 — Verificação pública do deploy
+
+- Deploy verifica HTTP 200 e SHA-256 do HTML e dos dados publicados contra o artefato atual, com novas tentativas para propagação.
+- Referência GitHub externa do lote 09 movida para auditoria interna; fontes históricas preservadas e datas ajustadas para America/Cuiaba.
 
 ## 2026-12-30 — Confiabilidade das automações
 
