@@ -1,5 +1,10 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-30 — Escopo do limite em redirecionamentos
+
+- Persistido o domínio que realmente respondeu HTTP 429, para restaurar a espera no destino correto após redirecionamentos.
+- Adicionado teste de regressão de origem, destino limitado e consulta adiada sem nova requisição; catálogo e regras de segurança preservados.
+
 ## 2026-12-30 — Retomada de 169 consultas e 383 adiadas, lote 12
 
 - Reconsultadas as 552 URLs: 383 antes adiadas e 30 das demais responderam HTTP 200; 139 permanecem inconclusivas.

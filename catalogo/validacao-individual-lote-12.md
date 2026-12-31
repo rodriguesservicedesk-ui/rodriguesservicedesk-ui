@@ -16,6 +16,8 @@ A execução anterior reiniciava a ordem do inventário. O workflow agora recupe
 
 Retry-After passa a determinar resumeAfter persistido no relatório; sem prazo válido, aplica-se espera conservadora de 15 minutos. Domínios ainda em espera são adiados sem envio de nova requisição. Datas das observações são marcadas após a espera da fila do domínio. Se o relatório anterior estiver indisponível, o aviso é explícito e o inventário atual continua preservado. Permissões, pins, segredos, agendamentos e regras de validação não foram ampliados.
 
+Em redirecionamentos, rateLimitHost identifica o domínio que efetivamente respondeu 429. A espera é restaurada para esse domínio, mesmo quando ele não é o endereço original do catálogo; URLs completas de redirecionamento não são publicadas por essa evidência. Registros antigos sem o campo mantêm a compatibilidade conservadora com o domínio de origem.
+
 ## Correções editoriais
 
 | Recurso | Destino | Evidência e limite |
