@@ -27,6 +27,17 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Check changed-file whitespace
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if test "$GITHUB_EVENT_NAME" = pull_request; then
+            git diff --check "$BASE_SHA...$HEAD_SHA"
+          else
+            git show --format= --check HEAD
+          fi
       - name: Validate catalogue and portal
         run: |
           python3 scripts/test_portal.py

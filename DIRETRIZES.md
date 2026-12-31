@@ -64,6 +64,7 @@ Use nomes em `kebab-case`, links relativos para arquivos internos e URLs diretas
 - Seguir a [arquitetura oficial](ARQUITETURA.md) e registrar decisões relevantes em ADRs curtos.
 - Manter o índice CSV como inventário-base e evitar contagens infladas por referências repetidas nas centrais.
 - Executar testes, build, validação de links locais e `git diff --check` antes do PR.
+- Na curadoria agendada na nuvem sem terminal próprio, abrir um PR de validação para executar esses checks no GitHub Actions existente. Identificar essa condição no PR e aguardar testes, build, validação de whitespace e CodeQL do SHA atual antes de mesclar; checks de uma versão anterior não validam novos arquivos. A revisão de fontes e links afetados continua obrigatória. Sem execução verificável, manter o PR pendente.
 - Exigir CodeQL e os workflows obrigatórios antes da fusão.
 - Conferir `main`, build, deploy, portal público, versão, contagens e novos destinos após a fusão.
 - Atualizar o changelog e preservar um caminho claro de reversão.

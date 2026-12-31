@@ -22,6 +22,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check links (report only)
+        id: link_audit
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         continue-on-error: true
         with:
@@ -39,6 +40,18 @@ jobs:
           retention-days: 30
       - name: Document interpretation
         if: always()
+        env:
+          LINK_AUDIT_OUTCOME: ${{ steps.link_audit.outcome }}
         run: |
           echo '## Catalog link audit' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Workflow success means the report was generated; it does not mean every link passed.' >> "$GITHUB_STEP_SUMMARY"
+          if test "$LINK_AUDIT_OUTCOME" = failure; then
+            echo '::warning::Link audit reported errors or timeouts. Review the report before changing catalogue entries.'
+          fi
+          if test -f lychee/out.md; then
+            head -n 18 lychee/out.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo '::warning::Link audit report is missing; no link health conclusion is available.'
+            echo 'Report unavailable. Link health was not verified.' >> "$GITHUB_STEP_SUMMARY"
+          fi
           echo 'Review the report artifact. Access restrictions, rate limits, and timeouts are inconclusive; confirm before removing a URL. No catalogue file is modified automatically.' >> "$GITHUB_STEP_SUMMARY"

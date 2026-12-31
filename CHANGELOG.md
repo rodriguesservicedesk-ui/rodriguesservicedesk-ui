@@ -1,5 +1,11 @@
 # 📅 Histórico de atualizações | Changelog
 
+## 2026-12-30 — Confiabilidade das automações
+
+- Validação de whitespace no workflow do portal, cobrindo todo o diff do PR antes da fusão.
+- Resumo da auditoria de links exibe os resultados e avisos; execução verde não equivale a todos os links válidos.
+- Curadoria em nuvem pode usar PR de validação e os testes/build e CodeQL do GitHub Actions, sem depender de terminal local e sem dispensar checks do SHA atual.
+
 ## 2026-12-21 — Hub 5.3: Engenharia AppSec na Prática
 
 - Nova central autoral conectando contexto arquitetural, code review independente de linguagem, modelagem de ameaças, controles da esteira, comunicação de risco, Security Champions e maturidade.
