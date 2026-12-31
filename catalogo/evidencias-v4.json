@@ -1085,18 +1085,28 @@
     "scope": "Idioma: Inglês (documentação consultada). Custo: Freemium (Community Edition Apache 2.0; Enterprise Edition e SaaS com condições próprias). HTTP em auditoria separada."
   },
   "https://api-security.owasp.org/editions/2023/en/0x03-introduction/": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "source": "https://api-security.owasp.org/editions/2023/en/0x03-introduction/",
     "scope": "Documentação oficial OWASP API Security Top 10 2023; acesso público. Licença CC-BY-SA-4.0 indicada pelo projeto OWASP; preservar atribuição e não copiar o conteúdo."
   },
   "https://ine.com/dive": {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "source": "https://ine.com/dive",
     "scope": "Página oficial informa que Pentester Academy passou a Skill Dive; acesso e condições comerciais não confirmados nesta revisão."
   },
   "https://crt.sh": {
-    "date": "2026-12-31",
-    "source": "https://github.com/crtsh",
-    "scope": "Projeto oficial crt.sh localizado e vinculado ao serviço Certificate Search; resultado HTTP 404 da auditoria permanece inconclusivo e não motivou remoção."
+    "date": "2026-12-30",
+    "source": "https://crt.sh",
+    "scope": "Serviço mantido no inventário; projeto oficial consultado somente na auditoria interna do Drive. HTTP 404 permanece inconclusivo; disponibilidade e condições do serviço a confirmar."
+  },
+  "https://www.apisec.ai/blog/what-is-owasp-api-security-top-10": {
+    "date": "2026-12-21",
+    "source": "https://www.apisec.ai/blog/what-is-owasp-api-security-top-10",
+    "scope": "Histórico preservado: artigo de 2021; substituído na ficha pela documentação OWASP em 30/12/2026."
+  },
+  "https://attackdefense.com": {
+    "date": "2026-12-21",
+    "source": "https://ine.com/dive",
+    "scope": "Histórico preservado: redirecionamento para INE Skill Dive; ficha atualizada para o destino oficial em 30/12/2026. Condições legadas não confirmadas."
   }
 }

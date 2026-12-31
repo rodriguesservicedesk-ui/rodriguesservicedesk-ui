@@ -23,6 +23,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    outputs:
+      data_sha256: ${{ steps.fingerprint.outputs.data_sha256 }}
+      html_sha256: ${{ steps.fingerprint.outputs.html_sha256 }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -63,6 +66,17 @@ jobs:
           else
             python3 scripts/build_portal.py --out _site
           fi
+      - name: Fingerprint published files
+        id: fingerprint
+        run: |
+          python3 - <<'PY'
+          import hashlib, os
+          from pathlib import Path
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              for key, name in [('data_sha256', 'data.json'), ('html_sha256', 'index.html')]:
+                  digest = hashlib.sha256((Path('_site') / name).read_bytes()).hexdigest()
+                  output.write(f'{key}={digest}\n')
+          PY
       - name: Save HTTP audit report
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.audit))
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -79,6 +93,7 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       pages: write
       id-token: write
@@ -90,3 +105,34 @@ jobs:
       - name: Deploy verified static artifact
         id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+      - name: Verify published portal
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          DATA_SHA256: ${{ needs.build.outputs.data_sha256 }}
+          HTML_SHA256: ${{ needs.build.outputs.html_sha256 }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, time, urllib.request
+          root = os.environ['PAGE_URL'].rstrip('/') + '/'
+          expected = {'': os.environ['HTML_SHA256'], 'data.json': os.environ['DATA_SHA256']}
+          if not root.startswith('https://') or any(len(value) != 64 for value in expected.values()):
+              raise ValueError('Missing HTTPS deployment URL or artifact fingerprints')
+          for attempt in range(1, 7):
+              try:
+                  for path, digest in expected.items():
+                      request = urllib.request.Request(root + path, headers={'Cache-Control': 'no-cache'})
+                      with urllib.request.urlopen(request, timeout=20) as response:
+                          payload = response.read()
+                          if response.status != 200 or hashlib.sha256(payload).hexdigest() != digest:
+                              raise ValueError(f'Published file differs from the current artifact: {path or "index.html"}')
+                      if path:
+                          data = json.loads(payload)
+                          print(f'Public data verified: {len(data["resources"])} resources, {len(data["modules"])} modules')
+                  print('Public HTML and data.json match the current deployment artifact (HTTP 200, SHA-256).')
+                  break
+              except (OSError, ValueError) as error:
+                  if attempt == 6:
+                      raise
+                  print(f'Waiting for Pages propagation, attempt {attempt}: {error}')
+                  time.sleep(10)
+          PY
