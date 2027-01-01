@@ -242,6 +242,12 @@
       "classification": "HTTP 403: acesso/limite de consulta; recurso preservado e inconclusivo",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Página oficial consultada, sem confirmar valor de exames"
+    },
+    "editorialReview": {
+      "date": "2027-01-01",
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/index.html",
+      "scope": "Atualização editorial baseada na tabela oficial de preços; valores em USD, antes de impostos e sujeitos a país/moeda.",
+      "finding": "Preços publicados por nível: CCST US$125; Associate US$300; CCNP core US$400; concentrações CCNP US$300; CCIE Lab/CCDE Practical US$1.600."
     }
   },
   "https://www.isaca.org/credentialing": {
@@ -745,6 +751,12 @@
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Acesso direto inconclusivo; oferta confirmada na página oficial de preços",
       "redirectObserved": true
+    },
+    "editorialReview": {
+      "date": "2027-01-01",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "scope": "Atualização temporal baseada em anúncio oficial; limites e disponibilidade podem variar por conta/região.",
+      "finding": "Claude Sonnet 5.6 disponível para usuários gratuitos por padrão, conforme anúncio de 21/12/2026."
     }
   },
   "https://therecord.media/podcast": {
@@ -1696,6 +1708,12 @@
       "classification": "HTTP 403: acesso/limite de consulta; recurso preservado e inconclusivo",
       "sourceAuditRun": 52869895368,
       "previousCatalogueStatus": "Auditoria nº 3: 403 (requer confirmação individual)"
+    },
+    "editorialReview": {
+      "date": "2027-01-01",
+      "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cybersecurity/associate/exams-and-training.html",
+      "scope": "Atualização editorial baseada na página oficial; não substitui confirmação de agendamento local.",
+      "finding": "Exame core 200-201 CBROPS v1.2, inglês, 120 minutos, US$300 ou Cisco Learning Credits, sem pré-requisito indicado e resultado online em até 48 horas."
     }
   },
   "https://www.cybersecurityjobsite.com/staticpages/10291/careers-in-cloud-security": {
